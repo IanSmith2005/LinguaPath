@@ -38,6 +38,8 @@ export function computeChapterNodes(
     // Chapters with no lessons are always locked (content not yet created)
     if (totalLevels === 0) {
       state = 'locked'
+    } else if (unlockAll) {
+      state = completedLevels === totalLevels ? 'completed' : 'available'
     } else if (i === 0) {
       state = completedLevels === totalLevels ? 'completed' : 'available'
     } else {

@@ -407,5 +407,413 @@
       "pt-016-ex-014",
       "pt-016-ex-015"
     ]
+  },
+  {
+    "id": "pt-017",
+    "languageCode": "pt",
+    "order": 17,
+    "title": "Hotel Basics",
+    "description": "Room, key, reception — first words at the hotel",
+    "icon": "🏨",
+    "colorClass": "bg-blue-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-017-ex-001",
+      "pt-017-ex-002",
+      "pt-017-ex-003",
+      "pt-017-ex-004",
+      "pt-017-ex-005",
+      "pt-017-ex-006",
+      "pt-017-ex-007",
+      "pt-017-ex-008",
+      "pt-017-ex-009",
+      "pt-017-ex-010"
+    ]
+  },
+  {
+    "id": "pt-018",
+    "languageCode": "pt",
+    "order": 18,
+    "title": "Check-In",
+    "description": "Passport, nights, reserved — check in at reception",
+    "icon": "🔑",
+    "colorClass": "bg-teal-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-018-ex-001",
+      "pt-018-ex-002",
+      "pt-018-ex-003",
+      "pt-018-ex-004",
+      "pt-018-ex-005",
+      "pt-018-ex-006",
+      "pt-018-ex-007",
+      "pt-018-ex-008",
+      "pt-018-ex-009",
+      "pt-018-ex-010"
+    ]
+  },
+  {
+    "id": "pt-019",
+    "languageCode": "pt",
+    "order": 19,
+    "title": "Room Questions",
+    "description": "Bathroom, bed, towel — ask about your room",
+    "icon": "🛁",
+    "colorClass": "bg-purple-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-019-ex-001",
+      "pt-019-ex-002",
+      "pt-019-ex-003",
+      "pt-019-ex-004",
+      "pt-019-ex-005",
+      "pt-019-ex-006",
+      "pt-019-ex-007",
+      "pt-019-ex-008",
+      "pt-019-ex-009",
+      "pt-019-ex-010"
+    ]
+  },
+  {
+    "id": "pt-020",
+    "languageCode": "pt",
+    "order": 20,
+    "title": "Hotel Services",
+    "description": "Wifi, breakfast, open and close — hotel life",
+    "icon": "☕",
+    "colorClass": "bg-orange-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-020-ex-001",
+      "pt-020-ex-002",
+      "pt-020-ex-003",
+      "pt-020-ex-004",
+      "pt-020-ex-005",
+      "pt-020-ex-006",
+      "pt-020-ex-007",
+      "pt-020-ex-008",
+      "pt-020-ex-009",
+      "pt-020-ex-010"
+    ]
+  },
+  {
+    "id": "pt-021",
+    "languageCode": "pt",
+    "order": 21,
+    "title": "Problems",
+    "description": "Cold, noise, help — handle things when they go wrong",
+    "icon": "⚠️",
+    "colorClass": "bg-red-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-021-ex-001",
+      "pt-021-ex-002",
+      "pt-021-ex-003",
+      "pt-021-ex-004",
+      "pt-021-ex-005",
+      "pt-021-ex-006",
+      "pt-021-ex-007",
+      "pt-021-ex-008",
+      "pt-021-ex-009",
+      "pt-021-ex-010"
+    ]
+  },
+  {
+    "id": "pt-022",
+    "languageCode": "pt",
+    "order": 22,
+    "title": "Chapter Review",
+    "description": "Hotel half reviewed — reception to room, no hints",
+    "icon": "📋",
+    "colorClass": "bg-green-500",
+    "completion": {
+      "minimumScore": 80,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-022-ex-001",
+      "pt-022-ex-002",
+      "pt-022-ex-003",
+      "pt-022-ex-004",
+      "pt-022-ex-005",
+      "pt-022-ex-006",
+      "pt-022-ex-007",
+      "pt-022-ex-008",
+      "pt-022-ex-009",
+      "pt-022-ex-010",
+      "pt-022-ex-011",
+      "pt-022-ex-012"
+    ]
+  },
+  {
+    "id": "pt-023",
+    "languageCode": "pt",
+    "order": 23,
+    "title": "Halfway Exam",
+    "description": "Full hotel scenarios — harder questions, no hints",
+    "icon": "🎓",
+    "colorClass": "bg-yellow-500",
+    "completion": {
+      "minimumScore": 80,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-023-ex-001",
+      "pt-023-ex-002",
+      "pt-023-ex-003",
+      "pt-023-ex-004",
+      "pt-023-ex-005",
+      "pt-023-ex-006",
+      "pt-023-ex-007",
+      "pt-023-ex-008",
+      "pt-023-ex-009",
+      "pt-023-ex-010",
+      "pt-023-ex-011"
+    ]
+  },
+  {
+    "id": "pt-024",
+    "languageCode": "pt",
+    "order": 24,
+    "title": "City Places",
+    "description": "City, street, square, shop — explore Lisbon",
+    "icon": "🏙️",
+    "colorClass": "bg-blue-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-024-ex-001",
+      "pt-024-ex-002",
+      "pt-024-ex-003",
+      "pt-024-ex-004",
+      "pt-024-ex-005",
+      "pt-024-ex-006",
+      "pt-024-ex-007",
+      "pt-024-ex-008",
+      "pt-024-ex-009",
+      "pt-024-ex-010"
+    ]
+  },
+  {
+    "id": "pt-025",
+    "languageCode": "pt",
+    "order": 25,
+    "title": "Asking Directions",
+    "description": "Map, turn, follow — navigate the city streets",
+    "icon": "🗺️",
+    "colorClass": "bg-teal-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-025-ex-001",
+      "pt-025-ex-002",
+      "pt-025-ex-003",
+      "pt-025-ex-004",
+      "pt-025-ex-005",
+      "pt-025-ex-006",
+      "pt-025-ex-007",
+      "pt-025-ex-008",
+      "pt-025-ex-009",
+      "pt-025-ex-010"
+    ]
+  },
+  {
+    "id": "pt-026",
+    "languageCode": "pt",
+    "order": 26,
+    "title": "Transport",
+    "description": "Bus, metro, stop, ticket — get around the city",
+    "icon": "🚌",
+    "colorClass": "bg-purple-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-026-ex-001",
+      "pt-026-ex-002",
+      "pt-026-ex-003",
+      "pt-026-ex-004",
+      "pt-026-ex-005",
+      "pt-026-ex-006",
+      "pt-026-ex-007",
+      "pt-026-ex-008",
+      "pt-026-ex-009",
+      "pt-026-ex-010"
+    ]
+  },
+  {
+    "id": "pt-027",
+    "languageCode": "pt",
+    "order": 27,
+    "title": "Ordering Coffee",
+    "description": "Coffee, milk, sugar, waiter — order at a Lisbon café",
+    "icon": "☕",
+    "colorClass": "bg-orange-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-027-ex-001",
+      "pt-027-ex-002",
+      "pt-027-ex-003",
+      "pt-027-ex-004",
+      "pt-027-ex-005",
+      "pt-027-ex-006",
+      "pt-027-ex-007",
+      "pt-027-ex-008",
+      "pt-027-ex-009",
+      "pt-027-ex-010"
+    ]
+  },
+  {
+    "id": "pt-028",
+    "languageCode": "pt",
+    "order": 28,
+    "title": "Restaurant Basics",
+    "description": "Menu, fish, meat, water — order a proper meal",
+    "icon": "🍽️",
+    "colorClass": "bg-green-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-028-ex-001",
+      "pt-028-ex-002",
+      "pt-028-ex-003",
+      "pt-028-ex-004",
+      "pt-028-ex-005",
+      "pt-028-ex-006",
+      "pt-028-ex-007",
+      "pt-028-ex-008",
+      "pt-028-ex-009",
+      "pt-028-ex-010"
+    ]
+  },
+  {
+    "id": "pt-029",
+    "languageCode": "pt",
+    "order": 29,
+    "title": "Paying the Bill",
+    "description": "Bill, card, cash, split — settle up at the restaurant",
+    "icon": "💳",
+    "colorClass": "bg-red-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-029-ex-001",
+      "pt-029-ex-002",
+      "pt-029-ex-003",
+      "pt-029-ex-004",
+      "pt-029-ex-005",
+      "pt-029-ex-006",
+      "pt-029-ex-007",
+      "pt-029-ex-008",
+      "pt-029-ex-009",
+      "pt-029-ex-010"
+    ]
+  },
+  {
+    "id": "pt-030",
+    "languageCode": "pt",
+    "order": 30,
+    "title": "Small Talk",
+    "description": "Travel, beautiful, famous — chat with the locals",
+    "icon": "💬",
+    "colorClass": "bg-blue-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-030-ex-001",
+      "pt-030-ex-002",
+      "pt-030-ex-003",
+      "pt-030-ex-004",
+      "pt-030-ex-005",
+      "pt-030-ex-006",
+      "pt-030-ex-007",
+      "pt-030-ex-008",
+      "pt-030-ex-009",
+      "pt-030-ex-010"
+    ]
+  },
+  {
+    "id": "pt-031",
+    "languageCode": "pt",
+    "order": 31,
+    "title": "Key Verbs 2",
+    "description": "Walk, enter, buy, see — five verbs for city life",
+    "icon": "🏃",
+    "colorClass": "bg-teal-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-031-ex-001",
+      "pt-031-ex-002",
+      "pt-031-ex-003",
+      "pt-031-ex-004",
+      "pt-031-ex-005",
+      "pt-031-ex-006",
+      "pt-031-ex-007",
+      "pt-031-ex-008",
+      "pt-031-ex-009",
+      "pt-031-ex-010"
+    ]
+  },
+  {
+    "id": "pt-032",
+    "languageCode": "pt",
+    "order": 32,
+    "title": "Final Chapter Exam",
+    "description": "Full chapter exam — hotel and city, no hints",
+    "icon": "🏆",
+    "colorClass": "bg-yellow-500",
+    "completion": {
+      "minimumScore": 80,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-032-ex-001",
+      "pt-032-ex-002",
+      "pt-032-ex-003",
+      "pt-032-ex-004",
+      "pt-032-ex-005",
+      "pt-032-ex-006",
+      "pt-032-ex-007",
+      "pt-032-ex-008",
+      "pt-032-ex-009",
+      "pt-032-ex-010",
+      "pt-032-ex-011",
+      "pt-032-ex-012",
+      "pt-032-ex-013",
+      "pt-032-ex-014",
+      "pt-032-ex-015"
+    ]
   }
 ]

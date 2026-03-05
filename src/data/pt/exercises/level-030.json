@@ -1,0 +1,146 @@
+[
+  {
+    "id": "pt-030-ex-001",
+    "type": "multiple-choice",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'viajar' mean?",
+    "options": [
+      "to visit",
+      "to travel",
+      "to view",
+      "to vary"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Viajar' = to travel."
+  },
+  {
+    "id": "pt-030-ex-002",
+    "type": "multiple-choice",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'gostar' mean?",
+    "options": [
+      "to go",
+      "to guide",
+      "to like",
+      "to greet"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Gostar' = to like. 'Eu gosto de...' = I like..."
+  },
+  {
+    "id": "pt-030-ex-003",
+    "type": "multiple-choice",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'bonito' mean?",
+    "options": [
+      "big",
+      "bonus",
+      "beautiful",
+      "busy"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Bonito' = beautiful."
+  },
+  {
+    "id": "pt-030-ex-004",
+    "type": "multiple-choice",
+    "order": 4,
+    "points": 10,
+    "prompt": "What does 'famoso' mean?",
+    "options": [
+      "fantastic",
+      "family",
+      "famous",
+      "fast"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Famoso' = famous."
+  },
+  {
+    "id": "pt-030-ex-005",
+    "type": "multiple-choice",
+    "order": 5,
+    "points": 10,
+    "prompt": "A local asks what you think of Lisbon. Which is the best reply?",
+    "options": [
+      "Eu viajo muito.",
+      "Este lugar é famoso.",
+      "É muito bonito.",
+      "Eu visito a cidade."
+    ],
+    "correctIndex": 2,
+    "explanation": "'É muito bonito.' = It is very beautiful."
+  },
+  {
+    "id": "pt-030-ex-006",
+    "type": "multiple-choice",
+    "order": 6,
+    "points": 10,
+    "prompt": "You're chatting about a famous Lisbon monument. Which sentence fits best?",
+    "options": [
+      "A cidade é grande.",
+      "Este lugar é famoso.",
+      "Eu viajo muito.",
+      "Eu gosto de Lisboa."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Este lugar é famoso.' = This place is famous."
+  },
+  {
+    "id": "pt-030-ex-007",
+    "type": "typing",
+    "order": 7,
+    "points": 15,
+    "prompt": "A local asks if you like Lisbon. Say 'I like Lisbon.'",
+    "acceptedAnswers": [
+      "Eu gosto de Lisboa.",
+      "eu gosto de Lisboa.",
+      "Eu gosto de Lisboa",
+      "eu gosto de Lisboa"
+    ],
+    "hint": "Eu gosto de = I like. Lisboa = Lisbon."
+  },
+  {
+    "id": "pt-030-ex-008",
+    "type": "typing",
+    "order": 8,
+    "points": 15,
+    "prompt": "You're looking at a stunning view of the city. Say 'It is very beautiful.'",
+    "acceptedAnswers": [
+      "É muito bonito.",
+      "é muito bonito.",
+      "E muito bonito.",
+      "e muito bonito.",
+      "É muito bonito",
+      "é muito bonito"
+    ],
+    "hint": "É = it is. Muito = very. Bonito = beautiful."
+  },
+  {
+    "id": "pt-030-ex-009",
+    "type": "typing",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Este lugar é ___.' — referring to a well-known Lisbon landmark.",
+    "acceptedAnswers": [
+      "famoso",
+      "Famoso"
+    ],
+    "hint": "Famoso = famous."
+  },
+  {
+    "id": "pt-030-ex-010",
+    "type": "typing",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Eu ___ muito.' — you're explaining that you travel frequently.",
+    "acceptedAnswers": [
+      "viajo",
+      "Viajo"
+    ],
+    "hint": "First person of viajar: eu ___."
+  }
+]

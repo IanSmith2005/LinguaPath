@@ -237,7 +237,7 @@ export function ExercisePage() {
     null
 
   return (
-    <PageShell langCode={langCode}>
+    <PageShell langCode={langCode} wide>
       {/* Header */}
       <div className="mb-6">
         <div className="flex items-center justify-between mb-3">
@@ -271,39 +271,43 @@ export function ExercisePage() {
         <ProgressBar value={progressPercent} />
       </div>
 
-      {/* Exercise card */}
-      <div className="bg-white rounded-2xl border border-gray-200 shadow-sm p-6">
-        <ExerciseComponent key={exercise.id} exercise={exercise} onComplete={handleComplete} />
-      </div>
+      {/* Exercise card + Feedback side by side */}
+      <div className="flex items-stretch gap-4">
+        <div className={cn(
+          'bg-white rounded-2xl border border-gray-200 shadow-sm p-6',
+          answeredResult ? 'w-[70%]' : 'w-full'
+        )}>
+          <ExerciseComponent key={exercise.id} exercise={exercise} onComplete={handleComplete} />
+        </div>
 
-      {/* Feedback + Next */}
-      {answeredResult && (
-        <div
-          className={cn(
-            'mt-4 rounded-2xl px-6 py-5 flex items-center gap-4',
-            answeredResult.passed ? 'bg-green-500' : 'bg-red-500'
-          )}
-        >
-          <div className="flex-1 text-white min-w-0">
-            <p className="font-extrabold text-base leading-tight">
-              {answeredResult.passed ? '✓ Correct!' : '✗ Not quite'}
-            </p>
-            {feedbackDetail && (
-              <p className="text-sm opacity-90 mt-1 leading-snug">{feedbackDetail}</p>
-            )}
-          </div>
-          <button
-            onClick={handleNext}
+        {answeredResult && (
+          <div
             className={cn(
-              'shrink-0 px-6 py-3 rounded-xl font-extrabold text-sm',
-              'transition-all duration-150 hover:brightness-105 active:scale-95',
-              answeredResult.passed ? 'bg-white text-green-700' : 'bg-white text-red-700'
+              'w-[30%] rounded-2xl px-6 py-5 flex flex-col justify-between',
+              answeredResult.passed ? 'bg-green-500' : 'bg-red-500'
             )}
           >
-            Next →
-          </button>
-        </div>
-      )}
+            <div className="text-white">
+              <p className="font-extrabold text-base leading-tight">
+                {answeredResult.passed ? '✓ Correct!' : '✗ Not quite'}
+              </p>
+              {feedbackDetail && (
+                <p className="text-sm opacity-90 mt-2 leading-snug">{feedbackDetail}</p>
+              )}
+            </div>
+            <button
+              onClick={handleNext}
+              className={cn(
+                'mt-4 w-full px-6 py-3 rounded-xl font-extrabold text-sm',
+                'transition-all duration-150 hover:brightness-105 active:scale-95',
+                answeredResult.passed ? 'bg-white text-green-700' : 'bg-white text-red-700'
+              )}
+            >
+              Next →
+            </button>
+          </div>
+        )}
+      </div>
 
       {/* Level completion modal */}
       <Modal

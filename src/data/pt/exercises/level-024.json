@@ -1,0 +1,146 @@
+[
+  {
+    "id": "pt-024-ex-001",
+    "type": "multiple-choice",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'cidade' mean?",
+    "options": [
+      "country",
+      "city",
+      "castle",
+      "coast"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Cidade' = city."
+  },
+  {
+    "id": "pt-024-ex-002",
+    "type": "multiple-choice",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'rua' mean?",
+    "options": [
+      "route",
+      "rule",
+      "street",
+      "river"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Rua' = street."
+  },
+  {
+    "id": "pt-024-ex-003",
+    "type": "multiple-choice",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'praça' mean?",
+    "options": [
+      "place",
+      "plaza / square",
+      "park",
+      "port"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Praça' = square — an open public space in a city."
+  },
+  {
+    "id": "pt-024-ex-004",
+    "type": "multiple-choice",
+    "order": 4,
+    "points": 10,
+    "prompt": "What does 'loja' mean?",
+    "options": [
+      "lodge",
+      "log",
+      "shop",
+      "long"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Loja' = shop."
+  },
+  {
+    "id": "pt-024-ex-005",
+    "type": "multiple-choice",
+    "order": 5,
+    "points": 10,
+    "prompt": "You step out of the hotel and see a wide cobbled open space surrounded by cafés. Locals call it a 'praça'. What is it?",
+    "options": [
+      "a street",
+      "a square",
+      "a park",
+      "a port"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Praça' = square or plaza."
+  },
+  {
+    "id": "pt-024-ex-006",
+    "type": "multiple-choice",
+    "order": 6,
+    "points": 10,
+    "prompt": "Which sentence means 'The restaurant is near'?",
+    "options": [
+      "O restaurante é longe.",
+      "A loja abre agora.",
+      "O restaurante é perto.",
+      "A cidade é grande."
+    ],
+    "correctIndex": 2,
+    "explanation": "'É perto' = is near."
+  },
+  {
+    "id": "pt-024-ex-007",
+    "type": "typing",
+    "order": 7,
+    "points": 15,
+    "prompt": "You walk outside and can't believe the scale of it. Say 'The city is big.'",
+    "acceptedAnswers": [
+      "A cidade é grande.",
+      "a cidade é grande.",
+      "A cidade e grande.",
+      "a cidade e grande.",
+      "A cidade é grande",
+      "a cidade é grande"
+    ],
+    "hint": "A cidade = the city. É grande = is big."
+  },
+  {
+    "id": "pt-024-ex-008",
+    "type": "typing",
+    "order": 8,
+    "points": 15,
+    "prompt": "You're reading a map and point to a road. Ask 'Where is this street?'",
+    "acceptedAnswers": [
+      "Onde é esta rua?",
+      "onde é esta rua?",
+      "Onde e esta rua?",
+      "onde e esta rua?"
+    ],
+    "hint": "Onde é = where is. Esta rua = this street."
+  },
+  {
+    "id": "pt-024-ex-009",
+    "type": "typing",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'A ___ é bonita.' — you're admiring an open square in the city.",
+    "acceptedAnswers": [
+      "praça",
+      "Praça"
+    ],
+    "hint": "Praça = square."
+  },
+  {
+    "id": "pt-024-ex-010",
+    "type": "typing",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'A ___ abre agora.' — good news, the shop is opening just as you arrive.",
+    "acceptedAnswers": [
+      "loja",
+      "Loja"
+    ],
+    "hint": "Loja = shop."
+  }
+]

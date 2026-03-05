@@ -1,0 +1,160 @@
+[
+  {
+    "id": "pt-022-ex-001",
+    "type": "multiple-choice",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'quarto' mean?",
+    "options": [
+      "quarter",
+      "key",
+      "room",
+      "receipt"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "pt-022-ex-002",
+    "type": "multiple-choice",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'reservado' mean?",
+    "options": [
+      "expensive",
+      "reserved",
+      "empty",
+      "quiet"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "pt-022-ex-003",
+    "type": "multiple-choice",
+    "order": 3,
+    "points": 10,
+    "prompt": "Which word means 'password'?",
+    "options": [
+      "senha",
+      "chave",
+      "recepção",
+      "toalha"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "pt-022-ex-004",
+    "type": "multiple-choice",
+    "order": 4,
+    "points": 10,
+    "prompt": "You ask 'Pode ajudar?' What are you doing?",
+    "options": [
+      "Asking for the bill",
+      "Asking for help",
+      "Asking for directions",
+      "Asking for the key"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "pt-022-ex-005",
+    "type": "multiple-choice",
+    "order": 5,
+    "points": 10,
+    "prompt": "Which sentence means 'The room is cold'?",
+    "options": [
+      "O quarto está limpo.",
+      "A água está quente.",
+      "O quarto está frio.",
+      "Há muito barulho."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "pt-022-ex-006",
+    "type": "multiple-choice",
+    "order": 6,
+    "points": 10,
+    "prompt": "Which phrase means 'I want to check in'?",
+    "options": [
+      "Eu quero pagar.",
+      "Eu fico duas noites.",
+      "Eu quero fazer check-in.",
+      "Eu tenho um problema."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "pt-022-ex-007",
+    "type": "typing",
+    "order": 7,
+    "points": 15,
+    "prompt": "You walk into the hotel. Tell them you have a reservation.",
+    "acceptedAnswers": [
+      "Eu tenho uma reserva.",
+      "eu tenho uma reserva.",
+      "Eu tenho uma reserva",
+      "eu tenho uma reserva"
+    ]
+  },
+  {
+    "id": "pt-022-ex-008",
+    "type": "typing",
+    "order": 8,
+    "points": 15,
+    "prompt": "You can't find the front desk. Ask 'Where is the reception?'",
+    "acceptedAnswers": [
+      "Onde é a recepção?",
+      "onde é a recepção?",
+      "Onde e a recepcao?",
+      "onde e a recepcao?"
+    ]
+  },
+  {
+    "id": "pt-022-ex-009",
+    "type": "typing",
+    "order": 9,
+    "points": 15,
+    "prompt": "Tell reception you'll stay two nights.",
+    "acceptedAnswers": [
+      "Eu fico duas noites.",
+      "eu fico duas noites.",
+      "Eu fico duas noites",
+      "eu fico duas noites"
+    ]
+  },
+  {
+    "id": "pt-022-ex-010",
+    "type": "typing",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Qual é a ___ do wifi?' — you need the internet. What word fills the gap?",
+    "acceptedAnswers": [
+      "senha",
+      "Senha"
+    ]
+  },
+  {
+    "id": "pt-022-ex-011",
+    "type": "typing",
+    "order": 11,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Há muito ___.' — it's very loud outside your window.",
+    "acceptedAnswers": [
+      "barulho",
+      "Barulho"
+    ]
+  },
+  {
+    "id": "pt-022-ex-012",
+    "type": "typing",
+    "order": 12,
+    "points": 15,
+    "prompt": "Ask for the wifi password in full.",
+    "acceptedAnswers": [
+      "Qual é a senha do wifi?",
+      "qual é a senha do wifi?",
+      "Qual e a senha do wifi?",
+      "qual e a senha do wifi?"
+    ]
+  }
+]

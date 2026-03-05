@@ -1,0 +1,146 @@
+[
+  {
+    "id": "pt-026-ex-001",
+    "type": "multiple-choice",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'parada' mean?",
+    "options": [
+      "parade",
+      "passage",
+      "stop",
+      "parking"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Parada' = stop — as in a bus stop."
+  },
+  {
+    "id": "pt-026-ex-002",
+    "type": "multiple-choice",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'bilhete' mean?",
+    "options": [
+      "bill",
+      "billion",
+      "ticket",
+      "billet"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Bilhete' = ticket."
+  },
+  {
+    "id": "pt-026-ex-003",
+    "type": "multiple-choice",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'viagem' mean?",
+    "options": [
+      "village",
+      "view",
+      "voyage / trip",
+      "vehicle"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Viagem' = trip or journey."
+  },
+  {
+    "id": "pt-026-ex-004",
+    "type": "multiple-choice",
+    "order": 4,
+    "points": 10,
+    "prompt": "What does 'ônibus' mean?",
+    "options": [
+      "omnibus / bus",
+      "area",
+      "unit",
+      "avenue"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Ônibus' = bus."
+  },
+  {
+    "id": "pt-026-ex-005",
+    "type": "multiple-choice",
+    "order": 5,
+    "points": 10,
+    "prompt": "You need to buy a ticket before boarding. Which sentence fits?",
+    "options": [
+      "A viagem é curta.",
+      "O metro chega agora.",
+      "Preciso de um bilhete.",
+      "Eu pego o ônibus."
+    ],
+    "correctIndex": 2,
+    "explanation": "'Preciso de um bilhete.' = I need a ticket."
+  },
+  {
+    "id": "pt-026-ex-006",
+    "type": "multiple-choice",
+    "order": 6,
+    "points": 10,
+    "prompt": "Which sentence means 'The trip is short'?",
+    "options": [
+      "O metro chega agora.",
+      "A viagem é curta.",
+      "Onde é a parada?",
+      "Eu pego o ônibus."
+    ],
+    "correctIndex": 1,
+    "explanation": "'A viagem é curta.' = The trip is short."
+  },
+  {
+    "id": "pt-026-ex-007",
+    "type": "typing",
+    "order": 7,
+    "points": 15,
+    "prompt": "You're looking for public transport. Ask 'Where is the stop?'",
+    "acceptedAnswers": [
+      "Onde é a parada?",
+      "onde é a parada?",
+      "Onde e a parada?",
+      "onde e a parada?"
+    ],
+    "hint": "Onde é = where is. A parada = the stop."
+  },
+  {
+    "id": "pt-026-ex-008",
+    "type": "typing",
+    "order": 8,
+    "points": 15,
+    "prompt": "Tell someone how you're getting around: 'I take the bus.'",
+    "acceptedAnswers": [
+      "Eu pego o ônibus.",
+      "eu pego o ônibus.",
+      "Eu pego o onibus.",
+      "eu pego o onibus.",
+      "Eu pego o ônibus",
+      "eu pego o ônibus"
+    ],
+    "hint": "Eu pego = I take. O ônibus = the bus."
+  },
+  {
+    "id": "pt-026-ex-009",
+    "type": "typing",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Preciso de um ___.' — you need to buy one before you board.",
+    "acceptedAnswers": [
+      "bilhete",
+      "Bilhete"
+    ],
+    "hint": "Bilhete = ticket."
+  },
+  {
+    "id": "pt-026-ex-010",
+    "type": "typing",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'O metro ___ agora.' — the metro is pulling in right now.",
+    "acceptedAnswers": [
+      "chega",
+      "Chega"
+    ],
+    "hint": "Chegar = to arrive. Third person: ele ___."
+  }
+]

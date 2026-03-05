@@ -6,9 +6,10 @@ import { useStreak } from '../../hooks/useStreak'
 interface PageShellProps {
   children: ReactNode
   langCode: string
+  wide?: boolean
 }
 
-export function PageShell({ children, langCode }: PageShellProps) {
+export function PageShell({ children, langCode, wide = false }: PageShellProps) {
   const { progress, currentLevel } = useProgress()
   const { currentStreak, streakActive } = useStreak(progress)
   const level = currentLevel(langCode)
@@ -21,7 +22,7 @@ export function PageShell({ children, langCode }: PageShellProps) {
         streak={currentStreak}
         streakActive={streakActive}
       />
-      <main className="flex-1 max-w-lg w-full mx-auto px-4 py-6">
+      <main className={`flex-1 ${wide ? 'max-w-3xl' : 'max-w-lg'} w-full mx-auto px-4 py-6`}>
         {children}
       </main>
     </div>

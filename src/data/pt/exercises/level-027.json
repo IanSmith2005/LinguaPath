@@ -1,0 +1,144 @@
+[
+  {
+    "id": "pt-027-ex-001",
+    "type": "multiple-choice",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'leite' mean?",
+    "options": [
+      "light",
+      "late",
+      "milk",
+      "lemon"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Leite' = milk."
+  },
+  {
+    "id": "pt-027-ex-002",
+    "type": "multiple-choice",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'açúcar' mean?",
+    "options": [
+      "acid",
+      "sugar",
+      "sauce",
+      "salt"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Açúcar' = sugar."
+  },
+  {
+    "id": "pt-027-ex-003",
+    "type": "multiple-choice",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'mesa' mean?",
+    "options": [
+      "meal",
+      "mess",
+      "table",
+      "measure"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Mesa' = table."
+  },
+  {
+    "id": "pt-027-ex-004",
+    "type": "multiple-choice",
+    "order": 4,
+    "points": 10,
+    "prompt": "What does 'garçom' mean?",
+    "options": [
+      "garlic",
+      "garden",
+      "waiter",
+      "garrison"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Garçom' = waiter."
+  },
+  {
+    "id": "pt-027-ex-005",
+    "type": "multiple-choice",
+    "order": 5,
+    "points": 10,
+    "prompt": "You prefer black coffee. Which phrase means 'without sugar'?",
+    "options": [
+      "Com leite.",
+      "Um café, por favor.",
+      "Sem açúcar.",
+      "Garçom, por favor."
+    ],
+    "correctIndex": 2,
+    "explanation": "'Sem açúcar.' = Without sugar."
+  },
+  {
+    "id": "pt-027-ex-006",
+    "type": "multiple-choice",
+    "order": 6,
+    "points": 10,
+    "prompt": "You need to catch the waiter's attention. Which phrase calls him over?",
+    "options": [
+      "A mesa está ali.",
+      "Com leite.",
+      "Sem açúcar.",
+      "Garçom, por favor."
+    ],
+    "correctIndex": 3,
+    "explanation": "'Garçom, por favor.' = Waiter, please."
+  },
+  {
+    "id": "pt-027-ex-007",
+    "type": "typing",
+    "order": 7,
+    "points": 15,
+    "prompt": "You sit down at a Lisbon café. Order one coffee, please.",
+    "acceptedAnswers": [
+      "Um café, por favor.",
+      "um café, por favor.",
+      "Um cafe, por favor.",
+      "um cafe, por favor."
+    ],
+    "hint": "Um café = one coffee. Por favor = please."
+  },
+  {
+    "id": "pt-027-ex-008",
+    "type": "typing",
+    "order": 8,
+    "points": 15,
+    "prompt": "The waiter asks if you want anything in it. Say 'With milk.'",
+    "acceptedAnswers": [
+      "Com leite.",
+      "com leite.",
+      "Com leite",
+      "com leite"
+    ],
+    "hint": "Com = with. Leite = milk."
+  },
+  {
+    "id": "pt-027-ex-009",
+    "type": "typing",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'A ___ está ali.' — the waiter points to where you'll be seated.",
+    "acceptedAnswers": [
+      "mesa",
+      "Mesa"
+    ],
+    "hint": "Mesa = table."
+  },
+  {
+    "id": "pt-027-ex-010",
+    "type": "typing",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: '___ açúcar.' — you prefer your coffee black, no sugar.",
+    "acceptedAnswers": [
+      "Sem",
+      "sem"
+    ],
+    "hint": "Sem = without."
+  }
+]

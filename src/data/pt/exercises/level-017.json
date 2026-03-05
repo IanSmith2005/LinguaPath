@@ -1,0 +1,147 @@
+[
+  {
+    "id": "pt-017-ex-001",
+    "type": "multiple-choice",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'quarto' mean?",
+    "options": [
+      "bathroom",
+      "key",
+      "room",
+      "reception"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Quarto' = room."
+  },
+  {
+    "id": "pt-017-ex-002",
+    "type": "multiple-choice",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'reserva' mean?",
+    "options": [
+      "key",
+      "reservation",
+      "receipt",
+      "arrival"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Reserva' = reservation."
+  },
+  {
+    "id": "pt-017-ex-003",
+    "type": "multiple-choice",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'chave' mean?",
+    "options": [
+      "card",
+      "key",
+      "chain",
+      "shower"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Chave' = key."
+  },
+  {
+    "id": "pt-017-ex-004",
+    "type": "multiple-choice",
+    "order": 4,
+    "points": 10,
+    "prompt": "What does 'recepção' mean?",
+    "options": [
+      "exit",
+      "restaurant",
+      "reception",
+      "room"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Recepção' = reception — the front desk."
+  },
+  {
+    "id": "pt-017-ex-005",
+    "type": "multiple-choice",
+    "order": 5,
+    "points": 10,
+    "prompt": "Your taxi pulls up outside. You look up and see the name of the building. What word confirms this is your hotel?",
+    "options": [
+      "recepção",
+      "quarto",
+      "reserva",
+      "hotel"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Hotel' = hotel — identical to English."
+  },
+  {
+    "id": "pt-017-ex-006",
+    "type": "multiple-choice",
+    "order": 6,
+    "points": 10,
+    "prompt": "You walk up to the desk. How do you tell the receptionist you have a reservation?",
+    "options": [
+      "Aqui está a chave.",
+      "Eu tenho uma reserva.",
+      "Este é meu hotel.",
+      "Onde é a recepção?"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Eu tenho uma reserva.' = I have a reservation."
+  },
+  {
+    "id": "pt-017-ex-007",
+    "type": "typing",
+    "order": 7,
+    "points": 15,
+    "prompt": "You left your room number behind. Ask the receptionist 'Where is the reception?'",
+    "acceptedAnswers": [
+      "Onde é a recepção?",
+      "onde é a recepção?",
+      "Onde e a recepcao?",
+      "onde e a recepcao?",
+      "Onde é a recepcao?"
+    ],
+    "hint": "Onde é = where is. Recepção = reception."
+  },
+  {
+    "id": "pt-017-ex-008",
+    "type": "typing",
+    "order": 8,
+    "points": 15,
+    "prompt": "The receptionist smiles and slides something across the desk. Say 'Here is the key.'",
+    "acceptedAnswers": [
+      "Aqui está a chave.",
+      "aqui está a chave.",
+      "Aqui esta a chave.",
+      "aqui esta a chave.",
+      "Aqui está a chave",
+      "aqui está a chave"
+    ],
+    "hint": "Aqui está = here is. Chave = key."
+  },
+  {
+    "id": "pt-017-ex-009",
+    "type": "typing",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Meu ___ é pequeno.' — your room is tiny. What word fills the gap?",
+    "acceptedAnswers": [
+      "quarto",
+      "Quarto"
+    ],
+    "hint": "Quarto = room."
+  },
+  {
+    "id": "pt-017-ex-010",
+    "type": "typing",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Eu tenho uma ___.' — confirming you have a booking. What word completes it?",
+    "acceptedAnswers": [
+      "reserva",
+      "Reserva"
+    ],
+    "hint": "Reserva = reservation."
+  }
+]

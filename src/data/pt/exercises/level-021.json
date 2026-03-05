@@ -1,0 +1,146 @@
+[
+  {
+    "id": "pt-021-ex-001",
+    "type": "multiple-choice",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'frio' mean?",
+    "options": [
+      "hot",
+      "free",
+      "fresh",
+      "cold"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Frio' = cold. Opposite: 'quente' (hot)."
+  },
+  {
+    "id": "pt-021-ex-002",
+    "type": "multiple-choice",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'quente' mean?",
+    "options": [
+      "quiet",
+      "hot",
+      "quick",
+      "big"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Quente' = hot. Opposite: 'frio' (cold)."
+  },
+  {
+    "id": "pt-021-ex-003",
+    "type": "multiple-choice",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'barulho' mean?",
+    "options": [
+      "problem",
+      "noise",
+      "bathroom",
+      "building"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Barulho' = noise."
+  },
+  {
+    "id": "pt-021-ex-004",
+    "type": "multiple-choice",
+    "order": 4,
+    "points": 10,
+    "prompt": "What does 'ajudar' mean?",
+    "options": [
+      "to ask",
+      "to add",
+      "to help",
+      "to adjust"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Ajudar' = to help."
+  },
+  {
+    "id": "pt-021-ex-005",
+    "type": "multiple-choice",
+    "order": 5,
+    "points": 10,
+    "prompt": "The receptionist says 'A água está quente.' What does this mean?",
+    "options": [
+      "The water is cold.",
+      "The water is hot.",
+      "The water is clean.",
+      "The water is ready."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Quente' = hot."
+  },
+  {
+    "id": "pt-021-ex-006",
+    "type": "multiple-choice",
+    "order": 6,
+    "points": 10,
+    "prompt": "It's 2am and music from the street is keeping you awake. Which sentence best describes your situation?",
+    "options": [
+      "O quarto está frio.",
+      "Eu tenho um problema.",
+      "Há muito barulho.",
+      "A água está quente."
+    ],
+    "correctIndex": 2,
+    "explanation": "'Há muito barulho.' = There is a lot of noise."
+  },
+  {
+    "id": "pt-021-ex-007",
+    "type": "typing",
+    "order": 7,
+    "points": 15,
+    "prompt": "You go back to reception. Start the conversation: 'I have a problem.'",
+    "acceptedAnswers": [
+      "Eu tenho um problema.",
+      "eu tenho um problema.",
+      "Eu tenho um problema",
+      "eu tenho um problema"
+    ],
+    "hint": "Eu tenho = I have. Problema = problem."
+  },
+  {
+    "id": "pt-021-ex-008",
+    "type": "typing",
+    "order": 8,
+    "points": 15,
+    "prompt": "The heating isn't working. Tell the receptionist 'The room is cold.'",
+    "acceptedAnswers": [
+      "O quarto está frio.",
+      "o quarto está frio.",
+      "O quarto esta frio.",
+      "o quarto esta frio.",
+      "O quarto está frio",
+      "o quarto está frio"
+    ],
+    "hint": "O quarto = the room. Está = is. Frio = cold."
+  },
+  {
+    "id": "pt-021-ex-009",
+    "type": "typing",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Eu tenho um ___.' — something is wrong and you need to report it.",
+    "acceptedAnswers": [
+      "problema",
+      "Problema"
+    ],
+    "hint": "Problema = problem — same as English."
+  },
+  {
+    "id": "pt-021-ex-010",
+    "type": "typing",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Pode ___?' — you need help from reception. What verb completes the question?",
+    "acceptedAnswers": [
+      "ajudar",
+      "Ajudar"
+    ],
+    "hint": "Ajudar = to help."
+  }
+]

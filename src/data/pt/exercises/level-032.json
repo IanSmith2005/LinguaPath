@@ -1,0 +1,193 @@
+[
+  {
+    "id": "pt-032-ex-001",
+    "type": "multiple-choice",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'chave' mean?",
+    "options": [
+      "shower",
+      "key",
+      "card",
+      "table"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "pt-032-ex-002",
+    "type": "multiple-choice",
+    "order": 2,
+    "points": 10,
+    "prompt": "The waiter says 'Carne ou peixe?' What is he asking?",
+    "options": [
+      "Tea or coffee?",
+      "Card or cash?",
+      "Meat or fish?",
+      "Starter or dessert?"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "pt-032-ex-003",
+    "type": "multiple-choice",
+    "order": 3,
+    "points": 10,
+    "prompt": "Which phrase means 'Go straight'?",
+    "options": [
+      "Vire à direita.",
+      "Siga em frente.",
+      "Pode mostrar no mapa?",
+      "Vire à esquerda."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "pt-032-ex-004",
+    "type": "multiple-choice",
+    "order": 4,
+    "points": 10,
+    "prompt": "What does 'bilhete' mean?",
+    "options": [
+      "bill",
+      "booklet",
+      "ticket",
+      "bicycle"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "pt-032-ex-005",
+    "type": "multiple-choice",
+    "order": 5,
+    "points": 10,
+    "prompt": "'Há muito barulho.' What is the problem?",
+    "options": [
+      "The room is cold.",
+      "There is a lot of noise.",
+      "The food is bad.",
+      "The water is hot."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "pt-032-ex-006",
+    "type": "multiple-choice",
+    "order": 6,
+    "points": 10,
+    "prompt": "Which word means 'beautiful'?",
+    "options": [
+      "famoso",
+      "bonito",
+      "grande",
+      "perto"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "pt-032-ex-007",
+    "type": "typing",
+    "order": 7,
+    "points": 15,
+    "prompt": "Check into the hotel. Tell them you have a reservation and will stay two nights.",
+    "acceptedAnswers": [
+      "Eu tenho uma reserva. Eu fico duas noites.",
+      "eu tenho uma reserva. eu fico duas noites.",
+      "Eu tenho uma reserva. Fico duas noites."
+    ]
+  },
+  {
+    "id": "pt-032-ex-008",
+    "type": "typing",
+    "order": 8,
+    "points": 15,
+    "prompt": "Something went wrong in your room. Say 'I have a problem. The room is cold.'",
+    "acceptedAnswers": [
+      "Eu tenho um problema. O quarto está frio.",
+      "eu tenho um problema. o quarto está frio.",
+      "Eu tenho um problema. O quarto esta frio."
+    ]
+  },
+  {
+    "id": "pt-032-ex-009",
+    "type": "typing",
+    "order": 9,
+    "points": 15,
+    "prompt": "Ask for the wifi password.",
+    "acceptedAnswers": [
+      "Qual é a senha do wifi?",
+      "qual é a senha do wifi?",
+      "Qual e a senha do wifi?",
+      "qual e a senha do wifi?"
+    ]
+  },
+  {
+    "id": "pt-032-ex-010",
+    "type": "typing",
+    "order": 10,
+    "points": 15,
+    "prompt": "You're lost. Ask a local to show you on the map.",
+    "acceptedAnswers": [
+      "Pode mostrar no mapa?",
+      "pode mostrar no mapa?",
+      "Pode mostrar no mapa"
+    ]
+  },
+  {
+    "id": "pt-032-ex-011",
+    "type": "typing",
+    "order": 11,
+    "points": 15,
+    "prompt": "At the restaurant, ask to see the menu then order water.",
+    "acceptedAnswers": [
+      "Posso ver o menu? Eu quero água.",
+      "posso ver o menu? eu quero água.",
+      "Posso ver o menu? Eu quero agua."
+    ]
+  },
+  {
+    "id": "pt-032-ex-012",
+    "type": "typing",
+    "order": 12,
+    "points": 15,
+    "prompt": "Ask for the bill and say you want to pay by card.",
+    "acceptedAnswers": [
+      "A conta, por favor. Posso pagar com cartão?",
+      "a conta, por favor. posso pagar com cartão?",
+      "A conta, por favor. Posso pagar com cartao?"
+    ]
+  },
+  {
+    "id": "pt-032-ex-013",
+    "type": "typing",
+    "order": 13,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Vire à ___.' — the restaurant is on the right.",
+    "acceptedAnswers": [
+      "direita",
+      "Direita"
+    ]
+  },
+  {
+    "id": "pt-032-ex-014",
+    "type": "typing",
+    "order": 14,
+    "points": 15,
+    "prompt": "Fill in the gap: 'A viagem é ___.' — the metro ride is very short.",
+    "acceptedAnswers": [
+      "curta",
+      "Curta"
+    ]
+  },
+  {
+    "id": "pt-032-ex-015",
+    "type": "typing",
+    "order": 15,
+    "points": 15,
+    "prompt": "You loved the city. Tell a local 'I like Lisbon. It is very beautiful.'",
+    "acceptedAnswers": [
+      "Eu gosto de Lisboa. É muito bonito.",
+      "eu gosto de Lisboa. é muito bonito.",
+      "Eu gosto de Lisboa. E muito bonito."
+    ]
+  }
+]
