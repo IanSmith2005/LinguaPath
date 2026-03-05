@@ -1,0 +1,157 @@
+[
+  {
+    "id": "pt-012-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-012",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'ajuda' mean?",
+    "options": [
+      "airport",
+      "area",
+      "help",
+      "address"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Ajuda' = help. 'Preciso de ajuda' = I need help."
+  },
+  {
+    "id": "pt-012-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-012",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'problema' mean?",
+    "options": [
+      "problem",
+      "platform",
+      "programme",
+      "passport"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Problema' = problem — same as English, just the spelling differs."
+  },
+  {
+    "id": "pt-012-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-012",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'perdido' mean?",
+    "options": [
+      "tired",
+      "lost",
+      "late",
+      "worried"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Perdido' (m) / 'perdida' (f) = lost. 'Estou perdido' = I am lost."
+  },
+  {
+    "id": "pt-012-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-012",
+    "order": 4,
+    "points": 10,
+    "prompt": "What does 'procurar' mean?",
+    "options": [
+      "to find",
+      "to look for / to search",
+      "to ask",
+      "to wait"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Procurar' = to look for or search. 'Eu procuro o portão' = I am looking for the gate."
+  },
+  {
+    "id": "pt-012-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-012",
+    "order": 5,
+    "points": 10,
+    "prompt": "What does 'informação' mean?",
+    "options": [
+      "information",
+      "instruction",
+      "invitation",
+      "introduction"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Informação' = information. Look for this sign at airports and train stations."
+  },
+  {
+    "id": "pt-012-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-012",
+    "order": 6,
+    "points": 10,
+    "prompt": "You've been walking in circles for ten minutes. Your gate is nowhere. Which phrase best describes your situation?",
+    "options": [
+      "Eu falo português.",
+      "Estou perdido.",
+      "O voo está atrasado.",
+      "Boa tarde!"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Estou perdido' = I am lost — the most useful phrase when you can't find your way."
+  },
+  {
+    "id": "pt-012-ex-007",
+    "type": "typing",
+    "levelId": "pt-012",
+    "order": 7,
+    "points": 15,
+    "prompt": "You spot the information desk. How do you say 'I need help' in Portuguese?",
+    "acceptedAnswers": [
+      "Preciso de ajuda",
+      "preciso de ajuda",
+      "Preciso de ajuda.",
+      "preciso de ajuda."
+    ],
+    "hint": "'Preciso de' = I need. 'Ajuda' = help."
+  },
+  {
+    "id": "pt-012-ex-008",
+    "type": "typing",
+    "levelId": "pt-012",
+    "order": 8,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Estou ___!' — you've been walking in circles. What word means 'lost'?",
+    "acceptedAnswers": [
+      "perdido",
+      "Perdido",
+      "perdida",
+      "Perdida"
+    ],
+    "hint": "Perdido (male) / Perdida (female) = lost."
+  },
+  {
+    "id": "pt-012-ex-009",
+    "type": "typing",
+    "levelId": "pt-012",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Preciso de ___.' — you need assistance. What word fills the blank?",
+    "acceptedAnswers": [
+      "ajuda",
+      "Ajuda"
+    ],
+    "hint": "Ajuda = help."
+  },
+  {
+    "id": "pt-012-ex-010",
+    "type": "typing",
+    "levelId": "pt-012",
+    "order": 10,
+    "points": 15,
+    "prompt": "You walk up to the information desk. Say in Portuguese: 'I need information. I am lost.'",
+    "acceptedAnswers": [
+      "Preciso de informação. Estou perdido.",
+      "preciso de informação. estou perdido.",
+      "Preciso de informacao. Estou perdido.",
+      "Preciso de informação. Estou perdida.",
+      "preciso de informação. estou perdida."
+    ],
+    "hint": "Preciso de informação + Estou perdido/a."
+  }
+]

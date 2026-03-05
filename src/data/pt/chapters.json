@@ -1,0 +1,242 @@
+[
+  {
+    "id": "pt-ch-001", "order": 1, "act": 1, "actTitle": "First Contact", "actLevel": "A1 Beginner",
+    "flag": "🇵🇹", "icon": "🛬", "colorClass": "bg-green-500",
+    "title": "Arrival in Europe",
+    "description": "Touch down in Lisbon. Navigate the airport, exchange your first greetings, and introduce yourself to the world.",
+    "location": { "lat": 38.72, "lng": -9.14, "label": "Lisbon, Portugal" },
+    "levelIds": ["pt-001","pt-002","pt-003","pt-004","pt-005","pt-006","pt-007","pt-008","pt-009","pt-010","pt-011","pt-012","pt-013","pt-014","pt-015","pt-016"]
+  },
+  {
+    "id": "pt-ch-002", "order": 2, "act": 1, "actTitle": "First Contact", "actLevel": "A1 Beginner",
+    "flag": "🇵🇹", "icon": "🗺️", "colorClass": "bg-green-500",
+    "title": "Asking for Directions",
+    "description": "Wander the fairy-tale streets of Sintra. Learn to ask where things are and understand the answers.",
+    "location": { "lat": 38.80, "lng": -9.39, "label": "Sintra, Portugal" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-003", "order": 3, "act": 1, "actTitle": "First Contact", "actLevel": "A1 Beginner",
+    "flag": "🇪🇸", "icon": "🏨", "colorClass": "bg-green-500",
+    "title": "Hostel Life",
+    "description": "Check into a Madrid hostel buzzing with travellers. Talk about where you're from and what languages you speak.",
+    "location": { "lat": 40.42, "lng": -3.70, "label": "Madrid, Spain" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-004", "order": 4, "act": 1, "actTitle": "First Contact", "actLevel": "A1 Beginner",
+    "flag": "🇮🇹", "icon": "🍝", "colorClass": "bg-green-500",
+    "title": "Ordering Food",
+    "description": "Sit down at a Roman trattoria. Order your meal, ask about the menu, and handle simple transactions.",
+    "location": { "lat": 41.90, "lng": 12.50, "label": "Rome, Italy" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-005", "order": 5, "act": 1, "actTitle": "First Contact", "actLevel": "A1 Beginner",
+    "flag": "🇳🇱", "icon": "🛍️", "colorClass": "bg-green-500",
+    "title": "Shopping Basics",
+    "description": "Browse Amsterdam's famous markets. Master numbers, prices, and sizes while buying clothes and souvenirs.",
+    "location": { "lat": 52.37, "lng": 4.90, "label": "Amsterdam, Netherlands" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-006", "order": 6, "act": 1, "actTitle": "First Contact", "actLevel": "A1 Beginner",
+    "flag": "🇧🇪", "icon": "☀️", "colorClass": "bg-green-500",
+    "title": "Daily Routine",
+    "description": "Settle into Brussels for a week. Learn to talk about your daily habits and simple everyday life.",
+    "location": { "lat": 50.85, "lng": 4.35, "label": "Brussels, Belgium" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-007", "order": 7, "act": 2, "actTitle": "Building Independence", "actLevel": "A2 Elementary",
+    "flag": "🇧🇷", "icon": "🎉", "colorClass": "bg-blue-500",
+    "title": "Making Friends",
+    "description": "Cross the Atlantic to Rio. Talk about your hobbies, accept invitations, and navigate Brazilian social life.",
+    "location": { "lat": -22.91, "lng": -43.17, "label": "Rio de Janeiro, Brazil" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-008", "order": 8, "act": 2, "actTitle": "Building Independence", "actLevel": "A2 Elementary",
+    "flag": "🇧🇷", "icon": "🚇", "colorClass": "bg-blue-500",
+    "title": "Getting Around a Big City",
+    "description": "Navigate São Paulo's sprawling metro system. Buy tickets, read signs, and ask for help when lost.",
+    "location": { "lat": -23.55, "lng": -46.63, "label": "São Paulo, Brazil" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-009", "order": 9, "act": 2, "actTitle": "Building Independence", "actLevel": "A2 Elementary",
+    "flag": "🇺🇸", "icon": "🌎", "colorClass": "bg-blue-500",
+    "title": "Brazilian Community Abroad",
+    "description": "Visit the Brazilian community in Miami. Explore cultural identity and expat conversations.",
+    "location": { "lat": 25.77, "lng": -80.20, "label": "Miami, USA" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-010", "order": 10, "act": 2, "actTitle": "Building Independence", "actLevel": "A2 Elementary",
+    "flag": "🇫🇷", "icon": "😤", "colorClass": "bg-blue-500",
+    "title": "Travel Problems",
+    "description": "Lost luggage at Charles de Gaulle. Handle misunderstandings, make complaints, and resolve problems in Paris.",
+    "location": { "lat": 48.86, "lng": 2.35, "label": "Paris, France" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-011", "order": 11, "act": 2, "actTitle": "Building Independence", "actLevel": "A2 Elementary",
+    "flag": "🇲🇽", "icon": "🎭", "colorClass": "bg-blue-500",
+    "title": "Celebrations & Traditions",
+    "description": "Arrive during Día de los Muertos in Mexico City. Discuss holidays, customs, and local traditions.",
+    "location": { "lat": 19.43, "lng": -99.13, "label": "Mexico City, Mexico" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-012", "order": 12, "act": 2, "actTitle": "Building Independence", "actLevel": "A2 Elementary",
+    "flag": "🇦🇷", "icon": "⚽", "colorClass": "bg-blue-500",
+    "title": "Sports & Entertainment",
+    "description": "Watch football in Buenos Aires and debate music, movies, and games with passionate locals.",
+    "location": { "lat": -34.61, "lng": -58.44, "label": "Buenos Aires, Argentina" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-013", "order": 13, "act": 3, "actTitle": "Personal Depth", "actLevel": "B1 Intermediate",
+    "flag": "🇲🇦", "icon": "🕌", "colorClass": "bg-teal-500",
+    "title": "Cultural Differences",
+    "description": "Wander Marrakech's medina. Discuss contrasting lifestyles, traditions, and what makes each culture unique.",
+    "location": { "lat": 31.63, "lng": -7.99, "label": "Marrakech, Morocco" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-014", "order": 14, "act": 3, "actTitle": "Personal Depth", "actLevel": "B1 Intermediate",
+    "flag": "🇹🇷", "icon": "🏛️", "colorClass": "bg-teal-500",
+    "title": "History & Travel Stories",
+    "description": "Explore Istanbul's layered civilisations. Recount past experiences and tell travel stories with depth.",
+    "location": { "lat": 41.01, "lng": 28.98, "label": "Istanbul, Turkey" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-015", "order": 15, "act": 3, "actTitle": "Personal Depth", "actLevel": "B1 Intermediate",
+    "flag": "🇯🇵", "icon": "💼", "colorClass": "bg-teal-500",
+    "title": "Workplace Conversations",
+    "description": "Join a team meeting in a Tokyo office. Talk about responsibilities, collaboration, and professional life.",
+    "location": { "lat": 35.68, "lng": 139.69, "label": "Tokyo, Japan" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-016", "order": 16, "act": 3, "actTitle": "Personal Depth", "actLevel": "B1 Intermediate",
+    "flag": "🇨🇦", "icon": "🎓", "colorClass": "bg-teal-500",
+    "title": "Education & Career Paths",
+    "description": "Study at McGill in Montreal. Discuss ambitions, studies, and the future with classmates from across the globe.",
+    "location": { "lat": 45.50, "lng": -73.57, "label": "Montreal, Canada" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-017", "order": 17, "act": 3, "actTitle": "Personal Depth", "actLevel": "B1 Intermediate",
+    "flag": "🇦🇺", "icon": "🌿", "colorClass": "bg-teal-500",
+    "title": "Nature & Environment",
+    "description": "Trek near Sydney's Blue Mountains. Describe landscapes, discuss environmental issues and conservation.",
+    "location": { "lat": -33.87, "lng": 151.21, "label": "Sydney, Australia" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-018", "order": 18, "act": 3, "actTitle": "Personal Depth", "actLevel": "B1 Intermediate",
+    "flag": "🇰🇪", "icon": "🤝", "colorClass": "bg-teal-500",
+    "title": "Community & Volunteering",
+    "description": "Volunteer in Nairobi. Talk about social causes, community work, and why you choose to help others.",
+    "location": { "lat": -1.29, "lng": 36.82, "label": "Nairobi, Kenya" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-019", "order": 19, "act": 4, "actTitle": "Complex Interaction", "actLevel": "B2 Upper-Intermediate",
+    "flag": "🇩🇪", "icon": "💻", "colorClass": "bg-orange-500",
+    "title": "Innovation & Technology",
+    "description": "Attend a tech conference in Berlin. Discuss digital transformation, AI, and the future of work.",
+    "location": { "lat": 52.52, "lng": 13.40, "label": "Berlin, Germany" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-020", "order": 20, "act": 4, "actTitle": "Complex Interaction", "actLevel": "B2 Upper-Intermediate",
+    "flag": "🇸🇪", "icon": "⚖️", "colorClass": "bg-orange-500",
+    "title": "Society & Equality",
+    "description": "Debate social policy in Stockholm. Articulate opinions on equality, welfare systems, and fairness.",
+    "location": { "lat": 59.33, "lng": 18.07, "label": "Stockholm, Sweden" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-021", "order": 21, "act": 4, "actTitle": "Complex Interaction", "actLevel": "B2 Upper-Intermediate",
+    "flag": "🇦🇪", "icon": "🏗️", "colorClass": "bg-orange-500",
+    "title": "Business & Negotiation",
+    "description": "Enter a Dubai boardroom. Handle formal meetings, propose deals, and negotiate with confidence.",
+    "location": { "lat": 25.20, "lng": 55.27, "label": "Dubai, UAE" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-022", "order": 22, "act": 4, "actTitle": "Complex Interaction", "actLevel": "B2 Upper-Intermediate",
+    "flag": "🇮🇳", "icon": "📊", "colorClass": "bg-orange-500",
+    "title": "Global Economy",
+    "description": "Visit Mumbai's financial district. Discuss trade, development, and the forces shaping the global economy.",
+    "location": { "lat": 19.08, "lng": 72.88, "label": "Mumbai, India" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-023", "order": 23, "act": 4, "actTitle": "Complex Interaction", "actLevel": "B2 Upper-Intermediate",
+    "flag": "🇿🇦", "icon": "🌍", "colorClass": "bg-orange-500",
+    "title": "Global Challenges",
+    "description": "Meet activists in Cape Town. Discuss climate change, inequality, and our collective responsibility.",
+    "location": { "lat": -33.93, "lng": 18.42, "label": "Cape Town, South Africa" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-024", "order": 24, "act": 4, "actTitle": "Complex Interaction", "actLevel": "B2 Upper-Intermediate",
+    "flag": "🇨🇳", "icon": "🤲", "colorClass": "bg-orange-500",
+    "title": "International Cooperation",
+    "description": "Join a cross-cultural summit in Shanghai. Navigate diplomacy and partnership across cultural divides.",
+    "location": { "lat": 31.23, "lng": 121.47, "label": "Shanghai, China" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-025", "order": 25, "act": 5, "actTitle": "Advanced Fluency", "actLevel": "C1",
+    "flag": "🇬🇧", "icon": "📰", "colorClass": "bg-purple-500",
+    "title": "Media & Public Opinion",
+    "description": "Analyse news and narratives in London. Critique media, shape arguments, and discuss public discourse.",
+    "location": { "lat": 51.51, "lng": -0.13, "label": "London, United Kingdom" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-026", "order": 26, "act": 5, "actTitle": "Advanced Fluency", "actLevel": "C1",
+    "flag": "🇸🇬", "icon": "🎯", "colorClass": "bg-purple-500",
+    "title": "Leadership & Strategy",
+    "description": "Lead a strategy session in Singapore. Present complex ideas and guide high-stakes discussions.",
+    "location": { "lat": 1.35, "lng": 103.82, "label": "Singapore" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-027", "order": 27, "act": 5, "actTitle": "Advanced Fluency", "actLevel": "C1",
+    "flag": "🇨🇭", "icon": "🕊️", "colorClass": "bg-purple-500",
+    "title": "Diplomacy & Policy",
+    "description": "Represent your position at a Geneva summit. Master the language of international negotiation and policy.",
+    "location": { "lat": 46.20, "lng": 6.14, "label": "Geneva, Switzerland" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-028", "order": 28, "act": 5, "actTitle": "Advanced Fluency", "actLevel": "C1",
+    "flag": "🇰🇷", "icon": "🎎", "colorClass": "bg-purple-500",
+    "title": "Innovation & Culture",
+    "description": "Navigate Seoul's collision of ancient tradition and cutting-edge innovation. Balance past and future in conversation.",
+    "location": { "lat": 37.57, "lng": 126.98, "label": "Seoul, South Korea" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-029", "order": 29, "act": 5, "actTitle": "Advanced Fluency", "actLevel": "C1",
+    "flag": "🌐", "icon": "⚡", "colorClass": "bg-purple-500",
+    "title": "Crisis Management",
+    "description": "Coordinate a global emergency response from a ship in international waters. Communicate decisively under pressure.",
+    "location": { "lat": 15.0, "lng": 165.0, "label": "International Waters, Pacific" },
+    "levelIds": []
+  },
+  {
+    "id": "pt-ch-030", "order": 30, "act": 6, "actTitle": "World Citizen", "actLevel": "C1+ Mastery",
+    "flag": "🌍", "icon": "🌐", "colorClass": "bg-yellow-500",
+    "title": "Global Unity",
+    "description": "The journey ends at the edge of the world. You communicate effortlessly — personal, professional, academic, diplomatic. You are fluent.",
+    "location": { "lat": -82.0, "lng": 0.0, "label": "Antarctica — The Final Frontier" },
+    "levelIds": []
+  }
+]

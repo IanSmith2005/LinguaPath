@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pt-009-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-009",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'onde' mean?",
+    "options": [
+      "when",
+      "where",
+      "who",
+      "which"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Onde' = where. It starts almost every directions question."
+  },
+  {
+    "id": "pt-009-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-009",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'esquerda' mean?",
+    "options": [
+      "straight ahead",
+      "right",
+      "left",
+      "exit"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Esquerda' = left. 'À esquerda' = to the left."
+  },
+  {
+    "id": "pt-009-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-009",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'direita' mean?",
+    "options": [
+      "left",
+      "right",
+      "straight ahead",
+      "near"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Direita' = right. Think of 'direct' — the right way."
+  },
+  {
+    "id": "pt-009-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-009",
+    "order": 4,
+    "points": 10,
+    "prompt": "What does 'frente' mean?",
+    "options": [
+      "far",
+      "front / straight ahead",
+      "back",
+      "left"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Em frente' = straight ahead / in front."
+  },
+  {
+    "id": "pt-009-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-009",
+    "order": 5,
+    "points": 10,
+    "prompt": "What does 'perto' mean?",
+    "options": [
+      "far",
+      "there",
+      "here",
+      "near"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Perto' = near / close. Opposite: 'longe' = far."
+  },
+  {
+    "id": "pt-009-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-009",
+    "order": 6,
+    "points": 10,
+    "prompt": "You ask a staff member for the gate. She points and says 'Vá à esquerda.' Which way do you go?",
+    "options": [
+      "Straight ahead",
+      "To the right",
+      "To the left",
+      "Back the way you came"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Vá à esquerda' = go to the left."
+  },
+  {
+    "id": "pt-009-ex-007",
+    "type": "typing",
+    "levelId": "pt-009",
+    "order": 7,
+    "points": 15,
+    "prompt": "You need to find the exit. How do you ask 'Where is the exit?' in Portuguese? Start with 'Onde é'.",
+    "acceptedAnswers": [
+      "Onde é a saída",
+      "onde é a saída",
+      "Onde é a saída?",
+      "onde é a saída?",
+      "Onde e a saida",
+      "onde e a saida",
+      "Onde e a saida?",
+      "onde e a saida?"
+    ],
+    "hint": "'Saída' = exit. 'Onde é' = where is."
+  },
+  {
+    "id": "pt-009-ex-008",
+    "type": "typing",
+    "levelId": "pt-009",
+    "order": 8,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Vá à ___.' — the agent points you right. What direction word fills the gap?",
+    "acceptedAnswers": [
+      "direita",
+      "Direita"
+    ],
+    "hint": "Direita = right. À direita = to the right."
+  },
+  {
+    "id": "pt-009-ex-009",
+    "type": "typing",
+    "levelId": "pt-009",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: '___ é a saída?' — you're looking for the exit. What question word starts this sentence?",
+    "acceptedAnswers": [
+      "Onde",
+      "onde"
+    ],
+    "hint": "Onde = where. It starts all 'where is' questions."
+  },
+  {
+    "id": "pt-009-ex-010",
+    "type": "typing",
+    "levelId": "pt-009",
+    "order": 10,
+    "points": 15,
+    "prompt": "You spot a gate agent. Ask: 'Where is gate 5? Is it nearby?'",
+    "acceptedAnswers": [
+      "Onde é o portão 5? É perto?",
+      "onde é o portão 5? é perto?",
+      "Onde e o portao 5? E perto?",
+      "Onde é o portão 5? Fica perto?"
+    ],
+    "hint": "Two questions: Onde é o portão 5? + É perto?"
+  }
+]

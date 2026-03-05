@@ -1,0 +1,162 @@
+[
+  {
+    "id": "pt-014-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-014",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'pagar' mean?",
+    "options": [
+      "to wait",
+      "to pay",
+      "to pack",
+      "to park"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Pagar' = to pay. 'Quero pagar' = I want to pay."
+  },
+  {
+    "id": "pt-014-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-014",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'dinheiro' mean?",
+    "options": [
+      "dinner",
+      "direction",
+      "money",
+      "document"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Dinheiro' = money."
+  },
+  {
+    "id": "pt-014-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-014",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'cartão' mean?",
+    "options": [
+      "carton",
+      "cartoon",
+      "cash",
+      "card"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Cartão' = card — as in debit or credit card."
+  },
+  {
+    "id": "pt-014-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-014",
+    "order": 4,
+    "points": 10,
+    "prompt": "What does 'caro' mean?",
+    "options": [
+      "cheap",
+      "careful",
+      "expensive",
+      "rare"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Caro' = expensive. Opposite: 'barato' = cheap."
+  },
+  {
+    "id": "pt-014-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-014",
+    "order": 5,
+    "points": 10,
+    "prompt": "What does 'barato' mean?",
+    "options": [
+      "broken",
+      "cheap",
+      "bad",
+      "busy"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Barato' = cheap / inexpensive."
+  },
+  {
+    "id": "pt-014-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-014",
+    "order": 6,
+    "points": 10,
+    "prompt": "The taxi arrives at your hotel. The driver quotes the fare — it seems high. Your friend whispers a word. Which one means 'expensive'?",
+    "options": [
+      "barato",
+      "caro",
+      "dinheiro",
+      "cartão"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Caro' = expensive. 'Barato' = cheap."
+  },
+  {
+    "id": "pt-014-ex-007",
+    "type": "typing",
+    "levelId": "pt-014",
+    "order": 7,
+    "points": 15,
+    "prompt": "You don't have cash. How do you ask 'Can I pay with card?' in Portuguese?",
+    "acceptedAnswers": [
+      "Posso pagar com cartão",
+      "posso pagar com cartão",
+      "Posso pagar com cartão?",
+      "posso pagar com cartão?",
+      "Posso pagar com cartao",
+      "posso pagar com cartao",
+      "Posso pagar com cartao?",
+      "posso pagar com cartao?"
+    ],
+    "hint": "'Posso' = can I. 'Pagar com cartão' = pay with card."
+  },
+  {
+    "id": "pt-014-ex-008",
+    "type": "typing",
+    "levelId": "pt-014",
+    "order": 8,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Posso ___ com cartão?' — you want to use your bank card. What verb fills the gap?",
+    "acceptedAnswers": [
+      "pagar",
+      "Pagar"
+    ],
+    "hint": "Pagar = to pay."
+  },
+  {
+    "id": "pt-014-ex-009",
+    "type": "typing",
+    "levelId": "pt-014",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'É muito ___!' — you're shocked by the taxi fare. What word means 'expensive'?",
+    "acceptedAnswers": [
+      "caro",
+      "Caro"
+    ],
+    "hint": "Caro = expensive. The opposite is barato."
+  },
+  {
+    "id": "pt-014-ex-010",
+    "type": "typing",
+    "levelId": "pt-014",
+    "order": 10,
+    "points": 15,
+    "prompt": "You're paying for a souvenir with only your card. Ask the shopkeeper: 'Do you accept card?'",
+    "acceptedAnswers": [
+      "Aceita cartão",
+      "aceita cartão",
+      "Aceita cartão?",
+      "aceita cartão?",
+      "Aceita cartao",
+      "aceita cartao",
+      "Aceita cartao?",
+      "aceita cartao?"
+    ],
+    "hint": "Aceita = do you accept. Cartão = card."
+  }
+]

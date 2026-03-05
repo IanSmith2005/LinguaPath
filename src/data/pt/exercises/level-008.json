@@ -1,0 +1,156 @@
+[
+  {
+    "id": "pt-008-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-008",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'aeroporto' mean?",
+    "options": [
+      "airline",
+      "airport",
+      "airplane",
+      "arrival"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Aeroporto' = airport. You're standing in one right now."
+  },
+  {
+    "id": "pt-008-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-008",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'voo' mean?",
+    "options": [
+      "view",
+      "flight",
+      "visit",
+      "voyage"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Voo' = flight. 'O meu voo' = my flight."
+  },
+  {
+    "id": "pt-008-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-008",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'bilhete' mean?",
+    "options": [
+      "baggage",
+      "boarding pass",
+      "ticket",
+      "bill"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Bilhete' = ticket — for a flight, bus, or any transport."
+  },
+  {
+    "id": "pt-008-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-008",
+    "order": 4,
+    "points": 10,
+    "prompt": "What does 'passaporte' mean?",
+    "options": [
+      "platform",
+      "passport",
+      "password",
+      "passage"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Passaporte' = passport. Very similar to English!"
+  },
+  {
+    "id": "pt-008-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-008",
+    "order": 5,
+    "points": 10,
+    "prompt": "What does 'mala' mean?",
+    "options": [
+      "map",
+      "mail",
+      "suitcase",
+      "mark"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Mala' = suitcase or bag."
+  },
+  {
+    "id": "pt-008-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-008",
+    "order": 6,
+    "points": 10,
+    "prompt": "You approach passport control. The border officer holds out his hand and says 'Passaporte, por favor.' What does he want?",
+    "options": [
+      "Your boarding pass",
+      "Your ticket",
+      "Your passport",
+      "Your suitcase"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Passaporte, por favor' = Passport, please."
+  },
+  {
+    "id": "pt-008-ex-007",
+    "type": "typing",
+    "levelId": "pt-008",
+    "order": 7,
+    "points": 15,
+    "prompt": "Your bag arrives at the baggage carousel — a big black one. How do you say 'My suitcase is black' in Portuguese?",
+    "acceptedAnswers": [
+      "Minha mala é preta",
+      "minha mala é preta",
+      "Minha mala e preta",
+      "minha mala e preta",
+      "Minha mala é preta.",
+      "minha mala é preta."
+    ],
+    "hint": "'Minha' = my (female noun). 'Preta' = black."
+  },
+  {
+    "id": "pt-008-ex-008",
+    "type": "typing",
+    "levelId": "pt-008",
+    "order": 8,
+    "points": 15,
+    "prompt": "Fill in the gap: 'O meu ___ está na mala.' — your passport is packed. What document fills the gap?",
+    "acceptedAnswers": [
+      "passaporte",
+      "Passaporte"
+    ],
+    "hint": "Passaporte = passport."
+  },
+  {
+    "id": "pt-008-ex-009",
+    "type": "typing",
+    "levelId": "pt-008",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'O ___ está atrasado.' — the flight is delayed. What word fills the blank?",
+    "acceptedAnswers": [
+      "voo",
+      "Voo"
+    ],
+    "hint": "Voo = flight."
+  },
+  {
+    "id": "pt-008-ex-010",
+    "type": "typing",
+    "levelId": "pt-008",
+    "order": 10,
+    "points": 15,
+    "prompt": "You're at check-in. Translate: 'Here is my ticket and my passport.'",
+    "acceptedAnswers": [
+      "Aqui está o meu bilhete e o meu passaporte",
+      "aqui está o meu bilhete e o meu passaporte",
+      "Aqui está meu bilhete e meu passaporte",
+      "aqui está meu bilhete e meu passaporte"
+    ],
+    "hint": "Aqui está = here is. Bilhete = ticket. Passaporte = passport."
+  }
+]

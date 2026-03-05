@@ -1,0 +1,231 @@
+[
+  {
+    "id": "pt-016-ex-001",
+    "type": "typing",
+    "levelId": "pt-016",
+    "order": 1,
+    "points": 15,
+    "prompt": "Your second morning. The hotel receptionist greets you at 8am. How do you reply?",
+    "acceptedAnswers": [
+      "Bom dia",
+      "bom dia",
+      "Bom dia!",
+      "bom dia!"
+    ]
+  },
+  {
+    "id": "pt-016-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-016",
+    "order": 2,
+    "points": 10,
+    "prompt": "You need to get back to the airport. Which sentence means 'I need a taxi'?",
+    "options": [
+      "Eu falo português.",
+      "Preciso de um táxi.",
+      "É longe daqui?",
+      "Eu espero aqui."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "pt-016-ex-003",
+    "type": "typing",
+    "levelId": "pt-016",
+    "order": 3,
+    "points": 15,
+    "prompt": "The border officer holds out his hand. What document does he want? Type the Portuguese word.",
+    "acceptedAnswers": [
+      "Passaporte",
+      "passaporte"
+    ]
+  },
+  {
+    "id": "pt-016-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-016",
+    "order": 4,
+    "points": 10,
+    "prompt": "The departures board shows 'Voo atrasado.' What does this mean?",
+    "options": [
+      "Flight on time",
+      "Flight cancelled",
+      "Flight delayed",
+      "Flight boarding now"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "pt-016-ex-005",
+    "type": "typing",
+    "levelId": "pt-016",
+    "order": 5,
+    "points": 15,
+    "prompt": "You've been wandering the terminal for fifteen minutes. How do you tell a staff member 'I am lost'?",
+    "acceptedAnswers": [
+      "Estou perdido",
+      "estou perdido",
+      "Estou perdido.",
+      "estou perdido.",
+      "Estou perdida",
+      "estou perdida"
+    ]
+  },
+  {
+    "id": "pt-016-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-016",
+    "order": 6,
+    "points": 10,
+    "prompt": "Someone asks 'É longe daqui?' What are they asking?",
+    "options": [
+      "Is it in the city centre?",
+      "Is it far from here?",
+      "Is it near the exit?",
+      "Is it at the gate?"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "pt-016-ex-007",
+    "type": "typing",
+    "levelId": "pt-016",
+    "order": 7,
+    "points": 15,
+    "prompt": "You finish your coffee at the airport café. You want to pay. How do you say 'I want to pay'?",
+    "acceptedAnswers": [
+      "Quero pagar",
+      "quero pagar",
+      "Quero pagar.",
+      "quero pagar.",
+      "Eu quero pagar",
+      "eu quero pagar"
+    ]
+  },
+  {
+    "id": "pt-016-ex-008",
+    "type": "multiple-choice",
+    "levelId": "pt-016",
+    "order": 8,
+    "points": 10,
+    "prompt": "Lucas messages you: 'Eu chego às oito.' What does he mean?",
+    "options": [
+      "I left at eight.",
+      "I arrived at eight.",
+      "I arrive at eight.",
+      "I wait at eight."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "pt-016-ex-009",
+    "type": "typing",
+    "levelId": "pt-016",
+    "order": 9,
+    "points": 15,
+    "prompt": "A gate agent says something fast. You don't catch it. What do you say?",
+    "acceptedAnswers": [
+      "Eu não entendo",
+      "eu não entendo",
+      "Não entendo",
+      "não entendo",
+      "Eu nao entendo",
+      "nao entendo",
+      "Pode repetir",
+      "pode repetir",
+      "Pode repetir?",
+      "pode repetir?"
+    ]
+  },
+  {
+    "id": "pt-016-ex-010",
+    "type": "multiple-choice",
+    "levelId": "pt-016",
+    "order": 10,
+    "points": 10,
+    "prompt": "Which sentence means 'The plane leaves now'?",
+    "options": [
+      "O avião sai agora.",
+      "O voo está atrasado.",
+      "O embarque começa agora.",
+      "A chegada é às nove."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "pt-016-ex-011",
+    "type": "typing",
+    "levelId": "pt-016",
+    "order": 11,
+    "points": 15,
+    "prompt": "A local asks 'De que país você é?' You're from the Netherlands. How do you reply?",
+    "acceptedAnswers": [
+      "Eu sou da Holanda",
+      "eu sou da Holanda",
+      "Sou da Holanda",
+      "sou da Holanda",
+      "Eu sou da holanda",
+      "eu sou da holanda"
+    ]
+  },
+  {
+    "id": "pt-016-ex-012",
+    "type": "multiple-choice",
+    "levelId": "pt-016",
+    "order": 12,
+    "points": 10,
+    "prompt": "You want to thank someone sincerely. Which phrase is correct?",
+    "options": [
+      "Desculpe!",
+      "Por favor!",
+      "Obrigado!",
+      "Com licença!"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "pt-016-ex-013",
+    "type": "typing",
+    "levelId": "pt-016",
+    "order": 13,
+    "points": 15,
+    "prompt": "Fill in the gap: '___ pagar com cartão?' — you're at the departure café. How do you ask to pay by card?",
+    "acceptedAnswers": [
+      "Posso",
+      "posso"
+    ],
+    "hint": "Posso = can I. The full phrase is 'Posso pagar com cartão?'"
+  },
+  {
+    "id": "pt-016-ex-014",
+    "type": "typing",
+    "levelId": "pt-016",
+    "order": 14,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Eu ___ da Holanda.' — confirming your nationality at passport control. What verb goes here?",
+    "acceptedAnswers": [
+      "sou",
+      "Sou"
+    ],
+    "hint": "First person of ser: eu ___."
+  },
+  {
+    "id": "pt-016-ex-015",
+    "type": "typing",
+    "levelId": "pt-016",
+    "order": 15,
+    "points": 15,
+    "prompt": "Your flight is called. Say goodbye to the gate agent. Translate: 'Thank you! Goodbye!'",
+    "acceptedAnswers": [
+      "Obrigado! Tchau!",
+      "obrigado! tchau!",
+      "Obrigada! Tchau!",
+      "obrigada! tchau!",
+      "Obrigado! Tchau",
+      "obrigado! tchau",
+      "Muito obrigado! Tchau!",
+      "muito obrigado! tchau!"
+    ],
+    "hint": "Obrigado/a + Tchau! — a warm send-off."
+  }
+]

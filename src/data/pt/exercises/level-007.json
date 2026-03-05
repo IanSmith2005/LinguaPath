@@ -1,0 +1,192 @@
+[
+  {
+    "id": "pt-007-ex-001",
+    "type": "typing",
+    "levelId": "pt-007",
+    "order": 1,
+    "points": 15,
+    "prompt": "It's 9am and you walk into a bakery. The owner looks up at you. How do you greet them?",
+    "acceptedAnswers": [
+      "Bom dia",
+      "bom dia",
+      "Bom dia!",
+      "bom dia!"
+    ]
+  },
+  {
+    "id": "pt-007-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-007",
+    "order": 2,
+    "points": 10,
+    "prompt": "A group of tourists is blocking the doorway. You need to get past. Which phrase is correct?",
+    "options": [
+      "Obrigado!",
+      "Com licença!",
+      "Boa noite!",
+      "Não entendo!"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "pt-007-ex-003",
+    "type": "typing",
+    "levelId": "pt-007",
+    "order": 3,
+    "points": 15,
+    "prompt": "A local asks 'Como você se chama?' Tell them your name is Sofia.",
+    "acceptedAnswers": [
+      "Meu nome é Sofia",
+      "meu nome é Sofia",
+      "Eu me chamo Sofia",
+      "eu me chamo Sofia",
+      "Eu sou Sofia",
+      "eu sou Sofia",
+      "Meu nome e Sofia",
+      "meu nome e Sofia"
+    ]
+  },
+  {
+    "id": "pt-007-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-007",
+    "order": 4,
+    "points": 10,
+    "prompt": "Someone says 'Pode repetir?' What are they asking you?",
+    "options": [
+      "Can you help me?",
+      "Can you repeat?",
+      "Can you understand me?",
+      "Can you speak more slowly?"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "pt-007-ex-005",
+    "type": "typing",
+    "levelId": "pt-007",
+    "order": 5,
+    "points": 15,
+    "prompt": "You step out of a restaurant at 7pm. The owner waves. How do you say goodbye?",
+    "acceptedAnswers": [
+      "Tchau",
+      "tchau",
+      "Tchau!",
+      "tchau!"
+    ]
+  },
+  {
+    "id": "pt-007-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-007",
+    "order": 6,
+    "points": 10,
+    "prompt": "Someone extends their hand and says 'Prazer em conhecer você.' What are they saying?",
+    "options": [
+      "Thank you very much.",
+      "Sorry for the trouble.",
+      "Nice to meet you.",
+      "See you tomorrow."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "pt-007-ex-007",
+    "type": "typing",
+    "levelId": "pt-007",
+    "order": 7,
+    "points": 15,
+    "prompt": "You're walking and accidentally step on someone's foot. What do you say?",
+    "acceptedAnswers": [
+      "Desculpe",
+      "desculpe",
+      "Desculpe!",
+      "desculpe!"
+    ]
+  },
+  {
+    "id": "pt-007-ex-008",
+    "type": "multiple-choice",
+    "levelId": "pt-007",
+    "order": 8,
+    "points": 10,
+    "prompt": "A hostel guest says 'Eu sou brasileiro.' What does this tell you?",
+    "options": [
+      "He speaks Brazilian.",
+      "He is from Brazil.",
+      "He likes Brazil.",
+      "Brazil is a great country."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "pt-007-ex-009",
+    "type": "typing",
+    "levelId": "pt-007",
+    "order": 9,
+    "points": 15,
+    "prompt": "Someone asks if you can come tomorrow. You're not sure. How do you say 'Maybe' in Portuguese?",
+    "acceptedAnswers": [
+      "Talvez",
+      "talvez",
+      "Talvez!",
+      "talvez!"
+    ]
+  },
+  {
+    "id": "pt-007-ex-010",
+    "type": "multiple-choice",
+    "levelId": "pt-007",
+    "order": 10,
+    "points": 10,
+    "prompt": "You want to say you're from the Netherlands. Which sentence is correct?",
+    "options": [
+      "Eu sou brasileiro.",
+      "Eu sou turista.",
+      "Eu sou da Holanda.",
+      "Eu não entendo."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "pt-007-ex-011",
+    "type": "typing",
+    "levelId": "pt-007",
+    "order": 11,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Desculpe, ___ entendo.' — you bumped into someone and can't follow what they say. What word goes in the blank?",
+    "acceptedAnswers": [
+      "não",
+      "Não"
+    ],
+    "hint": "Não = no/not — it negates the verb entendo."
+  },
+  {
+    "id": "pt-007-ex-012",
+    "type": "typing",
+    "levelId": "pt-007",
+    "order": 12,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Eu ___ turista.' — you're explaining why you're here. What verb 'to be' goes here?",
+    "acceptedAnswers": [
+      "sou",
+      "Sou"
+    ],
+    "hint": "Sou is the first-person form of ser (to be)."
+  },
+  {
+    "id": "pt-007-ex-013",
+    "type": "typing",
+    "levelId": "pt-007",
+    "order": 13,
+    "points": 15,
+    "prompt": "At the café, the barista says 'Bom dia!' You respond and order. Translate: 'Good morning! A coffee, please!'",
+    "acceptedAnswers": [
+      "Bom dia! Um café, por favor!",
+      "bom dia! um café, por favor!",
+      "Bom dia! Um cafe, por favor!",
+      "bom dia! um cafe, por favor!"
+    ],
+    "hint": "Greeting + um café (a coffee) + por favor (please)."
+  }
+]

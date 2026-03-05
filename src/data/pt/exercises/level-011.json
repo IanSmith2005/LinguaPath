@@ -1,0 +1,154 @@
+[
+  {
+    "id": "pt-011-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-011",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'hora' mean?",
+    "options": [
+      "today",
+      "hour / time",
+      "now",
+      "morning"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Hora' = hour or time. 'Que horas são?' = What time is it?"
+  },
+  {
+    "id": "pt-011-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-011",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'agora' mean?",
+    "options": [
+      "later",
+      "early",
+      "soon",
+      "now"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Agora' = now. 'Agora não' = not now."
+  },
+  {
+    "id": "pt-011-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-011",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'cedo' mean?",
+    "options": [
+      "late",
+      "early",
+      "now",
+      "fast"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Cedo' = early. Opposite of 'tarde' (late)."
+  },
+  {
+    "id": "pt-011-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-011",
+    "order": 4,
+    "points": 10,
+    "prompt": "What does 'tarde' mean here — 'O voo chegou tarde'?",
+    "options": [
+      "early",
+      "in the afternoon",
+      "late",
+      "soon"
+    ],
+    "correctIndex": 2,
+    "explanation": "As an adjective 'tarde' = late. As a noun it means afternoon — context tells you which!"
+  },
+  {
+    "id": "pt-011-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-011",
+    "order": 5,
+    "points": 10,
+    "prompt": "What does 'minuto' mean?",
+    "options": [
+      "moment",
+      "minute",
+      "milestone",
+      "morning"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Minuto' = minute. 'Cinco minutos' = five minutes."
+  },
+  {
+    "id": "pt-011-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-011",
+    "order": 6,
+    "points": 10,
+    "prompt": "Your flight is delayed. You walk to the gate agent and ask 'Que horas são?' What did you just ask?",
+    "options": [
+      "Is the flight delayed?",
+      "When does boarding start?",
+      "What time is it?",
+      "How many minutes?"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Que horas são?' literally means 'What hours are they?' — the standard way to ask the time."
+  },
+  {
+    "id": "pt-011-ex-007",
+    "type": "typing",
+    "levelId": "pt-011",
+    "order": 7,
+    "points": 15,
+    "prompt": "The agent holds up five fingers and says your flight leaves very soon. How do you say 'Five minutes' in Portuguese?",
+    "acceptedAnswers": [
+      "Cinco minutos",
+      "cinco minutos",
+      "Cinco minutos.",
+      "cinco minutos."
+    ],
+    "hint": "'Cinco' = five."
+  },
+  {
+    "id": "pt-011-ex-008",
+    "type": "typing",
+    "levelId": "pt-011",
+    "order": 8,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Preciso sair ___!' — you have to leave immediately. What word means 'now'?",
+    "acceptedAnswers": [
+      "agora",
+      "Agora"
+    ],
+    "hint": "Agora = now."
+  },
+  {
+    "id": "pt-011-ex-009",
+    "type": "typing",
+    "levelId": "pt-011",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Cheguei muito ___.' — you arrived well before the flight. What word means 'early'?",
+    "acceptedAnswers": [
+      "cedo",
+      "Cedo"
+    ],
+    "hint": "Cedo = early. Opposite of tarde."
+  },
+  {
+    "id": "pt-011-ex-010",
+    "type": "typing",
+    "levelId": "pt-011",
+    "order": 10,
+    "points": 15,
+    "prompt": "The gate agent explains your flight is running behind. Translate: 'The flight arrived late.'",
+    "acceptedAnswers": [
+      "O voo chegou tarde",
+      "o voo chegou tarde",
+      "O voo chegou tarde.",
+      "o voo chegou tarde."
+    ],
+    "hint": "Chegou = arrived. Tarde = late."
+  }
+]

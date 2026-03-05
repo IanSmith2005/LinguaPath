@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pt-010-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-010",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'portão' mean?",
+    "options": [
+      "port",
+      "gate",
+      "door",
+      "platform"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Portão' = gate — as in boarding gate at an airport."
+  },
+  {
+    "id": "pt-010-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-010",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'embarque' mean?",
+    "options": [
+      "baggage claim",
+      "boarding",
+      "embassy",
+      "entrance"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Embarque' = boarding. 'Início do embarque' = boarding starts."
+  },
+  {
+    "id": "pt-010-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-010",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'saída' mean?",
+    "options": [
+      "entrance",
+      "arrival",
+      "exit",
+      "seat"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Saída' = exit — also used for departure in some contexts."
+  },
+  {
+    "id": "pt-010-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-010",
+    "order": 4,
+    "points": 10,
+    "prompt": "What does 'chegada' mean?",
+    "options": [
+      "departure",
+      "delay",
+      "check-in",
+      "arrival"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Chegada' = arrival. From 'chegar' — to arrive."
+  },
+  {
+    "id": "pt-010-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-010",
+    "order": 5,
+    "points": 10,
+    "prompt": "What does 'atrasado' mean?",
+    "options": [
+      "cancelled",
+      "delayed",
+      "early",
+      "on time"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Atrasado' = delayed / late. 'O voo está atrasado' = the flight is delayed."
+  },
+  {
+    "id": "pt-010-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-010",
+    "order": 6,
+    "points": 10,
+    "prompt": "The departures board flashes 'Voo atrasado.' What does this mean for your flight?",
+    "options": [
+      "The flight is cancelled",
+      "The flight is on time",
+      "The flight is delayed",
+      "The flight is now boarding"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Voo atrasado' = delayed flight."
+  },
+  {
+    "id": "pt-010-ex-007",
+    "type": "typing",
+    "levelId": "pt-010",
+    "order": 7,
+    "points": 15,
+    "prompt": "You finally find your gate. How do you say 'Where is gate 5?' in Portuguese? Start with 'Onde é o portão'.",
+    "acceptedAnswers": [
+      "Onde é o portão 5",
+      "onde é o portão 5",
+      "Onde é o portão 5?",
+      "Onde e o portao 5",
+      "onde e o portao 5",
+      "Onde e o portao 5?"
+    ],
+    "hint": "Just add the number after 'portão'."
+  },
+  {
+    "id": "pt-010-ex-008",
+    "type": "typing",
+    "levelId": "pt-010",
+    "order": 8,
+    "points": 15,
+    "prompt": "Fill in the gap: 'O ___ B12 está à esquerda.' — the departure gate. What word fills the gap?",
+    "acceptedAnswers": [
+      "portão",
+      "Portão"
+    ],
+    "hint": "Portão = gate. Used for boarding gates at airports."
+  },
+  {
+    "id": "pt-010-ex-009",
+    "type": "typing",
+    "levelId": "pt-010",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'O voo está ___.' — you read the bad news on the board. What word means 'delayed'?",
+    "acceptedAnswers": [
+      "atrasado",
+      "Atrasado"
+    ],
+    "hint": "Atrasado = delayed/late."
+  },
+  {
+    "id": "pt-010-ex-010",
+    "type": "typing",
+    "levelId": "pt-010",
+    "order": 10,
+    "points": 15,
+    "prompt": "You can't find where to board. Translate: 'Where is boarding?'",
+    "acceptedAnswers": [
+      "Onde é o embarque",
+      "onde é o embarque",
+      "Onde é o embarque?",
+      "onde é o embarque?",
+      "Onde e o embarque",
+      "onde e o embarque"
+    ],
+    "hint": "Embarque = boarding. Start with Onde é."
+  }
+]

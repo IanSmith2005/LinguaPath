@@ -1,0 +1,160 @@
+[
+  {
+    "id": "pt-005-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-005",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'país' mean?",
+    "options": [
+      "city",
+      "country",
+      "place",
+      "home"
+    ],
+    "correctIndex": 1,
+    "explanation": "'País' = country. 'De que país você é?' = which country are you from?"
+  },
+  {
+    "id": "pt-005-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-005",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'Holanda' mean?",
+    "options": [
+      "Holland / Netherlands",
+      "Portugal",
+      "Brazil",
+      "Hungary"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Holanda' is the Portuguese word for the Netherlands (Holland)."
+  },
+  {
+    "id": "pt-005-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-005",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'brasileiro' mean?",
+    "options": [
+      "Portuguese",
+      "Spanish",
+      "Dutch",
+      "Brazilian"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Brasileiro' = Brazilian (male). 'Brasileira' = Brazilian (female)."
+  },
+  {
+    "id": "pt-005-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-005",
+    "order": 4,
+    "points": 10,
+    "prompt": "What does 'turista' mean?",
+    "options": [
+      "traveller",
+      "tourist",
+      "local",
+      "student"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Turista' = tourist. It's the same in both masculine and feminine."
+  },
+  {
+    "id": "pt-005-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-005",
+    "order": 5,
+    "points": 10,
+    "prompt": "What does 'Portugal' mean in English?",
+    "options": [
+      "Spain",
+      "Brazil",
+      "Portugal",
+      "France"
+    ],
+    "correctIndex": 2,
+    "explanation": "Portugal — the country you just landed in!"
+  },
+  {
+    "id": "pt-005-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-005",
+    "order": 6,
+    "points": 10,
+    "prompt": "While waiting at baggage claim, Lucas asks 'De que país você é?' What is he asking?",
+    "options": [
+      "Where is your hotel?",
+      "What language do you speak?",
+      "Which country are you from?",
+      "Are you a student?"
+    ],
+    "correctIndex": 2,
+    "explanation": "'De que país' = from which country. 'Você é' = are you."
+  },
+  {
+    "id": "pt-005-ex-007",
+    "type": "typing",
+    "levelId": "pt-005",
+    "order": 7,
+    "points": 15,
+    "prompt": "You proudly tell Lucas why you're here. How do you say 'I am a tourist' in Portuguese?",
+    "acceptedAnswers": [
+      "Eu sou turista",
+      "eu sou turista",
+      "Sou turista",
+      "sou turista",
+      "Eu sou um turista",
+      "eu sou um turista"
+    ],
+    "hint": "Combine 'eu sou' (I am) with 'turista'."
+  },
+  {
+    "id": "pt-005-ex-008",
+    "type": "typing",
+    "levelId": "pt-005",
+    "order": 8,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Eu sou da ___.' — you're from the Netherlands. What country name fills the gap?",
+    "acceptedAnswers": [
+      "Holanda",
+      "holanda"
+    ],
+    "hint": "The Portuguese word for Holland / the Netherlands."
+  },
+  {
+    "id": "pt-005-ex-009",
+    "type": "typing",
+    "levelId": "pt-005",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Eu sou ___.' — you're here on holiday. What word describes your status?",
+    "acceptedAnswers": [
+      "turista",
+      "Turista",
+      "um turista",
+      "uma turista"
+    ],
+    "hint": "Turista is the same for male and female."
+  },
+  {
+    "id": "pt-005-ex-010",
+    "type": "typing",
+    "levelId": "pt-005",
+    "order": 10,
+    "points": 15,
+    "prompt": "Lucas asks where you're from. Translate: 'I am from the Netherlands. I am a tourist.'",
+    "acceptedAnswers": [
+      "Sou da Holanda. Sou turista.",
+      "sou da Holanda. sou turista.",
+      "Eu sou da Holanda. Eu sou turista.",
+      "eu sou da holanda. eu sou turista.",
+      "Sou da Holanda. Eu sou turista.",
+      "Sou da Holanda. Sou um turista."
+    ],
+    "hint": "Two sentences: 'Sou da Holanda.' and 'Sou turista.'"
+  }
+]

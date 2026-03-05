@@ -1,0 +1,160 @@
+[
+  {
+    "id": "pt-002-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-002",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'por favor' mean?",
+    "options": [
+      "Thank you",
+      "Please",
+      "Sorry",
+      "Excuse me"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Por favor' literally means 'for a favour' — used exactly like 'please'."
+  },
+  {
+    "id": "pt-002-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-002",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'obrigado' mean?",
+    "options": [
+      "Please",
+      "Excuse me",
+      "Thank you",
+      "Sorry"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Obrigado' (male speaker) / 'obrigada' (female speaker) — say whichever matches you."
+  },
+  {
+    "id": "pt-002-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-002",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'desculpe' mean?",
+    "options": [
+      "Sorry",
+      "Yes",
+      "Please",
+      "Goodbye"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Desculpe' means sorry — use it when you've caused an inconvenience."
+  },
+  {
+    "id": "pt-002-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-002",
+    "order": 4,
+    "points": 10,
+    "prompt": "What does 'com licença' mean?",
+    "options": [
+      "Thank you",
+      "Sorry",
+      "Hello",
+      "Excuse me"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Com licença' means 'with permission' — used to politely pass someone or get attention."
+  },
+  {
+    "id": "pt-002-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-002",
+    "order": 5,
+    "points": 10,
+    "prompt": "What does 'sim' mean?",
+    "options": [
+      "No",
+      "Maybe",
+      "Yes",
+      "Please"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Sim' is simply 'yes'."
+  },
+  {
+    "id": "pt-002-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-002",
+    "order": 6,
+    "points": 10,
+    "prompt": "At the arrivals café you rush and knock someone's bag off the counter. They look at you in surprise. What do you say?",
+    "options": [
+      "Obrigado!",
+      "Por favor!",
+      "Desculpe!",
+      "Boa tarde!"
+    ],
+    "correctIndex": 2,
+    "explanation": "When you've caused a mishap, 'desculpe' (sorry) is the right response."
+  },
+  {
+    "id": "pt-002-ex-007",
+    "type": "typing",
+    "levelId": "pt-002",
+    "order": 7,
+    "points": 15,
+    "prompt": "The barista slides your coffee across the counter with a smile. How do you say 'Thank you' in Portuguese?",
+    "acceptedAnswers": [
+      "Obrigado",
+      "obrigado",
+      "Obrigada",
+      "obrigada",
+      "Obrigado!",
+      "obrigado!"
+    ],
+    "hint": "Use 'obrigado' if you're male, 'obrigada' if female — both accepted here."
+  },
+  {
+    "id": "pt-002-ex-008",
+    "type": "typing",
+    "levelId": "pt-002",
+    "order": 8,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Um café, ___ favor.' — you're ordering politely. What word goes in the blank?",
+    "acceptedAnswers": [
+      "por",
+      "Por"
+    ],
+    "hint": "Por favor = please. Only the first word goes in the gap."
+  },
+  {
+    "id": "pt-002-ex-009",
+    "type": "typing",
+    "levelId": "pt-002",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: '___ licença!' — you need to pass someone in a narrow aisle. What is the first word?",
+    "acceptedAnswers": [
+      "Com",
+      "com"
+    ],
+    "hint": "Com licença = excuse me. The missing word means 'with'."
+  },
+  {
+    "id": "pt-002-ex-010",
+    "type": "typing",
+    "levelId": "pt-002",
+    "order": 10,
+    "points": 15,
+    "prompt": "The hotel porter carries your bags up three flights. Translate: 'Thank you very much!'",
+    "acceptedAnswers": [
+      "Muito obrigado",
+      "muito obrigado",
+      "Muito obrigada",
+      "muito obrigada",
+      "Muito obrigado!",
+      "muito obrigado!",
+      "Muito obrigada!",
+      "muito obrigada!"
+    ],
+    "hint": "Muito = very much. Put it before obrigado or obrigada."
+  }
+]

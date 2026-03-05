@@ -1,0 +1,156 @@
+[
+  {
+    "id": "pt-003-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-003",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'não' mean?",
+    "options": [
+      "Yes",
+      "Maybe",
+      "No",
+      "Repeat"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Não' is simply 'no' — also used as a negation prefix, as in 'não entendo'."
+  },
+  {
+    "id": "pt-003-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-003",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'talvez' mean?",
+    "options": [
+      "Never",
+      "Always",
+      "Maybe",
+      "No"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Talvez' means maybe or perhaps."
+  },
+  {
+    "id": "pt-003-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-003",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'entendo' mean?",
+    "options": [
+      "I repeat",
+      "I understand",
+      "I don't know",
+      "I hear"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Entendo' comes from 'entender' — to understand. 'Eu entendo' = I understand."
+  },
+  {
+    "id": "pt-003-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-003",
+    "order": 4,
+    "points": 10,
+    "prompt": "What does 'não entendo' mean?",
+    "options": [
+      "I understand",
+      "I don't speak Portuguese",
+      "I don't understand",
+      "I can't hear you"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Não' negates the verb — 'não entendo' = I don't understand."
+  },
+  {
+    "id": "pt-003-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-003",
+    "order": 5,
+    "points": 10,
+    "prompt": "What does 'repetir' mean?",
+    "options": [
+      "to listen",
+      "to speak",
+      "to repeat",
+      "to understand"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Repetir' = to repeat. In a question: 'Pode repetir?' = Can you repeat?"
+  },
+  {
+    "id": "pt-003-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-003",
+    "order": 6,
+    "points": 10,
+    "prompt": "A garbled PA announcement echoes through the terminal. You catch nothing. A gate agent walks over. Which phrase helps you most right now?",
+    "options": [
+      "Olá, boa tarde!",
+      "Sim, claro.",
+      "Eu não entendo.",
+      "Bom dia, obrigado!"
+    ],
+    "correctIndex": 2,
+    "explanation": "Telling someone 'eu não entendo' (I don't understand) signals you need help."
+  },
+  {
+    "id": "pt-003-ex-007",
+    "type": "typing",
+    "levelId": "pt-003",
+    "order": 7,
+    "points": 15,
+    "prompt": "The gate agent slows down, but it's still too fast. You need them to say it again. How do you ask 'Can you repeat?' in Portuguese?",
+    "acceptedAnswers": [
+      "Pode repetir",
+      "pode repetir",
+      "Pode repetir?",
+      "pode repetir?"
+    ],
+    "hint": "'Pode' = can you / may I. 'Repetir' = repeat."
+  },
+  {
+    "id": "pt-003-ex-008",
+    "type": "typing",
+    "levelId": "pt-003",
+    "order": 8,
+    "points": 15,
+    "prompt": "Fill in the gap: '___ entendo.' — the announcement is too fast. What word creates 'I don't understand'?",
+    "acceptedAnswers": [
+      "Não",
+      "não"
+    ],
+    "hint": "Não = no/not. It goes before the verb to negate it."
+  },
+  {
+    "id": "pt-003-ex-009",
+    "type": "typing",
+    "levelId": "pt-003",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Pode ___?' — you want the officer to say it again. What verb means 'to repeat'?",
+    "acceptedAnswers": [
+      "repetir",
+      "Repetir"
+    ],
+    "hint": "Pode repetir? = Can you repeat? Type just the verb."
+  },
+  {
+    "id": "pt-003-ex-010",
+    "type": "typing",
+    "levelId": "pt-003",
+    "order": 10,
+    "points": 15,
+    "prompt": "The officer repeats clearly. Respond in Portuguese: 'Yes, I understand.'",
+    "acceptedAnswers": [
+      "Sim, entendo",
+      "sim, entendo",
+      "Sim entendo",
+      "sim entendo",
+      "Sim, eu entendo",
+      "sim, eu entendo"
+    ],
+    "hint": "Sim = yes. Entendo = I understand."
+  }
+]

@@ -1,0 +1,411 @@
+[
+  {
+    "id": "pt-001",
+    "languageCode": "pt",
+    "order": 1,
+    "title": "Greetings",
+    "description": "First words at arrivals — hello, good morning, goodbye",
+    "icon": "👋",
+    "colorClass": "bg-green-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-001-ex-001",
+      "pt-001-ex-002",
+      "pt-001-ex-003",
+      "pt-001-ex-004",
+      "pt-001-ex-005",
+      "pt-001-ex-006",
+      "pt-001-ex-007",
+      "pt-001-ex-008",
+      "pt-001-ex-009",
+      "pt-001-ex-010"
+    ]
+  },
+  {
+    "id": "pt-002",
+    "languageCode": "pt",
+    "order": 2,
+    "title": "Polite Words",
+    "description": "Please, thank you, sorry — the basics of being polite",
+    "icon": "🙏",
+    "colorClass": "bg-green-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-002-ex-001",
+      "pt-002-ex-002",
+      "pt-002-ex-003",
+      "pt-002-ex-004",
+      "pt-002-ex-005",
+      "pt-002-ex-006",
+      "pt-002-ex-007",
+      "pt-002-ex-008",
+      "pt-002-ex-009",
+      "pt-002-ex-010"
+    ]
+  },
+  {
+    "id": "pt-003",
+    "languageCode": "pt",
+    "order": 3,
+    "title": "Understanding",
+    "description": "Yes, no, maybe — and asking someone to repeat",
+    "icon": "💬",
+    "colorClass": "bg-green-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-003-ex-001",
+      "pt-003-ex-002",
+      "pt-003-ex-003",
+      "pt-003-ex-004",
+      "pt-003-ex-005",
+      "pt-003-ex-006",
+      "pt-003-ex-007",
+      "pt-003-ex-008",
+      "pt-003-ex-009",
+      "pt-003-ex-010"
+    ]
+  },
+  {
+    "id": "pt-004",
+    "languageCode": "pt",
+    "order": 4,
+    "title": "Introductions",
+    "description": "Tell people who you are and meet someone new",
+    "icon": "🤝",
+    "colorClass": "bg-green-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-004-ex-001",
+      "pt-004-ex-002",
+      "pt-004-ex-003",
+      "pt-004-ex-004",
+      "pt-004-ex-005",
+      "pt-004-ex-006",
+      "pt-004-ex-007",
+      "pt-004-ex-008",
+      "pt-004-ex-009",
+      "pt-004-ex-010"
+    ]
+  },
+  {
+    "id": "pt-005",
+    "languageCode": "pt",
+    "order": 5,
+    "title": "Nationalities",
+    "description": "Countries, where you're from, and why you're here",
+    "icon": "🌍",
+    "colorClass": "bg-green-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-005-ex-001",
+      "pt-005-ex-002",
+      "pt-005-ex-003",
+      "pt-005-ex-004",
+      "pt-005-ex-005",
+      "pt-005-ex-006",
+      "pt-005-ex-007",
+      "pt-005-ex-008",
+      "pt-005-ex-009",
+      "pt-005-ex-010"
+    ]
+  },
+  {
+    "id": "pt-006",
+    "languageCode": "pt",
+    "order": 6,
+    "title": "Chapter Review",
+    "description": "Everything from the arrivals hall — tested in the taxi",
+    "icon": "🔄",
+    "colorClass": "bg-teal-500",
+    "completion": {
+      "minimumScore": 80,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-006-ex-001",
+      "pt-006-ex-002",
+      "pt-006-ex-003",
+      "pt-006-ex-004",
+      "pt-006-ex-005",
+      "pt-006-ex-006",
+      "pt-006-ex-007",
+      "pt-006-ex-008",
+      "pt-006-ex-009",
+      "pt-006-ex-010",
+      "pt-006-ex-011"
+    ]
+  },
+  {
+    "id": "pt-007",
+    "languageCode": "pt",
+    "order": 7,
+    "title": "Halfway Exam",
+    "description": "Your first morning in Lisbon — no hints, real situations",
+    "icon": "📝",
+    "colorClass": "bg-orange-500",
+    "completion": {
+      "minimumScore": 80,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-007-ex-001",
+      "pt-007-ex-002",
+      "pt-007-ex-003",
+      "pt-007-ex-004",
+      "pt-007-ex-005",
+      "pt-007-ex-006",
+      "pt-007-ex-007",
+      "pt-007-ex-008",
+      "pt-007-ex-009",
+      "pt-007-ex-010",
+      "pt-007-ex-011",
+      "pt-007-ex-012",
+      "pt-007-ex-013"
+    ]
+  },
+  {
+    "id": "pt-008",
+    "languageCode": "pt",
+    "order": 8,
+    "title": "Airport Words",
+    "description": "Flights, passports, luggage — words you need at the terminal",
+    "icon": "✈️",
+    "colorClass": "bg-green-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-008-ex-001",
+      "pt-008-ex-002",
+      "pt-008-ex-003",
+      "pt-008-ex-004",
+      "pt-008-ex-005",
+      "pt-008-ex-006",
+      "pt-008-ex-007",
+      "pt-008-ex-008",
+      "pt-008-ex-009",
+      "pt-008-ex-010"
+    ]
+  },
+  {
+    "id": "pt-009",
+    "languageCode": "pt",
+    "order": 9,
+    "title": "Directions",
+    "description": "Left, right, straight ahead — navigate the terminal confidently",
+    "icon": "🧭",
+    "colorClass": "bg-green-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-009-ex-001",
+      "pt-009-ex-002",
+      "pt-009-ex-003",
+      "pt-009-ex-004",
+      "pt-009-ex-005",
+      "pt-009-ex-006",
+      "pt-009-ex-007",
+      "pt-009-ex-008",
+      "pt-009-ex-009",
+      "pt-009-ex-010"
+    ]
+  },
+  {
+    "id": "pt-010",
+    "languageCode": "pt",
+    "order": 10,
+    "title": "Gates & Departures",
+    "description": "Gates, boarding, arrivals, delays — read the airport like a local",
+    "icon": "🚪",
+    "colorClass": "bg-green-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-010-ex-001",
+      "pt-010-ex-002",
+      "pt-010-ex-003",
+      "pt-010-ex-004",
+      "pt-010-ex-005",
+      "pt-010-ex-006",
+      "pt-010-ex-007",
+      "pt-010-ex-008",
+      "pt-010-ex-009",
+      "pt-010-ex-010"
+    ]
+  },
+  {
+    "id": "pt-011",
+    "languageCode": "pt",
+    "order": 11,
+    "title": "Time Words",
+    "description": "Hours, now, early, late — talk about when things happen",
+    "icon": "⏰",
+    "colorClass": "bg-green-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-011-ex-001",
+      "pt-011-ex-002",
+      "pt-011-ex-003",
+      "pt-011-ex-004",
+      "pt-011-ex-005",
+      "pt-011-ex-006",
+      "pt-011-ex-007",
+      "pt-011-ex-008",
+      "pt-011-ex-009",
+      "pt-011-ex-010"
+    ]
+  },
+  {
+    "id": "pt-012",
+    "languageCode": "pt",
+    "order": 12,
+    "title": "Getting Help",
+    "description": "Lost, problem, information — survive when things go wrong",
+    "icon": "🆘",
+    "colorClass": "bg-green-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-012-ex-001",
+      "pt-012-ex-002",
+      "pt-012-ex-003",
+      "pt-012-ex-004",
+      "pt-012-ex-005",
+      "pt-012-ex-006",
+      "pt-012-ex-007",
+      "pt-012-ex-008",
+      "pt-012-ex-009",
+      "pt-012-ex-010"
+    ]
+  },
+  {
+    "id": "pt-013",
+    "languageCode": "pt",
+    "order": 13,
+    "title": "Getting Around",
+    "description": "Taxi, hotel, address, far — get where you need to go",
+    "icon": "🚕",
+    "colorClass": "bg-green-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-013-ex-001",
+      "pt-013-ex-002",
+      "pt-013-ex-003",
+      "pt-013-ex-004",
+      "pt-013-ex-005",
+      "pt-013-ex-006",
+      "pt-013-ex-007",
+      "pt-013-ex-008",
+      "pt-013-ex-009",
+      "pt-013-ex-010"
+    ]
+  },
+  {
+    "id": "pt-014",
+    "languageCode": "pt",
+    "order": 14,
+    "title": "Paying",
+    "description": "Money, card, expensive, cheap — handle transactions with ease",
+    "icon": "💳",
+    "colorClass": "bg-green-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-014-ex-001",
+      "pt-014-ex-002",
+      "pt-014-ex-003",
+      "pt-014-ex-004",
+      "pt-014-ex-005",
+      "pt-014-ex-006",
+      "pt-014-ex-007",
+      "pt-014-ex-008",
+      "pt-014-ex-009",
+      "pt-014-ex-010"
+    ]
+  },
+  {
+    "id": "pt-015",
+    "languageCode": "pt",
+    "order": 15,
+    "title": "Key Verbs",
+    "description": "Go, arrive, leave, wait, speak — the five verbs you'll use every day",
+    "icon": "🏃",
+    "colorClass": "bg-green-500",
+    "completion": {
+      "minimumScore": 70,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-015-ex-001",
+      "pt-015-ex-002",
+      "pt-015-ex-003",
+      "pt-015-ex-004",
+      "pt-015-ex-005",
+      "pt-015-ex-006",
+      "pt-015-ex-007",
+      "pt-015-ex-008",
+      "pt-015-ex-009",
+      "pt-015-ex-010"
+    ]
+  },
+  {
+    "id": "pt-016",
+    "languageCode": "pt",
+    "order": 16,
+    "title": "Final Chapter Exam",
+    "description": "Second day in Lisbon, heading home — the full chapter, no hints",
+    "icon": "🏆",
+    "colorClass": "bg-red-500",
+    "completion": {
+      "minimumScore": 85,
+      "requireAllExercises": true
+    },
+    "exerciseIds": [
+      "pt-016-ex-001",
+      "pt-016-ex-002",
+      "pt-016-ex-003",
+      "pt-016-ex-004",
+      "pt-016-ex-005",
+      "pt-016-ex-006",
+      "pt-016-ex-007",
+      "pt-016-ex-008",
+      "pt-016-ex-009",
+      "pt-016-ex-010",
+      "pt-016-ex-011",
+      "pt-016-ex-012",
+      "pt-016-ex-013",
+      "pt-016-ex-014",
+      "pt-016-ex-015"
+    ]
+  }
+]
