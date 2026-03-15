@@ -156,5 +156,22 @@
       "Sou da Holanda. Sou um turista."
     ],
     "hint": "Two sentences: 'Sou da Holanda.' and 'Sou turista.'"
+  },
+  {
+    "id": "pt-005-ex-011",
+    "type": "typing",
+    "levelId": "pt-005",
+    "order": 11,
+    "points": 15,
+    "prompt": "Say you're from Brazil and that you're a tourist.",
+    "acceptedAnswers": [
+      "Sou do Brasil. Sou turista.",
+      "sou do brasil. sou turista.",
+      "Sou brasileiro. Estou aqui como turista.",
+      "sou brasileiro. estou aqui como turista.",
+      "Sou brasileira. Sou turista.",
+      "sou brasileira. sou turista."
+    ],
+    "hint": "Sou do Brasil = I'm from Brazil. Turista = tourist."
   }
 ]

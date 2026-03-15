@@ -188,5 +188,20 @@
       "bom dia! um cafe, por favor!"
     ],
     "hint": "Greeting + um café (a coffee) + por favor (please)."
+  },
+  {
+    "id": "pt-007-ex-014",
+    "type": "typing",
+    "levelId": "pt-007",
+    "order": 14,
+    "points": 15,
+    "prompt": "Meet someone at the airport: greet them, introduce yourself, and ask their name.",
+    "acceptedAnswers": [
+      "Olá! Meu nome é Ana. Qual é o seu nome?",
+      "olá! meu nome é ana. qual é o seu nome?",
+      "Boa tarde! Me chamo João. E você?",
+      "boa tarde! me chamo joão. e você?"
+    ],
+    "hint": "Qual é o seu nome? = What is your name? E você? = And you?"
   }
 ]

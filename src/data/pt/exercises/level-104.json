@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pt-104-ex-001",
+    "type": "typing",
+    "levelId": "pt-104",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Speak more slowly.\"",
+    "acceptedAnswers": [
+      "Fale mais devagar.",
+      "fale mais devagar.",
+      "Fale mais devagar",
+      "fale mais devagar"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-104-ex-002",
+    "type": "typing",
+    "levelId": "pt-104",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Slowly, please.\"",
+    "acceptedAnswers": [
+      "Devagar, por favor.",
+      "devagar, por favor.",
+      "Devagar, por favor",
+      "devagar, por favor"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-104-ex-003",
+    "type": "typing",
+    "levelId": "pt-104",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"When she arrives, talk to her.\"",
+    "acceptedAnswers": [
+      "Quando ela chegar, fale com ela.",
+      "quando ela chegar, fale com ela.",
+      "Quando ela chegar, fale com ela",
+      "quando ela chegar, fale com ela"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-104-ex-004",
+    "type": "typing",
+    "levelId": "pt-104",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Speak slowly.\"",
+    "acceptedAnswers": [
+      "Fale devagar.",
+      "fale devagar.",
+      "Fale devagar",
+      "fale devagar"
+    ],
+    "hint": ""
+  }
+]

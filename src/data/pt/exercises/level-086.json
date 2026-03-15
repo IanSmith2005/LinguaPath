@@ -1,0 +1,47 @@
+[
+  {
+    "id": "pt-086-ex-001",
+    "type": "typing",
+    "levelId": "pt-086",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Give me a coffee, please.\"",
+    "acceptedAnswers": [
+      "Um café, por favor.",
+      "um café, por favor.",
+      "Um café, por favor",
+      "um café, por favor"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-086-ex-002",
+    "type": "typing",
+    "levelId": "pt-086",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"What is your name?\"",
+    "acceptedAnswers": [
+      "Qual é seu nome?",
+      "qual é seu nome?",
+      "Qual é seu nome",
+      "qual é seu nome"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-086-ex-003",
+    "type": "typing",
+    "levelId": "pt-086",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"What's your name?\"",
+    "acceptedAnswers": [
+      "Qual o seu nome?",
+      "qual o seu nome?",
+      "Qual o seu nome",
+      "qual o seu nome"
+    ],
+    "hint": ""
+  }
+]

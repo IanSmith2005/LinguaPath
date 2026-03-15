@@ -141,5 +141,20 @@
       "carne"
     ],
     "hint": "Carne = meat."
+  },
+  {
+    "id": "pt-028-ex-011",
+    "type": "typing",
+    "levelId": "pt-028",
+    "order": 11,
+    "points": 15,
+    "prompt": "Ask the waiter for the menu and order water and fish.",
+    "acceptedAnswers": [
+      "O cardápio, por favor. Quero água e peixe.",
+      "o cardápio, por favor. quero água e peixe.",
+      "Pode trazer o cardápio? Quero peixe e água.",
+      "pode trazer o cardápio? quero peixe e água."
+    ],
+    "hint": "Cardápio = menu. Água = water. Peixe = fish."
   }
 ]

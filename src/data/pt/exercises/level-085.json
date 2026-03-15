@@ -1,0 +1,32 @@
+[
+  {
+    "id": "pt-085-ex-001",
+    "type": "typing",
+    "levelId": "pt-085",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Portugal is a country.\"",
+    "acceptedAnswers": [
+      "Portugal é um país.",
+      "portugal é um país.",
+      "Portugal é um país",
+      "portugal é um país"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-085-ex-002",
+    "type": "typing",
+    "levelId": "pt-085",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"He said good night to his parents.\"",
+    "acceptedAnswers": [
+      "Ele desejou boa noite a seus pais.",
+      "ele desejou boa noite a seus pais.",
+      "Ele desejou boa noite a seus pais",
+      "ele desejou boa noite a seus pais"
+    ],
+    "hint": ""
+  }
+]

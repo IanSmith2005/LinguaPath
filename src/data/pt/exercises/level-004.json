@@ -154,5 +154,22 @@
       "eu me chamo Maria. prazer!"
     ],
     "hint": "Use 'meu nome é' or 'eu me chamo', then add 'prazer' at the end."
+  },
+  {
+    "id": "pt-004-ex-011",
+    "type": "typing",
+    "levelId": "pt-004",
+    "order": 11,
+    "points": 15,
+    "prompt": "Introduce yourself and say it's a pleasure to meet someone.",
+    "acceptedAnswers": [
+      "Meu nome é Ana. Prazer em conhecer você!",
+      "meu nome é ana. prazer em conhecer você!",
+      "Me chamo João. Prazer!",
+      "me chamo joão. prazer!",
+      "Meu nome é João. Prazer!",
+      "meu nome é joão. prazer!"
+    ],
+    "hint": "Meu nome é = my name is. Prazer = pleasure / nice to meet you."
   }
 ]

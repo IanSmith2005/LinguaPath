@@ -140,5 +140,20 @@
       "Saio"
     ],
     "hint": "First person of sair (to leave): eu ___."
+  },
+  {
+    "id": "pt-031-ex-011",
+    "type": "typing",
+    "levelId": "pt-031",
+    "order": 11,
+    "points": 15,
+    "prompt": "Say you want to walk into the shop and see what they sell.",
+    "acceptedAnswers": [
+      "Quero entrar na loja e ver o que eles vendem.",
+      "quero entrar na loja e ver o que eles vendem.",
+      "Vou entrar na loja e ver.",
+      "vou entrar na loja e ver."
+    ],
+    "hint": "Entrar = to enter. Loja = shop. Ver = to see."
   }
 ]

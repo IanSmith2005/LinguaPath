@@ -1,0 +1,47 @@
+[
+  {
+    "id": "pt-088-ex-001",
+    "type": "typing",
+    "levelId": "pt-088",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Go ahead.\"",
+    "acceptedAnswers": [
+      "Vá em frente!",
+      "vá em frente!",
+      "Vá em frente",
+      "vá em frente"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-088-ex-002",
+    "type": "typing",
+    "levelId": "pt-088",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Take this exit.\"",
+    "acceptedAnswers": [
+      "Vá por esta saída.",
+      "vá por esta saída.",
+      "Vá por esta saída",
+      "vá por esta saída"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-088-ex-003",
+    "type": "typing",
+    "levelId": "pt-088",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"The exit is on the left.\"",
+    "acceptedAnswers": [
+      "A saída é pela esquerda.",
+      "a saída é pela esquerda.",
+      "A saída é pela esquerda",
+      "a saída é pela esquerda"
+    ],
+    "hint": ""
+  }
+]

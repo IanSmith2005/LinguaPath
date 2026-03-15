@@ -1,0 +1,47 @@
+[
+  {
+    "id": "pt-117-ex-001",
+    "type": "typing",
+    "levelId": "pt-117",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"No problem at all!\"",
+    "acceptedAnswers": [
+      "Sem problema!",
+      "sem problema!",
+      "Sem problema",
+      "sem problema"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-117-ex-002",
+    "type": "typing",
+    "levelId": "pt-117",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I'd rather stay here.\"",
+    "acceptedAnswers": [
+      "Prefiro ficar aqui.",
+      "prefiro ficar aqui.",
+      "Prefiro ficar aqui",
+      "prefiro ficar aqui"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-117-ex-003",
+    "type": "typing",
+    "levelId": "pt-117",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I like coffee better.\"",
+    "acceptedAnswers": [
+      "Prefiro café.",
+      "prefiro café.",
+      "Prefiro café",
+      "prefiro café"
+    ],
+    "hint": ""
+  }
+]

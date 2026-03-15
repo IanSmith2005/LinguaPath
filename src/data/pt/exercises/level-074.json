@@ -1,0 +1,175 @@
+[
+  {
+    "id": "pt-074-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-074",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'azul' mean?",
+    "options": [
+      "green",
+      "blue",
+      "yellow",
+      "purple"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Azul' = blue."
+  },
+  {
+    "id": "pt-074-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-074",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'vermelho' mean?",
+    "options": [
+      "orange",
+      "pink",
+      "red",
+      "brown"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Vermelho' = red."
+  },
+  {
+    "id": "pt-074-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-074",
+    "order": 3,
+    "points": 10,
+    "prompt": "'Verde' means?",
+    "options": [
+      "blue",
+      "purple",
+      "green",
+      "grey"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Verde' = green."
+  },
+  {
+    "id": "pt-074-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-074",
+    "order": 4,
+    "points": 10,
+    "prompt": "'Amarelo' means?",
+    "options": [
+      "orange",
+      "yellow",
+      "green",
+      "red"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Amarelo' = yellow."
+  },
+  {
+    "id": "pt-074-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-074",
+    "order": 5,
+    "points": 10,
+    "prompt": "The Dutch flag has red, white and blue stripes. Which word describes the bottom stripe?",
+    "options": [
+      "azul",
+      "verde",
+      "vermelho",
+      "amarelo"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Azul' = blue — the bottom stripe of the Dutch flag."
+  },
+  {
+    "id": "pt-074-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-074",
+    "order": 6,
+    "points": 10,
+    "prompt": "You want a shirt the colour of the clear sky. Which colour do you ask for?",
+    "options": [
+      "vermelho",
+      "preto",
+      "azul",
+      "amarelo"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Azul' = blue — the colour of a clear sky."
+  },
+  {
+    "id": "pt-074-ex-007",
+    "type": "typing",
+    "levelId": "pt-074",
+    "order": 7,
+    "points": 15,
+    "prompt": "Ask for a shirt in blue. 'Do you have this in blue?'",
+    "acceptedAnswers": [
+      "Tem em azul?",
+      "tem em azul?",
+      "Tem no azul?",
+      "tem no azul?",
+      "Tem esta camisa em azul?",
+      "tem esta camisa em azul?",
+      "Você tem em azul?",
+      "Você tem esta camisa em azul?"
+    ],
+    "hint": "Tem em = do you have in. Azul = blue."
+  },
+  {
+    "id": "pt-074-ex-008",
+    "type": "typing",
+    "levelId": "pt-074",
+    "order": 8,
+    "points": 15,
+    "prompt": "Say 'I want a green bag.'",
+    "acceptedAnswers": [
+      "Eu quero uma bolsa verde.",
+      "eu quero uma bolsa verde.",
+      "Quero uma bolsa verde.",
+      "quero uma bolsa verde."
+    ],
+    "hint": "Verde = green. Bolsa = bag."
+  },
+  {
+    "id": "pt-074-ex-009",
+    "type": "typing",
+    "levelId": "pt-074",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Eu prefiro a camisa ___.' — I prefer the yellow shirt.",
+    "acceptedAnswers": [
+      "amarela",
+      "Amarela",
+      "amarelo",
+      "Amarelo"
+    ],
+    "hint": "Amarela/o = yellow."
+  },
+  {
+    "id": "pt-074-ex-010",
+    "type": "typing",
+    "levelId": "pt-074",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Tem em ___?' — do you have it in black?",
+    "acceptedAnswers": [
+      "preto",
+      "Preto"
+    ],
+    "hint": "Preto = black."
+  },
+  {
+    "id": "pt-074-ex-011",
+    "type": "typing",
+    "levelId": "pt-074",
+    "order": 11,
+    "points": 15,
+    "prompt": "Ask for a blue shirt in medium.",
+    "acceptedAnswers": [
+      "Tem uma camisa azul no tamanho médio?",
+      "tem uma camisa azul no tamanho médio?",
+      "Tem esta camisa em azul, no tamanho médio?",
+      "tem esta camisa em azul, no tamanho médio?"
+    ],
+    "hint": "Azul = blue. Camisa = shirt. Tamanho médio = medium size."
+  }
+]

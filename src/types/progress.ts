@@ -1,8 +1,14 @@
+export interface WordDiff {
+  word: string
+  correct: boolean
+}
+
 export interface ExerciseResult {
   exerciseId: string
   attemptedAt: string
   score: number
   passed: boolean
+  wordDiff?: WordDiff[]
 }
 
 export interface LevelProgress {

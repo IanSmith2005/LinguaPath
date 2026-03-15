@@ -1,0 +1,171 @@
+[
+  {
+    "id": "pt-035-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-035",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'barulho' mean?",
+    "options": [
+      "silence",
+      "music",
+      "noise",
+      "sleep"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Barulho' = noise."
+  },
+  {
+    "id": "pt-035-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-035",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'silêncio' mean?",
+    "options": [
+      "noise",
+      "silence",
+      "sleep",
+      "time"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Silêncio' = silence."
+  },
+  {
+    "id": "pt-035-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-035",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'hora' mean?",
+    "options": [
+      "hour / time",
+      "room",
+      "bed",
+      "day"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Hora' = hour or time."
+  },
+  {
+    "id": "pt-035-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-035",
+    "order": 4,
+    "points": 10,
+    "prompt": "What does 'cedo' mean?",
+    "options": [
+      "late",
+      "early",
+      "now",
+      "tomorrow"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Cedo' = early."
+  },
+  {
+    "id": "pt-035-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-035",
+    "order": 5,
+    "points": 10,
+    "prompt": "It's 2am and your dorm neighbour is making a lot of noise. Which word describes the situation?",
+    "options": [
+      "silêncio",
+      "cedo",
+      "barulho",
+      "hora"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Barulho' = noise."
+  },
+  {
+    "id": "pt-035-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-035",
+    "order": 6,
+    "points": 10,
+    "prompt": "A sign reads 'SILÊNCIO após 22h.' What does this mean?",
+    "options": [
+      "Silence after 10pm",
+      "Open after 10pm",
+      "Noise at 10pm",
+      "Early wake-up at 10"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Silêncio' = silence. 'Após' = after."
+  },
+  {
+    "id": "pt-035-ex-007",
+    "type": "typing",
+    "levelId": "pt-035",
+    "order": 7,
+    "points": 15,
+    "prompt": "Your dorm neighbour is snoring loudly. Say 'There is a lot of noise!'",
+    "acceptedAnswers": [
+      "Tem muito barulho!",
+      "tem muito barulho!",
+      "Há muito barulho!",
+      "há muito barulho!"
+    ],
+    "hint": "Tem muito = there is a lot of. Barulho = noise."
+  },
+  {
+    "id": "pt-035-ex-008",
+    "type": "typing",
+    "levelId": "pt-035",
+    "order": 8,
+    "points": 15,
+    "prompt": "Fill in the gap: '___ favor, silêncio!' — politely asking for quiet.",
+    "acceptedAnswers": [
+      "Por",
+      "por"
+    ],
+    "hint": "Por favor = please — from chapter 2."
+  },
+  {
+    "id": "pt-035-ex-009",
+    "type": "typing",
+    "levelId": "pt-035",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'É muito ___!' — it's very early!",
+    "acceptedAnswers": [
+      "cedo",
+      "Cedo"
+    ],
+    "hint": "Cedo = early."
+  },
+  {
+    "id": "pt-035-ex-010",
+    "type": "typing",
+    "levelId": "pt-035",
+    "order": 10,
+    "points": 15,
+    "prompt": "Ask what time it is: 'What time is it?'",
+    "acceptedAnswers": [
+      "Que horas são?",
+      "que horas são?",
+      "Que horas sao?",
+      "que horas sao?",
+      "Que hora é?",
+      "que hora é?"
+    ],
+    "hint": "Que horas são? = What time is it?"
+  },
+  {
+    "id": "pt-035-ex-011",
+    "type": "typing",
+    "levelId": "pt-035",
+    "order": 11,
+    "points": 15,
+    "prompt": "Ask your dorm mate what time it is and if there's a lot of noise at night.",
+    "acceptedAnswers": [
+      "Que horas são? Tem muito barulho à noite?",
+      "que horas são? tem muito barulho à noite?",
+      "Que hora é? O quarto tem barulho?",
+      "que hora é? o quarto tem barulho?"
+    ],
+    "hint": "Que horas são = what time is it. Barulho = noise. À noite = at night."
+  }
+]

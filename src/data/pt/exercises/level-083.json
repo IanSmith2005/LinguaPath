@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt-083-ex-001",
+    "type": "typing",
+    "levelId": "pt-083",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Will you do me a favor?\"",
+    "acceptedAnswers": [
+      "Você pode me fazer um favor?",
+      "você pode me fazer um favor?",
+      "Você pode me fazer um favor",
+      "você pode me fazer um favor"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-083-ex-002",
+    "type": "typing",
+    "levelId": "pt-083",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Could you repeat that?\"",
+    "acceptedAnswers": [
+      "Você pode repetir isso?",
+      "você pode repetir isso?",
+      "Você pode repetir isso",
+      "você pode repetir isso"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-083-ex-003",
+    "type": "typing",
+    "levelId": "pt-083",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Yes, I understand. Thank you.\"",
+    "acceptedAnswers": [
+      "Sim, entendo. Obrigado.",
+      "sim, entendo. obrigado.",
+      "Sim, entendo. Obrigado",
+      "sim, entendo. obrigado"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-083-ex-004",
+    "type": "typing",
+    "levelId": "pt-083",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Maybe later.\"",
+    "acceptedAnswers": [
+      "Talvez mais tarde.",
+      "talvez mais tarde.",
+      "Talvez mais tarde",
+      "talvez mais tarde"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-083-ex-005",
+    "type": "typing",
+    "levelId": "pt-083",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"You can do this, can't you?\"",
+    "acceptedAnswers": [
+      "Você pode fazer isso, não pode?",
+      "você pode fazer isso, não pode?",
+      "Você pode fazer isso, não pode",
+      "você pode fazer isso, não pode"
+    ],
+    "hint": ""
+  }
+]

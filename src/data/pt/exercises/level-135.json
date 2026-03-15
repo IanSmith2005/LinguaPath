@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pt-135-ex-001",
+    "type": "typing",
+    "levelId": "pt-135",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Turn to the right.\"",
+    "acceptedAnswers": [
+      "Vire à direita.",
+      "vire à direita.",
+      "Vire à direita",
+      "vire à direita"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-135-ex-002",
+    "type": "typing",
+    "levelId": "pt-135",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I took a walk.\"",
+    "acceptedAnswers": [
+      "Fui a pé.",
+      "fui a pé.",
+      "Fui a pé",
+      "fui a pé"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-135-ex-003",
+    "type": "typing",
+    "levelId": "pt-135",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I will go on foot.\"",
+    "acceptedAnswers": [
+      "Eu vou a pé.",
+      "eu vou a pé.",
+      "Eu vou a pé",
+      "eu vou a pé"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-135-ex-004",
+    "type": "typing",
+    "levelId": "pt-135",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Turn to the left!\"",
+    "acceptedAnswers": [
+      "Vire à esquerda!",
+      "vire à esquerda!",
+      "Vire à esquerda",
+      "vire à esquerda"
+    ],
+    "hint": ""
+  }
+]

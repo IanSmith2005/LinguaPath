@@ -106,7 +106,9 @@
       "Pode repetir",
       "pode repetir",
       "Pode repetir?",
-      "pode repetir?"
+      "pode repetir?",
+      "Você pode repetir",
+      "Você pode repetir?"
     ],
     "hint": "'Pode' = can you / may I. 'Repetir' = repeat."
   },
@@ -152,5 +154,20 @@
       "sim, eu entendo"
     ],
     "hint": "Sim = yes. Entendo = I understand."
+  },
+  {
+    "id": "pt-003-ex-011",
+    "type": "typing",
+    "levelId": "pt-003",
+    "order": 11,
+    "points": 15,
+    "prompt": "You missed what someone said. Say sorry and ask them to repeat.",
+    "acceptedAnswers": [
+      "Desculpe, não entendo. Pode repetir?",
+      "desculpe, não entendo. pode repetir?",
+      "Não entendo. Pode repetir, por favor?",
+      "não entendo. pode repetir, por favor?"
+    ],
+    "hint": "Não entendo = I don't understand. Pode repetir = can you repeat."
   }
 ]

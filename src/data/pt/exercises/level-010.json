@@ -154,5 +154,22 @@
       "onde e o embarque"
     ],
     "hint": "Embarque = boarding. Start with Onde é."
+  },
+  {
+    "id": "pt-010-ex-011",
+    "type": "typing",
+    "levelId": "pt-010",
+    "order": 11,
+    "points": 15,
+    "prompt": "Tell your travel companion your flight is boarding at gate three.",
+    "acceptedAnswers": [
+      "O nosso voo está embarcando no portão três.",
+      "o nosso voo está embarcando no portão três.",
+      "O voo está no portão 3.",
+      "o voo está no portão 3.",
+      "O voo embarca no portão três.",
+      "o voo embarca no portão três."
+    ],
+    "hint": "Voo = flight. Embarcando = boarding. Portão = gate."
   }
 ]

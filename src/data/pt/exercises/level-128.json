@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt-128-ex-001",
+    "type": "typing",
+    "levelId": "pt-128",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Where is the bathroom?\"",
+    "acceptedAnswers": [
+      "Onde fica o banheiro?",
+      "onde fica o banheiro?",
+      "Onde fica o banheiro",
+      "onde fica o banheiro"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-128-ex-002",
+    "type": "typing",
+    "levelId": "pt-128",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Can I help you?\"",
+    "acceptedAnswers": [
+      "Posso te ajudar?",
+      "posso te ajudar?",
+      "Posso te ajudar",
+      "posso te ajudar"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-128-ex-003",
+    "type": "typing",
+    "levelId": "pt-128",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Keep the change!\"",
+    "acceptedAnswers": [
+      "Fica com o troco!",
+      "fica com o troco!",
+      "Fica com o troco",
+      "fica com o troco"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-128-ex-004",
+    "type": "typing",
+    "levelId": "pt-128",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Where is your room?\"",
+    "acceptedAnswers": [
+      "Onde fica o seu quarto?",
+      "onde fica o seu quarto?",
+      "Onde fica o seu quarto",
+      "onde fica o seu quarto"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-128-ex-005",
+    "type": "typing",
+    "levelId": "pt-128",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Where is Room 105?\"",
+    "acceptedAnswers": [
+      "Onde fica a sala 105?",
+      "onde fica a sala 105?",
+      "Onde fica a sala 105",
+      "onde fica a sala 105"
+    ],
+    "hint": ""
+  }
+]

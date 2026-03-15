@@ -1,4 +1,4 @@
-import { useMemo } from 'react'
+import { useMemo, useState, useEffect } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
 import type { Exercise } from '../types/exercise'
 import { PageShell } from '../components/layout/PageShell'
@@ -10,10 +10,11 @@ import { useLevels } from '../hooks/useLevels'
 import { cn } from '../utils/cn'
 
 const EXERCISE_TYPE_LABELS: Record<string, string> = {
-  flashcard: '🃏 Flashcard',
-  'multiple-choice': '🔘 Multiple Choice',
-  typing: '⌨️ Typing',
-  listening: '🎧 Listening',
+  flashcard: 'Flashcard',
+  'multiple-choice': 'Multiple Choice',
+  typing: 'Typing',
+  listening: 'Listening',
+  'gap-fill': 'Gap Fill',
 }
 
 export function LevelDetailPage() {
@@ -28,9 +29,10 @@ export function LevelDetailPage() {
     [levels, levelId]
   )
 
-  const exercises: Exercise[] = useMemo(() => {
-    if (!level || !languageConfig) return []
-    return languageConfig.getExercisesForLevel(level.id)
+  const [exercises, setExercises] = useState<Exercise[]>([])
+  useEffect(() => {
+    if (!level || !languageConfig) return
+    languageConfig.getExercisesForLevel(level.id).then(setExercises)
   }, [level, languageConfig])
 
   const langProgress = languageProgress(langCode)
@@ -84,8 +86,11 @@ export function LevelDetailPage() {
             <h1 className="text-2xl font-bold">{level.title}</h1>
           </div>
           {isComplete && (
-            <span className="ml-auto text-xs font-bold bg-white/20 text-white px-3 py-1 rounded-full">
-              ✓ Complete
+            <span className="ml-auto flex items-center gap-1 text-xs font-bold bg-white/20 text-white px-3 py-1 rounded-full">
+              <svg className="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
+                <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Complete
             </span>
           )}
         </div>
@@ -144,7 +149,10 @@ export function LevelDetailPage() {
                   done ? 'bg-green-500 text-white' : 'bg-gray-200 text-gray-600'
                 )}
               >
-                {done ? '✓' : i + 1}
+                {done
+                  ? <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}><path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  : i + 1
+                }
               </div>
               <div className="flex-1 min-w-0">
                 <p className="font-semibold text-gray-800 text-sm">
@@ -166,7 +174,15 @@ export function LevelDetailPage() {
 
       {/* CTA */}
       <Button fullWidth size="lg" onClick={handleStart} disabled={exercises.length === 0}>
-        {isComplete ? '🔁 Practice Again' : levelProgress ? '▶ Continue' : '▶ Start Level'}
+        <span className="flex items-center justify-center gap-2">
+          <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+            {isComplete
+              ? <path d="M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z"/>
+              : <path d="M8 5v14l11-7z"/>
+            }
+          </svg>
+          {isComplete ? 'Practice Again' : levelProgress ? 'Continue' : 'Start Level'}
+        </span>
       </Button>
     </PageShell>
   )

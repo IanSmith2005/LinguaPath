@@ -1,0 +1,175 @@
+[
+  {
+    "id": "pt-077-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-077",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'pode baixar' mean?",
+    "options": [
+      "Can you show me",
+      "Can you lower it",
+      "Can you wrap it",
+      "Can you exchange it"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Pode baixar' = can you lower it."
+  },
+  {
+    "id": "pt-077-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-077",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'último preço' mean?",
+    "options": [
+      "first price",
+      "best price",
+      "last / final price",
+      "market price"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Último preço' = last or final price."
+  },
+  {
+    "id": "pt-077-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-077",
+    "order": 3,
+    "points": 10,
+    "prompt": "'Aceito' means?",
+    "options": [
+      "I refuse",
+      "I want",
+      "I accept",
+      "I offer"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Aceito' = I accept."
+  },
+  {
+    "id": "pt-077-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-077",
+    "order": 4,
+    "points": 10,
+    "prompt": "'Negociar' means?",
+    "options": [
+      "to sell",
+      "to buy",
+      "to negotiate",
+      "to compare"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Negociar' = to negotiate."
+  },
+  {
+    "id": "pt-077-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-077",
+    "order": 5,
+    "points": 10,
+    "prompt": "A vendor asks €20. You think €15 is fair. You say...",
+    "options": [
+      "Aceito vinte euros.",
+      "Pode baixar para quinze?",
+      "Está estragado.",
+      "Não gosto."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Pode baixar para quinze?' = Can you lower it to fifteen?"
+  },
+  {
+    "id": "pt-077-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-077",
+    "order": 6,
+    "points": 10,
+    "prompt": "'Quinze euros é meu último preço.' What does this mean?",
+    "options": [
+      "Fifteen euros is the first price.",
+      "Fifteen euros is the final price.",
+      "Fifteen euros is too expensive.",
+      "Fifteen euros is the discount."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Último preço' = final price — they won't go lower."
+  },
+  {
+    "id": "pt-077-ex-007",
+    "type": "typing",
+    "levelId": "pt-077",
+    "order": 7,
+    "points": 15,
+    "prompt": "Ask 'Can you lower the price?'",
+    "acceptedAnswers": [
+      "Pode baixar o preço?",
+      "pode baixar o preço?",
+      "Pode baixar?",
+      "pode baixar?",
+      "Você pode baixar o preço?",
+      "Você pode baixar?"
+    ],
+    "hint": "Pode baixar = can you lower. O preço = the price."
+  },
+  {
+    "id": "pt-077-ex-008",
+    "type": "typing",
+    "levelId": "pt-077",
+    "order": 8,
+    "points": 15,
+    "prompt": "Accept the deal. 'I accept. I'll take it.'",
+    "acceptedAnswers": [
+      "Aceito. Eu levo.",
+      "aceito. eu levo.",
+      "Aceito!",
+      "aceito!",
+      "Eu aceito.",
+      "eu aceito."
+    ],
+    "hint": "Aceito = I accept. Levo = I'll take it."
+  },
+  {
+    "id": "pt-077-ex-009",
+    "type": "typing",
+    "levelId": "pt-077",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Vamos ___.' — let's negotiate.",
+    "acceptedAnswers": [
+      "negociar",
+      "Negociar"
+    ],
+    "hint": "Negociar = to negotiate."
+  },
+  {
+    "id": "pt-077-ex-010",
+    "type": "typing",
+    "levelId": "pt-077",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Qual é o ___ preço?' — what is the final price?",
+    "acceptedAnswers": [
+      "último",
+      "Último",
+      "ultimo",
+      "Ultimo"
+    ],
+    "hint": "Último = last / final."
+  },
+  {
+    "id": "pt-077-ex-011",
+    "type": "typing",
+    "levelId": "pt-077",
+    "order": 11,
+    "points": 15,
+    "prompt": "Ask if they can lower the price and say you accept the final offer.",
+    "acceptedAnswers": [
+      "Pode baixar o preço? Aceito o último preço.",
+      "pode baixar o preço? aceito o último preço.",
+      "Pode baixar? Aceito!",
+      "pode baixar? aceito!"
+    ],
+    "hint": "Pode baixar = can you lower. Aceito = I accept. Último preço = final price."
+  }
+]

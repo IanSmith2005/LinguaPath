@@ -1,0 +1,47 @@
+[
+  {
+    "id": "pt-119-ex-001",
+    "type": "typing",
+    "levelId": "pt-119",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"We can get along very well without you.\"",
+    "acceptedAnswers": [
+      "Nós podemos nos dar muito bem sem você.",
+      "nós podemos nos dar muito bem sem você.",
+      "Nós podemos nos dar muito bem sem você",
+      "nós podemos nos dar muito bem sem você"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-119-ex-002",
+    "type": "typing",
+    "levelId": "pt-119",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"We can't stay here.\"",
+    "acceptedAnswers": [
+      "Não podemos ficar aqui.",
+      "não podemos ficar aqui.",
+      "Não podemos ficar aqui",
+      "não podemos ficar aqui"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-119-ex-003",
+    "type": "typing",
+    "levelId": "pt-119",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"We can't go back.\"",
+    "acceptedAnswers": [
+      "Nós não podemos voltar.",
+      "nós não podemos voltar.",
+      "Nós não podemos voltar",
+      "nós não podemos voltar"
+    ],
+    "hint": ""
+  }
+]

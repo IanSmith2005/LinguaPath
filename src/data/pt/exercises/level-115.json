@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt-115-ex-001",
+    "type": "typing",
+    "levelId": "pt-115",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Chicken, please.\"",
+    "acceptedAnswers": [
+      "Frango, por favor.",
+      "frango, por favor.",
+      "Frango, por favor",
+      "frango, por favor"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-115-ex-002",
+    "type": "typing",
+    "levelId": "pt-115",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Do you have rice?\"",
+    "acceptedAnswers": [
+      "Você tem arroz?",
+      "você tem arroz?",
+      "Você tem arroz",
+      "você tem arroz"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-115-ex-003",
+    "type": "typing",
+    "levelId": "pt-115",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"That meat is chicken.\"",
+    "acceptedAnswers": [
+      "Esta carne é de frango.",
+      "esta carne é de frango.",
+      "Esta carne é de frango",
+      "esta carne é de frango"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-115-ex-004",
+    "type": "typing",
+    "levelId": "pt-115",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"The rice is delicious.\"",
+    "acceptedAnswers": [
+      "O arroz está gostoso.",
+      "o arroz está gostoso.",
+      "O arroz está gostoso",
+      "o arroz está gostoso"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-115-ex-005",
+    "type": "typing",
+    "levelId": "pt-115",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I don't eat red meat.\"",
+    "acceptedAnswers": [
+      "Não como carne vermelha.",
+      "não como carne vermelha.",
+      "Não como carne vermelha",
+      "não como carne vermelha"
+    ],
+    "hint": ""
+  }
+]

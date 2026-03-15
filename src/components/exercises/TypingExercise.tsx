@@ -15,6 +15,7 @@ export function TypingExercise({ exercise, onComplete }: TypingExerciseProps) {
   const [submitted, setSubmitted] = useState(false)
   const [passed, setPassed] = useState<boolean | null>(null)
   const [showHint, setShowHint] = useState(false)
+  const [shakeKey, setShakeKey] = useState(0)
   const inputRef = useRef<HTMLInputElement>(null)
 
   function handleSubmit() {
@@ -22,6 +23,7 @@ export function TypingExercise({ exercise, onComplete }: TypingExerciseProps) {
     const scored = scoreTyping(exercise, value)
     setPassed(scored.passed)
     setSubmitted(true)
+    if (!scored.passed) setShakeKey(k => k + 1)
     onComplete(scored)
   }
 
@@ -40,6 +42,7 @@ export function TypingExercise({ exercise, onComplete }: TypingExerciseProps) {
 
       <div className="flex flex-col gap-3">
         <input
+          key={shakeKey}
           ref={inputRef}
           type="text"
           value={value}
@@ -54,7 +57,7 @@ export function TypingExercise({ exercise, onComplete }: TypingExerciseProps) {
             submitted && passed === true
               ? 'border-green-400 bg-green-50 text-green-800 focus-visible:ring-green-300'
               : submitted && passed === false
-              ? 'border-red-400 bg-red-50 text-red-800 focus-visible:ring-red-300'
+              ? 'border-red-400 bg-red-50 text-red-800 focus-visible:ring-red-300 animate-shake'
               : 'border-gray-300 bg-white focus-visible:ring-blue-300'
           )}
           aria-label="Answer input"

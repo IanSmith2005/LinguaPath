@@ -1,0 +1,32 @@
+[
+  {
+    "id": "pt-093-ex-001",
+    "type": "typing",
+    "levelId": "pt-093",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"How much is it?\"",
+    "acceptedAnswers": [
+      "Quanto custa isso?",
+      "quanto custa isso?",
+      "Quanto custa isso",
+      "quanto custa isso"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-093-ex-002",
+    "type": "typing",
+    "levelId": "pt-093",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I'm sorry I can't go.\"",
+    "acceptedAnswers": [
+      "Me desculpe, mas eu não posso ir.",
+      "me desculpe, mas eu não posso ir.",
+      "Me desculpe, mas eu não posso ir",
+      "me desculpe, mas eu não posso ir"
+    ],
+    "hint": ""
+  }
+]

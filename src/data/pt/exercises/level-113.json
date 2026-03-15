@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt-113-ex-001",
+    "type": "typing",
+    "levelId": "pt-113",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Which do you recommend?\"",
+    "acceptedAnswers": [
+      "Qual você recomenda?",
+      "qual você recomenda?",
+      "Qual você recomenda",
+      "qual você recomenda"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-113-ex-002",
+    "type": "typing",
+    "levelId": "pt-113",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"How was today's game?\"",
+    "acceptedAnswers": [
+      "Como foi a partida de hoje?",
+      "como foi a partida de hoje?",
+      "Como foi a partida de hoje",
+      "como foi a partida de hoje"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-113-ex-003",
+    "type": "typing",
+    "levelId": "pt-113",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Today I have a lot of things to do.\"",
+    "acceptedAnswers": [
+      "Hoje, tenho muito o que fazer.",
+      "hoje, tenho muito o que fazer.",
+      "Hoje, tenho muito o que fazer",
+      "hoje, tenho muito o que fazer"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-113-ex-004",
+    "type": "typing",
+    "levelId": "pt-113",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"It is pretty cold today.\"",
+    "acceptedAnswers": [
+      "Está bem frio hoje.",
+      "está bem frio hoje.",
+      "Está bem frio hoje",
+      "está bem frio hoje"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-113-ex-005",
+    "type": "typing",
+    "levelId": "pt-113",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Thank you for today.\"",
+    "acceptedAnswers": [
+      "Obrigado por hoje.",
+      "obrigado por hoje.",
+      "Obrigado por hoje",
+      "obrigado por hoje"
+    ],
+    "hint": ""
+  }
+]

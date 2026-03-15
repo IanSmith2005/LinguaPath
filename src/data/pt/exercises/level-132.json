@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pt-132-ex-001",
+    "type": "typing",
+    "levelId": "pt-132",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I want a discount.\"",
+    "acceptedAnswers": [
+      "Eu quero um desconto.",
+      "eu quero um desconto.",
+      "Eu quero um desconto",
+      "eu quero um desconto"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-132-ex-002",
+    "type": "typing",
+    "levelId": "pt-132",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Do you want a receipt?\"",
+    "acceptedAnswers": [
+      "Quer um recibo?",
+      "quer um recibo?",
+      "Quer um recibo",
+      "quer um recibo"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-132-ex-003",
+    "type": "typing",
+    "levelId": "pt-132",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"How much was the discount?\"",
+    "acceptedAnswers": [
+      "De quanto foi o desconto?",
+      "de quanto foi o desconto?",
+      "De quanto foi o desconto",
+      "de quanto foi o desconto"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-132-ex-004",
+    "type": "typing",
+    "levelId": "pt-132",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I need a receipt.\"",
+    "acceptedAnswers": [
+      "Eu preciso de um recibo.",
+      "eu preciso de um recibo.",
+      "Eu preciso de um recibo",
+      "eu preciso de um recibo"
+    ],
+    "hint": ""
+  }
+]

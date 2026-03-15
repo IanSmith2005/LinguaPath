@@ -1,0 +1,173 @@
+[
+  {
+    "id": "pt-048-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-048",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'mochila' mean?",
+    "options": [
+      "suitcase",
+      "wallet",
+      "backpack",
+      "bag"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Mochila' = backpack."
+  },
+  {
+    "id": "pt-048-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-048",
+    "order": 2,
+    "points": 10,
+    "prompt": "'Preciso de' means?",
+    "options": [
+      "I want",
+      "I need",
+      "I have",
+      "I like"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Preciso de' = I need."
+  },
+  {
+    "id": "pt-048-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-048",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'barulho' mean?",
+    "options": [
+      "silence",
+      "music",
+      "noise",
+      "sleep"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Barulho' = noise."
+  },
+  {
+    "id": "pt-048-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-048",
+    "order": 4,
+    "points": 10,
+    "prompt": "'Língua' means?",
+    "options": [
+      "country",
+      "language",
+      "world",
+      "trip"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Língua' = language."
+  },
+  {
+    "id": "pt-048-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-048",
+    "order": 5,
+    "points": 10,
+    "prompt": "You check out and the receptionist says 'Boa viagem!' What are they saying?",
+    "options": [
+      "Have a good sleep!",
+      "Have a good trip!",
+      "Good luck with your exam!",
+      "Come back soon!"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Boa viagem' = have a good trip."
+  },
+  {
+    "id": "pt-048-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-048",
+    "order": 6,
+    "points": 10,
+    "prompt": "Your key doesn't work. Which phrase fits best?",
+    "options": [
+      "Eu preciso de uma toalha.",
+      "Eu tenho um problema com minha chave.",
+      "Preciso de sabonete.",
+      "O banheiro está ocupado."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Problema' = problem. 'Chave' = key."
+  },
+  {
+    "id": "pt-048-ex-007",
+    "type": "typing",
+    "levelId": "pt-048",
+    "order": 7,
+    "points": 15,
+    "prompt": "Say 'I speak Portuguese.'",
+    "acceptedAnswers": [
+      "Eu falo português.",
+      "eu falo português.",
+      "Falo português.",
+      "falo português.",
+      "Eu falo portugues.",
+      "eu falo portugues."
+    ],
+    "hint": "Falo = I speak. Português = Portuguese."
+  },
+  {
+    "id": "pt-048-ex-008",
+    "type": "typing",
+    "levelId": "pt-048",
+    "order": 8,
+    "points": 15,
+    "prompt": "Ask 'Where is the common room?'",
+    "acceptedAnswers": [
+      "Onde é a sala comum?",
+      "onde é a sala comum?",
+      "Onde fica a sala comum?",
+      "onde fica a sala comum?"
+    ],
+    "hint": "Onde é/fica = where is. Sala comum = common room."
+  },
+  {
+    "id": "pt-048-ex-009",
+    "type": "typing",
+    "levelId": "pt-048",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Eu ___ meu passaporte.' — I forgot my passport.",
+    "acceptedAnswers": [
+      "esqueci",
+      "Esqueci"
+    ],
+    "hint": "Esqueci = I forgot — from Key Verbs 3."
+  },
+  {
+    "id": "pt-048-ex-010",
+    "type": "typing",
+    "levelId": "pt-048",
+    "order": 10,
+    "points": 15,
+    "prompt": "Translate: 'I need help. I'm lost.'",
+    "acceptedAnswers": [
+      "Preciso de ajuda. Estou perdido.",
+      "preciso de ajuda. estou perdido.",
+      "Preciso de ajuda. Estou perdida.",
+      "Preciso de ajuda, estou perdido."
+    ],
+    "hint": "Preciso de ajuda = I need help. Estou perdido/a = I'm lost."
+  },
+  {
+    "id": "pt-048-ex-011",
+    "type": "typing",
+    "levelId": "pt-048",
+    "order": 11,
+    "points": 15,
+    "prompt": "Summarize your Madrid stay: you stayed at a hostel, met travellers, and spoke Portuguese.",
+    "acceptedAnswers": [
+      "Fiquei em um hostel, encontrei viajantes e falei português.",
+      "fiquei em um hostel, encontrei viajantes e falei português.",
+      "Eu fiquei em um hostel. Encontrei pessoas e falei português.",
+      "eu fiquei em um hostel. encontrei pessoas e falei português."
+    ],
+    "hint": "Fiquei = I stayed. Encontrei = I met. Falei = I spoke."
+  }
+]

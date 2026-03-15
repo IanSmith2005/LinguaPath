@@ -142,5 +142,20 @@
       "Chega"
     ],
     "hint": "Chegar = to arrive. Third person: ele ___."
+  },
+  {
+    "id": "pt-026-ex-011",
+    "type": "typing",
+    "levelId": "pt-026",
+    "order": 11,
+    "points": 15,
+    "prompt": "Ask which bus goes to the city centre and buy one ticket.",
+    "acceptedAnswers": [
+      "Qual ônibus vai ao centro? Um bilhete, por favor.",
+      "qual ônibus vai ao centro? um bilhete, por favor.",
+      "Qual é o ônibus para o centro? Quero um bilhete.",
+      "qual é o ônibus para o centro? quero um bilhete."
+    ],
+    "hint": "Qual ônibus vai ao = which bus goes to. Bilhete = ticket."
   }
 ]

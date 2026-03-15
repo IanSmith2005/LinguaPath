@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt-111-ex-001",
+    "type": "typing",
+    "levelId": "pt-111",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I like pizza very much.\"",
+    "acceptedAnswers": [
+      "Gosto muito de pizza.",
+      "gosto muito de pizza.",
+      "Gosto muito de pizza",
+      "gosto muito de pizza"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-111-ex-002",
+    "type": "typing",
+    "levelId": "pt-111",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Give it to me, please.\"",
+    "acceptedAnswers": [
+      "Dê isso para mim, por favor.",
+      "dê isso para mim, por favor.",
+      "Dê isso para mim, por favor",
+      "dê isso para mim, por favor"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-111-ex-003",
+    "type": "typing",
+    "levelId": "pt-111",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I met a friend there.\"",
+    "acceptedAnswers": [
+      "Eu encontrei um amigo lá.",
+      "eu encontrei um amigo lá.",
+      "Eu encontrei um amigo lá",
+      "eu encontrei um amigo lá"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-111-ex-004",
+    "type": "typing",
+    "levelId": "pt-111",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"As for me, I am satisfied.\"",
+    "acceptedAnswers": [
+      "Para mim, está bom.",
+      "para mim, está bom.",
+      "Para mim, está bom",
+      "para mim, está bom"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-111-ex-005",
+    "type": "typing",
+    "levelId": "pt-111",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"You are not our friend.\"",
+    "acceptedAnswers": [
+      "Você não é nosso amigo.",
+      "você não é nosso amigo.",
+      "Você não é nosso amigo",
+      "você não é nosso amigo"
+    ],
+    "hint": ""
+  }
+]

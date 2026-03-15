@@ -6,3 +6,9 @@ dist-ssr
 .env.*
 !.env.example
 .DS_Store
+
+# Local Netlify folder
+.netlify
+
+# Tatoeba cache
+.tatoeba_cache/

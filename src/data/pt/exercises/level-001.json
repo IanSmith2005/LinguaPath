@@ -152,5 +152,22 @@
       "boa tarde tchau"
     ],
     "hint": "Two phrases: the afternoon greeting + the informal goodbye."
+  },
+  {
+    "id": "pt-001-ex-011",
+    "type": "typing",
+    "levelId": "pt-001",
+    "order": 11,
+    "points": 15,
+    "prompt": "Greet someone in the morning and say goodbye.",
+    "acceptedAnswers": [
+      "Bom dia! Tchau!",
+      "bom dia! tchau!",
+      "Olá! Bom dia! Tchau!",
+      "olá! bom dia! tchau!",
+      "Bom dia. Tchau.",
+      "bom dia. tchau."
+    ],
+    "hint": "Bom dia = good morning. Tchau = goodbye."
   }
 ]

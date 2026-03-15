@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt-122-ex-001",
+    "type": "typing",
+    "levelId": "pt-122",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Wait here till I come back.\"",
+    "acceptedAnswers": [
+      "Espere aqui até eu voltar.",
+      "espere aqui até eu voltar.",
+      "Espere aqui até eu voltar",
+      "espere aqui até eu voltar"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-122-ex-002",
+    "type": "typing",
+    "levelId": "pt-122",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"What will you have to drink?\"",
+    "acceptedAnswers": [
+      "O que você quer beber?",
+      "o que você quer beber?",
+      "O que você quer beber",
+      "o que você quer beber"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-122-ex-003",
+    "type": "typing",
+    "levelId": "pt-122",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I can't eat any more.\"",
+    "acceptedAnswers": [
+      "Não posso comer mais.",
+      "não posso comer mais.",
+      "Não posso comer mais",
+      "não posso comer mais"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-122-ex-004",
+    "type": "typing",
+    "levelId": "pt-122",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Why don't we order pizza?\"",
+    "acceptedAnswers": [
+      "Por que não pedir pizza?",
+      "por que não pedir pizza?",
+      "Por que não pedir pizza",
+      "por que não pedir pizza"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-122-ex-005",
+    "type": "typing",
+    "levelId": "pt-122",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Please hold on.\"",
+    "acceptedAnswers": [
+      "Por favor, espere.",
+      "por favor, espere.",
+      "Por favor, espere",
+      "por favor, espere"
+    ],
+    "hint": ""
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pt-130-ex-001",
+    "type": "typing",
+    "levelId": "pt-130",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Is that black bag yours?\"",
+    "acceptedAnswers": [
+      "Essa bolsa preta é sua?",
+      "essa bolsa preta é sua?",
+      "Essa bolsa preta é sua",
+      "essa bolsa preta é sua"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-130-ex-002",
+    "type": "typing",
+    "levelId": "pt-130",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I want that bag.\"",
+    "acceptedAnswers": [
+      "Quero esta bolsa.",
+      "quero esta bolsa.",
+      "Quero esta bolsa",
+      "quero esta bolsa"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-130-ex-003",
+    "type": "typing",
+    "levelId": "pt-130",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"What do you have in your bag?\"",
+    "acceptedAnswers": [
+      "O que você tem na bolsa?",
+      "o que você tem na bolsa?",
+      "O que você tem na bolsa",
+      "o que você tem na bolsa"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-130-ex-004",
+    "type": "typing",
+    "levelId": "pt-130",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"You look different today.\"",
+    "acceptedAnswers": [
+      "Você está diferente hoje.",
+      "você está diferente hoje.",
+      "Você está diferente hoje",
+      "você está diferente hoje"
+    ],
+    "hint": ""
+  }
+]

@@ -148,15 +148,38 @@
     "points": 15,
     "prompt": "You're paying for a souvenir with only your card. Ask the shopkeeper: 'Do you accept card?'",
     "acceptedAnswers": [
-      "Aceita cartão",
-      "aceita cartão",
+      "Você aceita cartão?",
+      "você aceita cartão?",
+      "Você aceita cartão",
+      "você aceita cartão",
+      "Você aceita cartao?",
+      "você aceita cartao?",
+      "Você aceita cartao",
+      "você aceita cartao",
       "Aceita cartão?",
       "aceita cartão?",
-      "Aceita cartao",
-      "aceita cartao",
+      "Aceita cartão",
+      "aceita cartão",
       "Aceita cartao?",
-      "aceita cartao?"
+      "aceita cartao?",
+      "Aceita cartao",
+      "aceita cartao"
     ],
     "hint": "Aceita = do you accept. Cartão = card."
+  },
+  {
+    "id": "pt-014-ex-011",
+    "type": "typing",
+    "levelId": "pt-014",
+    "order": 11,
+    "points": 15,
+    "prompt": "Ask how much it costs and whether you can pay by card.",
+    "acceptedAnswers": [
+      "Quanto custa? Posso pagar com cartão?",
+      "quanto custa? posso pagar com cartão?",
+      "Quanto é? Posso pagar com cartão?",
+      "quanto é? posso pagar com cartão?"
+    ],
+    "hint": "Quanto custa = how much. Posso pagar com cartão = can I pay by card."
   }
 ]

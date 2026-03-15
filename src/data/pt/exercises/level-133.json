@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pt-133-ex-001",
+    "type": "typing",
+    "levelId": "pt-133",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I'll give it back.\"",
+    "acceptedAnswers": [
+      "Vou devolver isso.",
+      "vou devolver isso.",
+      "Vou devolver isso",
+      "vou devolver isso"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-133-ex-002",
+    "type": "typing",
+    "levelId": "pt-133",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"The milk is sour.\"",
+    "acceptedAnswers": [
+      "O leite está azedo.",
+      "o leite está azedo.",
+      "O leite está azedo",
+      "o leite está azedo"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-133-ex-003",
+    "type": "typing",
+    "levelId": "pt-133",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Can I still return this?\"",
+    "acceptedAnswers": [
+      "Ainda posso devolver isto?",
+      "ainda posso devolver isto?",
+      "Ainda posso devolver isto",
+      "ainda posso devolver isto"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-133-ex-004",
+    "type": "typing",
+    "levelId": "pt-133",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I've got to remember to return this money to him.\"",
+    "acceptedAnswers": [
+      "Eu tenho que me lembrar de devolver o dinheiro para ele.",
+      "eu tenho que me lembrar de devolver o dinheiro para ele.",
+      "Eu tenho que me lembrar de devolver o dinheiro para ele",
+      "eu tenho que me lembrar de devolver o dinheiro para ele"
+    ],
+    "hint": ""
+  }
+]

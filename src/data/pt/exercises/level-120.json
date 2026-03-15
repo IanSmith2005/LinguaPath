@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt-120-ex-001",
+    "type": "typing",
+    "levelId": "pt-120",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"You must do your best.\"",
+    "acceptedAnswers": [
+      "Você tem que fazer seu melhor.",
+      "você tem que fazer seu melhor.",
+      "Você tem que fazer seu melhor",
+      "você tem que fazer seu melhor"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-120-ex-002",
+    "type": "typing",
+    "levelId": "pt-120",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"It's better than it was before.\"",
+    "acceptedAnswers": [
+      "Está melhor do que estava.",
+      "está melhor do que estava.",
+      "Está melhor do que estava",
+      "está melhor do que estava"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-120-ex-003",
+    "type": "typing",
+    "levelId": "pt-120",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"It was really good.\"",
+    "acceptedAnswers": [
+      "Estava muito bom.",
+      "estava muito bom.",
+      "Estava muito bom",
+      "estava muito bom"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-120-ex-004",
+    "type": "typing",
+    "levelId": "pt-120",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Do your best.\"",
+    "acceptedAnswers": [
+      "Faça o seu melhor!",
+      "faça o seu melhor!",
+      "Faça o seu melhor",
+      "faça o seu melhor"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-120-ex-005",
+    "type": "typing",
+    "levelId": "pt-120",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Well, I loved it.\"",
+    "acceptedAnswers": [
+      "Bom, eu adorei.",
+      "bom, eu adorei.",
+      "Bom, eu adorei",
+      "bom, eu adorei"
+    ],
+    "hint": ""
+  }
+]

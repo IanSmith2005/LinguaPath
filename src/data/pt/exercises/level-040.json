@@ -1,0 +1,179 @@
+[
+  {
+    "id": "pt-040-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-040",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'língua' mean?",
+    "options": [
+      "country",
+      "language",
+      "world",
+      "trip"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Língua' = language."
+  },
+  {
+    "id": "pt-040-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-040",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'mundo' mean?",
+    "options": [
+      "map",
+      "country",
+      "world",
+      "city"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Mundo' = world."
+  },
+  {
+    "id": "pt-040-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-040",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'país' mean?",
+    "options": [
+      "people",
+      "country",
+      "language",
+      "place"
+    ],
+    "correctIndex": 1,
+    "explanation": "'País' = country."
+  },
+  {
+    "id": "pt-040-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-040",
+    "order": 4,
+    "points": 10,
+    "prompt": "What does 'viajar' mean?",
+    "options": [
+      "to arrive",
+      "to leave",
+      "to travel",
+      "to stay"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Viajar' = to travel."
+  },
+  {
+    "id": "pt-040-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-040",
+    "order": 5,
+    "points": 10,
+    "prompt": "A fellow traveller says 'De onde você é?' What are they asking?",
+    "options": [
+      "What is your name?",
+      "Where are you from?",
+      "How long are you staying?",
+      "Do you speak Portuguese?"
+    ],
+    "correctIndex": 1,
+    "explanation": "'De onde você é?' = Where are you from?"
+  },
+  {
+    "id": "pt-040-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-040",
+    "order": 6,
+    "points": 10,
+    "prompt": "You want to ask what language a new friend speaks. What do you say?",
+    "options": [
+      "De onde você é?",
+      "Que língua você fala?",
+      "Quanto tempo você fica?",
+      "Você viaja muito?"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Que língua você fala?' = What language do you speak?"
+  },
+  {
+    "id": "pt-040-ex-007",
+    "type": "typing",
+    "levelId": "pt-040",
+    "order": 7,
+    "points": 15,
+    "prompt": "Ask a traveller 'Where are you from?'",
+    "acceptedAnswers": [
+      "De onde você é?",
+      "de onde você é?",
+      "De onde voce e?",
+      "de onde voce e?",
+      "De onde é?",
+      "de onde é?"
+    ],
+    "hint": "De onde = from where. Você é = you are."
+  },
+  {
+    "id": "pt-040-ex-008",
+    "type": "typing",
+    "levelId": "pt-040",
+    "order": 8,
+    "points": 15,
+    "prompt": "Say 'I speak Portuguese.'",
+    "acceptedAnswers": [
+      "Eu falo português.",
+      "eu falo português.",
+      "Eu falo portugues.",
+      "eu falo portugues.",
+      "Falo português.",
+      "falo português."
+    ],
+    "hint": "Falo = I speak. Português = Portuguese."
+  },
+  {
+    "id": "pt-040-ex-009",
+    "type": "typing",
+    "levelId": "pt-040",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Você fala que ___?' — asking what language they speak.",
+    "acceptedAnswers": [
+      "língua",
+      "lingua",
+      "Língua",
+      "Lingua"
+    ],
+    "hint": "Língua = language."
+  },
+  {
+    "id": "pt-040-ex-010",
+    "type": "typing",
+    "levelId": "pt-040",
+    "order": 10,
+    "points": 15,
+    "prompt": "Say 'I travel the world.'",
+    "acceptedAnswers": [
+      "Eu viajo o mundo.",
+      "eu viajo o mundo.",
+      "Eu viajo pelo mundo.",
+      "eu viajo pelo mundo."
+    ],
+    "hint": "Viajar = to travel. Mundo = world."
+  },
+  {
+    "id": "pt-040-ex-011",
+    "type": "typing",
+    "levelId": "pt-040",
+    "order": 11,
+    "points": 15,
+    "prompt": "Ask a fellow traveller where they're from and what language they speak.",
+    "acceptedAnswers": [
+      "De onde você é? Que língua você fala?",
+      "de onde você é? que língua você fala?",
+      "De onde voce é? Que lingua voce fala?",
+      "de onde voce é? que lingua voce fala?",
+      "De onde é? Que língua fala?",
+      "de onde é? que língua fala?"
+    ],
+    "hint": "De onde você é = where are you from. Que língua você fala = what language do you speak."
+  }
+]

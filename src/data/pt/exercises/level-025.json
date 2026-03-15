@@ -98,7 +98,8 @@
     "acceptedAnswers": [
       "Pode mostrar no mapa?",
       "pode mostrar no mapa?",
-      "Pode mostrar no mapa"
+      "Pode mostrar no mapa",
+      "Você pode mostrar no mapa?"
     ],
     "hint": "Pode = can you. Mostrar = show. No mapa = on the map."
   },
@@ -141,5 +142,20 @@
       "siga"
     ],
     "hint": "Siga = follow / go (imperative of seguir)."
+  },
+  {
+    "id": "pt-025-ex-011",
+    "type": "typing",
+    "levelId": "pt-025",
+    "order": 11,
+    "points": 15,
+    "prompt": "Ask someone to show you on the map where the street is.",
+    "acceptedAnswers": [
+      "Pode me mostrar no mapa onde fica a rua?",
+      "pode me mostrar no mapa onde fica a rua?",
+      "Onde fica esta rua? Pode mostrar no mapa?",
+      "onde fica esta rua? pode mostrar no mapa?"
+    ],
+    "hint": "Pode me mostrar = can you show me. Mapa = map. Rua = street."
   }
 ]

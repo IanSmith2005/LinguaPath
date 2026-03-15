@@ -1,0 +1,47 @@
+[
+  {
+    "id": "pt-089-ex-001",
+    "type": "typing",
+    "levelId": "pt-089",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"It's our pleasure.\"",
+    "acceptedAnswers": [
+      "O prazer é nosso.",
+      "o prazer é nosso.",
+      "O prazer é nosso",
+      "o prazer é nosso"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-089-ex-002",
+    "type": "typing",
+    "levelId": "pt-089",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I'm sorry I'm late.\"",
+    "acceptedAnswers": [
+      "Me desculpe por estar atrasado.",
+      "me desculpe por estar atrasado.",
+      "Me desculpe por estar atrasado",
+      "me desculpe por estar atrasado"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-089-ex-003",
+    "type": "typing",
+    "levelId": "pt-089",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Is this our flight?\"",
+    "acceptedAnswers": [
+      "Esse voo é o nosso?",
+      "esse voo é o nosso?",
+      "Esse voo é o nosso",
+      "esse voo é o nosso"
+    ],
+    "hint": ""
+  }
+]

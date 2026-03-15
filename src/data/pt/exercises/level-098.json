@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pt-098-ex-001",
+    "type": "typing",
+    "levelId": "pt-098",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"You haven't any money.\"",
+    "acceptedAnswers": [
+      "Você não tem dinheiro.",
+      "você não tem dinheiro.",
+      "Você não tem dinheiro",
+      "você não tem dinheiro"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-098-ex-002",
+    "type": "typing",
+    "levelId": "pt-098",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Do you have a driver's license?\"",
+    "acceptedAnswers": [
+      "Você tem uma licença?",
+      "você tem uma licença?",
+      "Você tem uma licença",
+      "você tem uma licença"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-098-ex-003",
+    "type": "typing",
+    "levelId": "pt-098",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Do you have your passport?\"",
+    "acceptedAnswers": [
+      "Tem seu passaporte?",
+      "tem seu passaporte?",
+      "Tem seu passaporte",
+      "tem seu passaporte"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-098-ex-004",
+    "type": "typing",
+    "levelId": "pt-098",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Do you have a minute?\"",
+    "acceptedAnswers": [
+      "Você tem um minuto?",
+      "você tem um minuto?",
+      "Você tem um minuto",
+      "você tem um minuto"
+    ],
+    "hint": ""
+  }
+]

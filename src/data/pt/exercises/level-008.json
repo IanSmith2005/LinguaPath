@@ -152,5 +152,20 @@
       "aqui está meu bilhete e meu passaporte"
     ],
     "hint": "Aqui está = here is. Bilhete = ticket. Passaporte = passport."
+  },
+  {
+    "id": "pt-008-ex-011",
+    "type": "typing",
+    "levelId": "pt-008",
+    "order": 11,
+    "points": 15,
+    "prompt": "Tell a staff member you have your passport and one suitcase, and ask where the gate is.",
+    "acceptedAnswers": [
+      "Tenho meu passaporte e uma mala. Onde é o portão?",
+      "tenho meu passaporte e uma mala. onde é o portão?",
+      "Aqui está meu passaporte. Tenho uma mala. Onde fica o portão?",
+      "aqui está meu passaporte. tenho uma mala. onde fica o portão?"
+    ],
+    "hint": "Passaporte = passport. Mala = suitcase. Onde é o portão = where is the gate."
   }
 ]

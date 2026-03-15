@@ -1,0 +1,171 @@
+[
+  {
+    "id": "pt-057-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-057",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'ovo' mean?",
+    "options": [
+      "toast",
+      "egg",
+      "fruit",
+      "milk"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Ovo' = egg."
+  },
+  {
+    "id": "pt-057-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-057",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'fruta' mean?",
+    "options": [
+      "vegetable",
+      "dessert",
+      "fruit",
+      "salad"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Fruta' = fruit."
+  },
+  {
+    "id": "pt-057-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-057",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'torrada' mean?",
+    "options": [
+      "pancake",
+      "waffle",
+      "toast",
+      "biscuit"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Torrada' = toast."
+  },
+  {
+    "id": "pt-057-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-057",
+    "order": 4,
+    "points": 10,
+    "prompt": "'Leite' means?",
+    "options": [
+      "water",
+      "juice",
+      "milk",
+      "coffee"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Leite' = milk."
+  },
+  {
+    "id": "pt-057-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-057",
+    "order": 5,
+    "points": 10,
+    "prompt": "The waiter brings something white to put in your coffee. What is it?",
+    "options": [
+      "suco",
+      "fruta",
+      "leite",
+      "torrada"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Leite' = milk — white and goes in coffee."
+  },
+  {
+    "id": "pt-057-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-057",
+    "order": 6,
+    "points": 10,
+    "prompt": "Breakfast includes 'ovos, frutas e torradas.' Which of these is NOT on the list?",
+    "options": [
+      "eggs",
+      "fruits",
+      "toast",
+      "cheese"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ovos = eggs, frutas = fruits, torradas = toast. Cheese (queijo) is not mentioned."
+  },
+  {
+    "id": "pt-057-ex-007",
+    "type": "typing",
+    "levelId": "pt-057",
+    "order": 7,
+    "points": 15,
+    "prompt": "Ask what the breakfast includes.",
+    "acceptedAnswers": [
+      "O que inclui o café da manhã?",
+      "o que inclui o café da manhã?",
+      "O que tem no café da manhã?",
+      "o que tem no café da manhã?"
+    ],
+    "hint": "O que tem = what is there. Café da manhã = breakfast."
+  },
+  {
+    "id": "pt-057-ex-008",
+    "type": "typing",
+    "levelId": "pt-057",
+    "order": 8,
+    "points": 15,
+    "prompt": "Order a coffee with milk.",
+    "acceptedAnswers": [
+      "Um café com leite, por favor.",
+      "um café com leite, por favor.",
+      "Um cafe com leite, por favor.",
+      "um cafe com leite, por favor."
+    ],
+    "hint": "Café com leite = coffee with milk."
+  },
+  {
+    "id": "pt-057-ex-009",
+    "type": "typing",
+    "levelId": "pt-057",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Eu quero ___ com torrada.' — I want eggs with toast.",
+    "acceptedAnswers": [
+      "ovos",
+      "Ovos",
+      "ovo",
+      "Ovo"
+    ],
+    "hint": "Ovo/ovos = egg/eggs."
+  },
+  {
+    "id": "pt-057-ex-010",
+    "type": "typing",
+    "levelId": "pt-057",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Tem ___ frescas?' — do you have fresh fruits?",
+    "acceptedAnswers": [
+      "frutas",
+      "Frutas"
+    ],
+    "hint": "Fruta/frutas = fruit/fruits."
+  },
+  {
+    "id": "pt-057-ex-011",
+    "type": "typing",
+    "levelId": "pt-057",
+    "order": 11,
+    "points": 15,
+    "prompt": "Order coffee with milk, eggs and toast for breakfast.",
+    "acceptedAnswers": [
+      "Um café com leite, ovos e torrada, por favor.",
+      "um café com leite, ovos e torrada, por favor.",
+      "Quero café com leite, ovos e torrada.",
+      "quero café com leite, ovos e torrada."
+    ],
+    "hint": "Café com leite = coffee with milk. Ovos = eggs. Torrada = toast."
+  }
+]

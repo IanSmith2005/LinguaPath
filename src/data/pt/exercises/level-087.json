@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pt-087-ex-001",
+    "type": "typing",
+    "levelId": "pt-087",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Have a nice flight.\"",
+    "acceptedAnswers": [
+      "Bom voo.",
+      "bom voo.",
+      "Bom voo",
+      "bom voo"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-087-ex-002",
+    "type": "typing",
+    "levelId": "pt-087",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I have my passport.\"",
+    "acceptedAnswers": [
+      "Eu tenho meu passaporte.",
+      "eu tenho meu passaporte.",
+      "Eu tenho meu passaporte",
+      "eu tenho meu passaporte"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-087-ex-003",
+    "type": "typing",
+    "levelId": "pt-087",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Passport, please.\"",
+    "acceptedAnswers": [
+      "Passaporte, por favor.",
+      "passaporte, por favor.",
+      "Passaporte, por favor",
+      "passaporte, por favor"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-087-ex-004",
+    "type": "typing",
+    "levelId": "pt-087",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Ticket, please.\"",
+    "acceptedAnswers": [
+      "A passagem, por favor.",
+      "a passagem, por favor.",
+      "A passagem, por favor",
+      "a passagem, por favor"
+    ],
+    "hint": ""
+  }
+]

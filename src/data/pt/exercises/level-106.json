@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt-106-ex-001",
+    "type": "typing",
+    "levelId": "pt-106",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"How lucky you are!\"",
+    "acceptedAnswers": [
+      "Como você tem sorte!",
+      "como você tem sorte!",
+      "Como você tem sorte",
+      "como você tem sorte"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-106-ex-002",
+    "type": "typing",
+    "levelId": "pt-106",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Enjoy your trip.\"",
+    "acceptedAnswers": [
+      "Boa viagem!",
+      "boa viagem!",
+      "Boa viagem",
+      "boa viagem"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-106-ex-003",
+    "type": "typing",
+    "levelId": "pt-106",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Where's the nearest museum?\"",
+    "acceptedAnswers": [
+      "Onde é o museu mais próximo?",
+      "onde é o museu mais próximo?",
+      "Onde é o museu mais próximo",
+      "onde é o museu mais próximo"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-106-ex-004",
+    "type": "typing",
+    "levelId": "pt-106",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Good luck.\"",
+    "acceptedAnswers": [
+      "Boa sorte.",
+      "boa sorte.",
+      "Boa sorte",
+      "boa sorte"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-106-ex-005",
+    "type": "typing",
+    "levelId": "pt-106",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Next person, please.\"",
+    "acceptedAnswers": [
+      "Próximo, por favor.",
+      "próximo, por favor.",
+      "Próximo, por favor",
+      "próximo, por favor"
+    ],
+    "hint": ""
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "id": "pt-051-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-051",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'quero' mean?",
+    "options": [
+      "I have",
+      "I want",
+      "I need",
+      "I like"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Quero' = I want."
+  },
+  {
+    "id": "pt-051-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-051",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'para mim' mean?",
+    "options": [
+      "for you",
+      "for me",
+      "for us",
+      "for them"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Para mim' = for me."
+  },
+  {
+    "id": "pt-051-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-051",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'também' mean?",
+    "options": [
+      "only",
+      "also / too",
+      "already",
+      "maybe"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Também' = also / too."
+  },
+  {
+    "id": "pt-051-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-051",
+    "order": 4,
+    "points": 10,
+    "prompt": "'Só' means in this context?",
+    "options": [
+      "always",
+      "only / just",
+      "very",
+      "not"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Só' = only / just."
+  },
+  {
+    "id": "pt-051-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-051",
+    "order": 5,
+    "points": 10,
+    "prompt": "The waiter asks 'O que você quer?' What are they asking?",
+    "options": [
+      "Are you ready?",
+      "What do you want?",
+      "Can I help you?",
+      "Do you want dessert?"
+    ],
+    "correctIndex": 1,
+    "explanation": "'O que você quer?' = What do you want?"
+  },
+  {
+    "id": "pt-051-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-051",
+    "order": 6,
+    "points": 10,
+    "prompt": "Your friend orders pasta. You want the same. You say...",
+    "options": [
+      "Para mim também.",
+      "Só para mim.",
+      "Eu não quero.",
+      "O cardápio, por favor."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Para mim também' = for me too."
+  },
+  {
+    "id": "pt-051-ex-007",
+    "type": "typing",
+    "levelId": "pt-051",
+    "order": 7,
+    "points": 15,
+    "prompt": "Order pizza. 'I want the pizza, please.'",
+    "acceptedAnswers": [
+      "Eu quero a pizza, por favor.",
+      "eu quero a pizza, por favor.",
+      "Quero a pizza, por favor.",
+      "quero a pizza, por favor."
+    ],
+    "hint": "Eu quero = I want. Por favor = please."
+  },
+  {
+    "id": "pt-051-ex-008",
+    "type": "typing",
+    "levelId": "pt-051",
+    "order": 8,
+    "points": 15,
+    "prompt": "Say 'Only for me.'",
+    "acceptedAnswers": [
+      "Só para mim.",
+      "só para mim.",
+      "So para mim.",
+      "so para mim."
+    ],
+    "hint": "Só = only. Para mim = for me."
+  },
+  {
+    "id": "pt-051-ex-009",
+    "type": "typing",
+    "levelId": "pt-051",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Para ___, por favor.' — for me, please.",
+    "acceptedAnswers": [
+      "mim",
+      "Mim"
+    ],
+    "hint": "Para mim = for me."
+  },
+  {
+    "id": "pt-051-ex-010",
+    "type": "typing",
+    "levelId": "pt-051",
+    "order": 10,
+    "points": 15,
+    "prompt": "Tell the waiter you also want juice.",
+    "acceptedAnswers": [
+      "Eu também quero suco.",
+      "eu também quero suco.",
+      "Também quero suco.",
+      "também quero suco.",
+      "Eu tambem quero suco.",
+      "eu tambem quero suco."
+    ],
+    "hint": "Também = also / too. Suco = juice."
+  },
+  {
+    "id": "pt-051-ex-011",
+    "type": "typing",
+    "levelId": "pt-051",
+    "order": 11,
+    "points": 15,
+    "prompt": "Tell the waiter you want pizza and your friend also wants pizza.",
+    "acceptedAnswers": [
+      "Eu quero pizza e meu amigo também quer pizza.",
+      "eu quero pizza e meu amigo também quer pizza.",
+      "Quero a pizza. Para meu amigo também.",
+      "quero a pizza. para meu amigo também."
+    ],
+    "hint": "Também = also / too. Para meu amigo = for my friend."
+  }
+]

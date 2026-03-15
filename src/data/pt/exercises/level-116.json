@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pt-116-ex-001",
+    "type": "typing",
+    "levelId": "pt-116",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Won't you have some fruit?\"",
+    "acceptedAnswers": [
+      "Não quer fruta?",
+      "não quer fruta?",
+      "Não quer fruta",
+      "não quer fruta"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-116-ex-002",
+    "type": "typing",
+    "levelId": "pt-116",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Yes, the milk is very good.\"",
+    "acceptedAnswers": [
+      "Sim, o leite está muito bom.",
+      "sim, o leite está muito bom.",
+      "Sim, o leite está muito bom",
+      "sim, o leite está muito bom"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-116-ex-003",
+    "type": "typing",
+    "levelId": "pt-116",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I don't like eggs.\"",
+    "acceptedAnswers": [
+      "Eu não gosto de ovos.",
+      "eu não gosto de ovos.",
+      "Eu não gosto de ovos",
+      "eu não gosto de ovos"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-116-ex-004",
+    "type": "typing",
+    "levelId": "pt-116",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I like fruit.\"",
+    "acceptedAnswers": [
+      "Eu gosto de frutas.",
+      "eu gosto de frutas.",
+      "Eu gosto de frutas",
+      "eu gosto de frutas"
+    ],
+    "hint": ""
+  }
+]

@@ -141,5 +141,20 @@
       "eu tenho um problema. o quarto está frio.",
       "Eu tenho um problema. O quarto esta frio."
     ]
+  },
+  {
+    "id": "pt-023-ex-012",
+    "type": "typing",
+    "levelId": "pt-023",
+    "order": 12,
+    "points": 15,
+    "prompt": "Greet the receptionist, say your name, and hand over your passport.",
+    "acceptedAnswers": [
+      "Boa tarde! Meu nome é João. Aqui está meu passaporte.",
+      "boa tarde! meu nome é joão. aqui está meu passaporte.",
+      "Olá! Me chamo Ana. Aqui está meu passaporte.",
+      "olá! me chamo ana. aqui está meu passaporte."
+    ],
+    "hint": "Boa tarde = good afternoon. Meu nome é = my name is. Aqui está = here is."
   }
 ]

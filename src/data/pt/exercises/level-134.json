@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt-134-ex-001",
+    "type": "typing",
+    "levelId": "pt-134",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"He was the last person to arrive.\"",
+    "acceptedAnswers": [
+      "Ele foi o último a chegar.",
+      "ele foi o último a chegar.",
+      "Ele foi o último a chegar",
+      "ele foi o último a chegar"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-134-ex-002",
+    "type": "typing",
+    "levelId": "pt-134",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"It's a quarter to three.\"",
+    "acceptedAnswers": [
+      "São quinze para as três.",
+      "são quinze para as três.",
+      "São quinze para as três",
+      "são quinze para as três"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-134-ex-003",
+    "type": "typing",
+    "levelId": "pt-134",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"It's a quarter till two.\"",
+    "acceptedAnswers": [
+      "São quinze para as duas.",
+      "são quinze para as duas.",
+      "São quinze para as duas",
+      "são quinze para as duas"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-134-ex-004",
+    "type": "typing",
+    "levelId": "pt-134",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"The last one is the best.\"",
+    "acceptedAnswers": [
+      "O último é o melhor.",
+      "o último é o melhor.",
+      "O último é o melhor",
+      "o último é o melhor"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-134-ex-005",
+    "type": "typing",
+    "levelId": "pt-134",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"It's been a pleasure doing business with you.\"",
+    "acceptedAnswers": [
+      "Foi um prazer negociar com você.",
+      "foi um prazer negociar com você.",
+      "Foi um prazer negociar com você",
+      "foi um prazer negociar com você"
+    ],
+    "hint": ""
+  }
+]

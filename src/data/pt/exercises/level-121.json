@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pt-121-ex-001",
+    "type": "typing",
+    "levelId": "pt-121",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Was I wrong?\"",
+    "acceptedAnswers": [
+      "Eu estava errado?",
+      "eu estava errado?",
+      "Eu estava errado",
+      "eu estava errado"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-121-ex-002",
+    "type": "typing",
+    "levelId": "pt-121",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Am I wrong?\"",
+    "acceptedAnswers": [
+      "Estou errado?",
+      "estou errado?",
+      "Estou errado",
+      "estou errado"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-121-ex-003",
+    "type": "typing",
+    "levelId": "pt-121",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"What's the matter with it?\"",
+    "acceptedAnswers": [
+      "O que há de errado com ela?",
+      "o que há de errado com ela?",
+      "O que há de errado com ela",
+      "o que há de errado com ela"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-121-ex-004",
+    "type": "typing",
+    "levelId": "pt-121",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I was wrong.\"",
+    "acceptedAnswers": [
+      "Eu estava errado.",
+      "eu estava errado.",
+      "Eu estava errado",
+      "eu estava errado"
+    ],
+    "hint": ""
+  }
+]

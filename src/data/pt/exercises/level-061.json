@@ -1,0 +1,171 @@
+[
+  {
+    "id": "pt-061-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-061",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'delicioso' mean?",
+    "options": [
+      "interesting",
+      "delicious",
+      "beautiful",
+      "spicy"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Delicioso' = delicious."
+  },
+  {
+    "id": "pt-061-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-061",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'adorei' mean?",
+    "options": [
+      "I hated it",
+      "I tasted it",
+      "I loved it",
+      "I tried it"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Adorei' = I loved it."
+  },
+  {
+    "id": "pt-061-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-061",
+    "order": 3,
+    "points": 10,
+    "prompt": "'Incrível' means?",
+    "options": [
+      "terrible",
+      "incredible",
+      "average",
+      "surprising"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Incrível' = incredible."
+  },
+  {
+    "id": "pt-061-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-061",
+    "order": 4,
+    "points": 10,
+    "prompt": "'O melhor' means?",
+    "options": [
+      "the worst",
+      "the oldest",
+      "the best",
+      "the most expensive"
+    ],
+    "correctIndex": 2,
+    "explanation": "'O melhor' = the best."
+  },
+  {
+    "id": "pt-061-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-061",
+    "order": 5,
+    "points": 10,
+    "prompt": "The chef asks 'Gostou da comida?' You loved it. Which is the best reply?",
+    "options": [
+      "Foi horrível.",
+      "Adorei! Estava delicioso.",
+      "Estava frio.",
+      "Não gostei."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Adorei' = I loved it. 'Estava delicioso' = it was delicious."
+  },
+  {
+    "id": "pt-061-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-061",
+    "order": 6,
+    "points": 10,
+    "prompt": "It's the best pasta you've ever had. Which phrase does NOT fit?",
+    "options": [
+      "Estava delicioso!",
+      "Adorei!",
+      "O melhor que já comi!",
+      "Estava muito frio."
+    ],
+    "correctIndex": 3,
+    "explanation": "'Muito frio' = very cold — not a compliment."
+  },
+  {
+    "id": "pt-061-ex-007",
+    "type": "typing",
+    "levelId": "pt-061",
+    "order": 7,
+    "points": 15,
+    "prompt": "Say 'It was delicious!'",
+    "acceptedAnswers": [
+      "Estava delicioso!",
+      "estava delicioso!",
+      "Foi delicioso!",
+      "foi delicioso!"
+    ],
+    "hint": "Estava = it was. Delicioso = delicious."
+  },
+  {
+    "id": "pt-061-ex-008",
+    "type": "typing",
+    "levelId": "pt-061",
+    "order": 8,
+    "points": 15,
+    "prompt": "Say 'I loved it. Very good!'",
+    "acceptedAnswers": [
+      "Adorei. Muito bom!",
+      "adorei. muito bom!",
+      "Adorei! Muito bom!",
+      "Adorei, muito bom!"
+    ],
+    "hint": "Adorei = I loved it. Muito bom = very good."
+  },
+  {
+    "id": "pt-061-ex-009",
+    "type": "typing",
+    "levelId": "pt-061",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Foi o ___ restaurante!' — it was the best restaurant!",
+    "acceptedAnswers": [
+      "melhor",
+      "Melhor"
+    ],
+    "hint": "O melhor = the best."
+  },
+  {
+    "id": "pt-061-ex-010",
+    "type": "typing",
+    "levelId": "pt-061",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'A sobremesa foi ___!' — the dessert was incredible!",
+    "acceptedAnswers": [
+      "incrível",
+      "incrivel",
+      "Incrível",
+      "Incrivel"
+    ],
+    "hint": "Incrível = incredible."
+  },
+  {
+    "id": "pt-061-ex-011",
+    "type": "typing",
+    "levelId": "pt-061",
+    "order": 11,
+    "points": 15,
+    "prompt": "Tell the chef the food was incredible and the best you've ever had.",
+    "acceptedAnswers": [
+      "A comida foi incrível! Foi o melhor que já comi.",
+      "a comida foi incrível! foi o melhor que já comi.",
+      "Estava delicioso! O melhor que já comi.",
+      "estava delicioso! o melhor que já comi."
+    ],
+    "hint": "Incrível = incredible. O melhor que já comi = the best I've ever eaten."
+  }
+]

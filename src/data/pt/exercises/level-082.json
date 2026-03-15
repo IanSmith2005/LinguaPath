@@ -1,0 +1,60 @@
+[
+  {
+    "id": "pt-082-ex-001",
+    "type": "typing",
+    "levelId": "pt-082",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Good bye, and thanks.\"",
+    "acceptedAnswers": [
+      "Tchau, e obrigado.",
+      "tchau, e obrigado.",
+      "Tchau, e obrigado",
+      "tchau, e obrigado"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-082-ex-002",
+    "type": "typing",
+    "levelId": "pt-082",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Thank you for doing me this favor.\"",
+    "acceptedAnswers": [
+      "Obrigado por me fazer este favor.",
+      "obrigado por me fazer este favor.",
+      "Obrigado por me fazer este favor",
+      "obrigado por me fazer este favor"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-082-ex-003",
+    "type": "typing",
+    "levelId": "pt-082",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"\"Thank you.\" \"No, thank you.\"\"",
+    "acceptedAnswers": [
+      "\"Obrigado.\" \"Obrigado a você.\"",
+      "\"obrigado.\" \"obrigado a você.\""
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-082-ex-004",
+    "type": "typing",
+    "levelId": "pt-082",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Thanks and good night!\"",
+    "acceptedAnswers": [
+      "Obrigado e boa noite!",
+      "obrigado e boa noite!",
+      "Obrigado e boa noite",
+      "obrigado e boa noite"
+    ],
+    "hint": ""
+  }
+]

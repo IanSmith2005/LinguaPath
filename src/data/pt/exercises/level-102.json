@@ -1,0 +1,75 @@
+[
+  {
+    "id": "pt-102-ex-001",
+    "type": "typing",
+    "levelId": "pt-102",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Free Admission.\"",
+    "acceptedAnswers": [
+      "Entrada grátis.",
+      "entrada grátis.",
+      "Entrada grátis",
+      "entrada grátis"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-102-ex-002",
+    "type": "typing",
+    "levelId": "pt-102",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Where is the entrance to the museum?\"",
+    "acceptedAnswers": [
+      "Onde é a entrada para o museu?",
+      "onde é a entrada para o museu?",
+      "Onde é a entrada para o museu",
+      "onde é a entrada para o museu"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-102-ex-003",
+    "type": "typing",
+    "levelId": "pt-102",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"She went to the museum by cab.\"",
+    "acceptedAnswers": [
+      "Ela foi ao museu de táxi.",
+      "ela foi ao museu de táxi.",
+      "Ela foi ao museu de táxi",
+      "ela foi ao museu de táxi"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-102-ex-004",
+    "type": "typing",
+    "levelId": "pt-102",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"He has a ticket.\"",
+    "acceptedAnswers": [
+      "Ele tem uma entrada.",
+      "ele tem uma entrada.",
+      "Ele tem uma entrada",
+      "ele tem uma entrada"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-102-ex-005",
+    "type": "typing",
+    "levelId": "pt-102",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"\"Can I see your ticket?\" \"Yes. Here it is.\"\"",
+    "acceptedAnswers": [
+      "\"Posso ver a sua entrada?\" \"Sim. Aqui está.\"",
+      "\"posso ver a sua entrada?\" \"sim. aqui está.\""
+    ],
+    "hint": ""
+  }
+]

@@ -154,5 +154,20 @@
       "meu endereço é Rua Augusta"
     ],
     "hint": "Endereço = address. O meu endereço é... = my address is..."
+  },
+  {
+    "id": "pt-013-ex-011",
+    "type": "typing",
+    "levelId": "pt-013",
+    "order": 11,
+    "points": 15,
+    "prompt": "Ask a taxi driver to take you to the hotel and ask if it's far.",
+    "acceptedAnswers": [
+      "Por favor, me leve ao hotel. É longe?",
+      "por favor, me leve ao hotel. é longe?",
+      "Quero ir ao hotel. É perto daqui?",
+      "quero ir ao hotel. é perto daqui?"
+    ],
+    "hint": "Me leve ao = take me to. Longe = far. Perto = near."
   }
 ]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "pt-108-ex-001",
+    "type": "typing",
+    "levelId": "pt-108",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I felt cold.\"",
+    "acceptedAnswers": [
+      "Fiquei com frio.",
+      "fiquei com frio.",
+      "Fiquei com frio",
+      "fiquei com frio"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-108-ex-002",
+    "type": "typing",
+    "levelId": "pt-108",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I stayed silent.\"",
+    "acceptedAnswers": [
+      "Fiquei em silêncio.",
+      "fiquei em silêncio.",
+      "Fiquei em silêncio",
+      "fiquei em silêncio"
+    ],
+    "hint": ""
+  }
+]

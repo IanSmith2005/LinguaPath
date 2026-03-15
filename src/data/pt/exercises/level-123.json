@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pt-123-ex-001",
+    "type": "typing",
+    "levelId": "pt-123",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"This food is delicious.\"",
+    "acceptedAnswers": [
+      "Esta comida está deliciosa.",
+      "esta comida está deliciosa.",
+      "Esta comida está deliciosa",
+      "esta comida está deliciosa"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-123-ex-002",
+    "type": "typing",
+    "levelId": "pt-123",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"The food is delicious.\"",
+    "acceptedAnswers": [
+      "A comida está deliciosa.",
+      "a comida está deliciosa.",
+      "A comida está deliciosa",
+      "a comida está deliciosa"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-123-ex-003",
+    "type": "typing",
+    "levelId": "pt-123",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"This water is delicious.\"",
+    "acceptedAnswers": [
+      "Esta água está deliciosa.",
+      "esta água está deliciosa.",
+      "Esta água está deliciosa",
+      "esta água está deliciosa"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-123-ex-004",
+    "type": "typing",
+    "levelId": "pt-123",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"The pizza is delicious.\"",
+    "acceptedAnswers": [
+      "A pizza está deliciosa.",
+      "a pizza está deliciosa.",
+      "A pizza está deliciosa",
+      "a pizza está deliciosa"
+    ],
+    "hint": ""
+  }
+]

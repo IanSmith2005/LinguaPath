@@ -1,0 +1,47 @@
+[
+  {
+    "id": "pt-081-ex-001",
+    "type": "typing",
+    "levelId": "pt-081",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Good morning!\"",
+    "acceptedAnswers": [
+      "Bom dia.",
+      "bom dia.",
+      "Bom dia",
+      "bom dia"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-081-ex-002",
+    "type": "typing",
+    "levelId": "pt-081",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Good night!\"",
+    "acceptedAnswers": [
+      "Boa noite!",
+      "boa noite!",
+      "Boa noite",
+      "boa noite"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-081-ex-003",
+    "type": "typing",
+    "levelId": "pt-081",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Good evening, how are you?\"",
+    "acceptedAnswers": [
+      "Boa noite! Como você está?",
+      "boa noite! como você está?",
+      "Boa noite! Como você está",
+      "boa noite! como você está"
+    ],
+    "hint": ""
+  }
+]

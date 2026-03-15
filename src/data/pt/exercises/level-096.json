@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt-096-ex-001",
+    "type": "typing",
+    "levelId": "pt-096",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I have to go to bed.\"",
+    "acceptedAnswers": [
+      "Eu preciso ir para a cama.",
+      "eu preciso ir para a cama.",
+      "Eu preciso ir para a cama",
+      "eu preciso ir para a cama"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-096-ex-002",
+    "type": "typing",
+    "levelId": "pt-096",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"It's time to go to bed.\"",
+    "acceptedAnswers": [
+      "É hora de ir para a cama.",
+      "é hora de ir para a cama.",
+      "É hora de ir para a cama",
+      "é hora de ir para a cama"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-096-ex-003",
+    "type": "typing",
+    "levelId": "pt-096",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"May I go to bed?\"",
+    "acceptedAnswers": [
+      "Posso ir para a cama?",
+      "posso ir para a cama?",
+      "Posso ir para a cama",
+      "posso ir para a cama"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-096-ex-004",
+    "type": "typing",
+    "levelId": "pt-096",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"He went to bed early.\"",
+    "acceptedAnswers": [
+      "Ele foi para a cama cedo.",
+      "ele foi para a cama cedo.",
+      "Ele foi para a cama cedo",
+      "ele foi para a cama cedo"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-096-ex-005",
+    "type": "typing",
+    "levelId": "pt-096",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I can't walk any further.\"",
+    "acceptedAnswers": [
+      "Eu não posso mais andar.",
+      "eu não posso mais andar.",
+      "Eu não posso mais andar",
+      "eu não posso mais andar"
+    ],
+    "hint": ""
+  }
+]

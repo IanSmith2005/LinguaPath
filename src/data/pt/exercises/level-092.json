@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt-092-ex-001",
+    "type": "typing",
+    "levelId": "pt-092",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"The taxi has arrived.\"",
+    "acceptedAnswers": [
+      "O táxi chegou.",
+      "o táxi chegou.",
+      "O táxi chegou",
+      "o táxi chegou"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-092-ex-002",
+    "type": "typing",
+    "levelId": "pt-092",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"You cannot go any farther.\"",
+    "acceptedAnswers": [
+      "Você não pode ir mais longe.",
+      "você não pode ir mais longe.",
+      "Você não pode ir mais longe",
+      "você não pode ir mais longe"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-092-ex-003",
+    "type": "typing",
+    "levelId": "pt-092",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Don't go too far ahead of us.\"",
+    "acceptedAnswers": [
+      "Não vá para muito longe de nós.",
+      "não vá para muito longe de nós.",
+      "Não vá para muito longe de nós",
+      "não vá para muito longe de nós"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-092-ex-004",
+    "type": "typing",
+    "levelId": "pt-092",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"She is in her hotel now.\"",
+    "acceptedAnswers": [
+      "Ela está em seu hotel agora.",
+      "ela está em seu hotel agora.",
+      "Ela está em seu hotel agora",
+      "ela está em seu hotel agora"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-092-ex-005",
+    "type": "typing",
+    "levelId": "pt-092",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"What is your address?\"",
+    "acceptedAnswers": [
+      "Qual é o seu endereço?",
+      "qual é o seu endereço?",
+      "Qual é o seu endereço",
+      "qual é o seu endereço"
+    ],
+    "hint": ""
+  }
+]

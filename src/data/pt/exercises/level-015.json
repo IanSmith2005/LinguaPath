@@ -154,5 +154,20 @@
       "vou ao aeroporto agora."
     ],
     "hint": "Vou = I go. Ao aeroporto = to the airport. Agora = now."
+  },
+  {
+    "id": "pt-015-ex-011",
+    "type": "typing",
+    "levelId": "pt-015",
+    "order": 11,
+    "points": 15,
+    "prompt": "Say you're going to the hotel and will arrive soon.",
+    "acceptedAnswers": [
+      "Eu vou ao hotel e vou chegar em breve.",
+      "eu vou ao hotel e vou chegar em breve.",
+      "Vou ao hotel. Chego em pouco tempo.",
+      "vou ao hotel. chego em pouco tempo."
+    ],
+    "hint": "Vou ao = I'm going to. Chegar = to arrive. Em breve = soon."
   }
 ]

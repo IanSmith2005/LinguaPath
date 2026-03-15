@@ -156,5 +156,20 @@
       "muito obrigada!"
     ],
     "hint": "Muito = very much. Put it before obrigado or obrigada."
+  },
+  {
+    "id": "pt-002-ex-011",
+    "type": "typing",
+    "levelId": "pt-002",
+    "order": 11,
+    "points": 15,
+    "prompt": "You stepped on someone's foot. Apologize, say excuse me, then thank them.",
+    "acceptedAnswers": [
+      "Desculpe! Com licença. Obrigado!",
+      "desculpe! com licença. obrigado!",
+      "Desculpe. Com licença. Obrigado.",
+      "desculpe. com licença. obrigado."
+    ],
+    "hint": "Desculpe = sorry. Com licença = excuse me. Obrigado = thank you."
   }
 ]

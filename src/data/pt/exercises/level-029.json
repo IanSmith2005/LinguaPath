@@ -140,5 +140,20 @@
       "Dividir"
     ],
     "hint": "Dividir = to split."
+  },
+  {
+    "id": "pt-029-ex-011",
+    "type": "typing",
+    "levelId": "pt-029",
+    "order": 11,
+    "points": 15,
+    "prompt": "Ask for the bill and say you'd like to pay by card.",
+    "acceptedAnswers": [
+      "A conta, por favor. Posso pagar com cartão?",
+      "a conta, por favor. posso pagar com cartão?",
+      "A conta! Vou pagar com cartão.",
+      "a conta! vou pagar com cartão."
+    ],
+    "hint": "A conta = the bill. Posso pagar com cartão = can I pay by card."
   }
 ]

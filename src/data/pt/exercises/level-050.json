@@ -1,0 +1,169 @@
+[
+  {
+    "id": "pt-050-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-050",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'suco' mean?",
+    "options": [
+      "coffee",
+      "juice",
+      "wine",
+      "water"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Suco' = juice."
+  },
+  {
+    "id": "pt-050-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-050",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'vinho' mean?",
+    "options": [
+      "beer",
+      "juice",
+      "wine",
+      "water"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Vinho' = wine."
+  },
+  {
+    "id": "pt-050-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-050",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'pão' mean?",
+    "options": [
+      "rice",
+      "pasta",
+      "bread",
+      "cake"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Pão' = bread."
+  },
+  {
+    "id": "pt-050-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-050",
+    "order": 4,
+    "points": 10,
+    "prompt": "What does 'sobremesa' mean?",
+    "options": [
+      "appetizer",
+      "main course",
+      "dessert",
+      "salad"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Sobremesa' = dessert."
+  },
+  {
+    "id": "pt-050-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-050",
+    "order": 5,
+    "points": 10,
+    "prompt": "The waiter asks 'Quer sobremesa?' What are they offering?",
+    "options": [
+      "more bread",
+      "another drink",
+      "dessert",
+      "a starter"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Sobremesa' = dessert."
+  },
+  {
+    "id": "pt-050-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-050",
+    "order": 6,
+    "points": 10,
+    "prompt": "You're at a sunny table in Rome and want something cold and fruity. Which drink?",
+    "options": [
+      "vinho",
+      "pão",
+      "suco",
+      "sobremesa"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Suco' = juice — refreshing and fruity."
+  },
+  {
+    "id": "pt-050-ex-007",
+    "type": "typing",
+    "levelId": "pt-050",
+    "order": 7,
+    "points": 15,
+    "prompt": "Order water. 'Water, please.'",
+    "acceptedAnswers": [
+      "Água, por favor.",
+      "água, por favor.",
+      "Agua, por favor.",
+      "agua, por favor."
+    ],
+    "hint": "Água = water. Por favor = please."
+  },
+  {
+    "id": "pt-050-ex-008",
+    "type": "typing",
+    "levelId": "pt-050",
+    "order": 8,
+    "points": 15,
+    "prompt": "Ask for bread. 'Bread, please.'",
+    "acceptedAnswers": [
+      "Pão, por favor.",
+      "pão, por favor.",
+      "Pan, por favor.",
+      "pan, por favor."
+    ],
+    "hint": "Pão = bread."
+  },
+  {
+    "id": "pt-050-ex-009",
+    "type": "typing",
+    "levelId": "pt-050",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Um ___ tinto, por favor.' — a red wine.",
+    "acceptedAnswers": [
+      "vinho",
+      "Vinho"
+    ],
+    "hint": "Vinho = wine. Tinto = red."
+  },
+  {
+    "id": "pt-050-ex-010",
+    "type": "typing",
+    "levelId": "pt-050",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Eu quero ___ de laranja.' — I want orange juice.",
+    "acceptedAnswers": [
+      "suco",
+      "Suco"
+    ],
+    "hint": "Suco = juice."
+  },
+  {
+    "id": "pt-050-ex-011",
+    "type": "typing",
+    "levelId": "pt-050",
+    "order": 11,
+    "points": 15,
+    "prompt": "Order a glass of wine and bread.",
+    "acceptedAnswers": [
+      "Um vinho e pão, por favor.",
+      "um vinho e pão, por favor.",
+      "Quero um vinho e pão, por favor.",
+      "quero um vinho e pão, por favor."
+    ],
+    "hint": "Vinho = wine. Pão = bread. E = and."
+  }
+]

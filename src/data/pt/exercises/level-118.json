@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pt-118-ex-001",
+    "type": "typing",
+    "levelId": "pt-118",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"What is it that you want me to do?\"",
+    "acceptedAnswers": [
+      "O que você quer que eu faça?",
+      "o que você quer que eu faça?",
+      "O que você quer que eu faça",
+      "o que você quer que eu faça"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-118-ex-002",
+    "type": "typing",
+    "levelId": "pt-118",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Make your bed.\"",
+    "acceptedAnswers": [
+      "Faça a sua cama.",
+      "faça a sua cama.",
+      "Faça a sua cama",
+      "faça a sua cama"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-118-ex-003",
+    "type": "typing",
+    "levelId": "pt-118",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Don't be noisy here.\"",
+    "acceptedAnswers": [
+      "Não faça barulho aqui.",
+      "não faça barulho aqui.",
+      "Não faça barulho aqui",
+      "não faça barulho aqui"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-118-ex-004",
+    "type": "typing",
+    "levelId": "pt-118",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Make coffee.\"",
+    "acceptedAnswers": [
+      "Faça café.",
+      "faça café.",
+      "Faça café",
+      "faça café"
+    ],
+    "hint": ""
+  }
+]

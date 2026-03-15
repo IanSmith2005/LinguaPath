@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pt-095-ex-001",
+    "type": "typing",
+    "levelId": "pt-095",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Is it far from here?\"",
+    "acceptedAnswers": [
+      "É longe daqui?",
+      "é longe daqui?",
+      "É longe daqui",
+      "é longe daqui"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-095-ex-002",
+    "type": "typing",
+    "levelId": "pt-095",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I want you to go.\"",
+    "acceptedAnswers": [
+      "Quero que você vá.",
+      "quero que você vá.",
+      "Quero que você vá",
+      "quero que você vá"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-095-ex-003",
+    "type": "typing",
+    "levelId": "pt-095",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I would like the least expensive one.\"",
+    "acceptedAnswers": [
+      "Eu quero o mais barato.",
+      "eu quero o mais barato.",
+      "Eu quero o mais barato",
+      "eu quero o mais barato"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-095-ex-004",
+    "type": "typing",
+    "levelId": "pt-095",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I arrived here just now.\"",
+    "acceptedAnswers": [
+      "Cheguei aqui agora.",
+      "cheguei aqui agora.",
+      "Cheguei aqui agora",
+      "cheguei aqui agora"
+    ],
+    "hint": ""
+  }
+]

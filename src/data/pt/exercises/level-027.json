@@ -140,5 +140,20 @@
       "sem"
     ],
     "hint": "Sem = without."
+  },
+  {
+    "id": "pt-027-ex-011",
+    "type": "typing",
+    "levelId": "pt-027",
+    "order": 11,
+    "points": 15,
+    "prompt": "Order a coffee with milk and without sugar.",
+    "acceptedAnswers": [
+      "Um café com leite e sem açúcar, por favor.",
+      "um café com leite e sem açúcar, por favor.",
+      "Quero um café com leite, sem açúcar.",
+      "quero um café com leite, sem açúcar."
+    ],
+    "hint": "Café com leite = coffee with milk. Sem açúcar = without sugar."
   }
 ]

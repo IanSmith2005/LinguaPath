@@ -1,0 +1,60 @@
+[
+  {
+    "id": "pt-084-ex-001",
+    "type": "typing",
+    "levelId": "pt-084",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Pleased to meet you.\"",
+    "acceptedAnswers": [
+      "Prazer em te conhecer.",
+      "prazer em te conhecer.",
+      "Prazer em te conhecer",
+      "prazer em te conhecer"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-084-ex-002",
+    "type": "typing",
+    "levelId": "pt-084",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Your name, please.\"",
+    "acceptedAnswers": [
+      "Seu nome, por favor.",
+      "seu nome, por favor.",
+      "Seu nome, por favor",
+      "seu nome, por favor"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-084-ex-003",
+    "type": "typing",
+    "levelId": "pt-084",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Can you call him?\"",
+    "acceptedAnswers": [
+      "Você pode chamar ele?",
+      "você pode chamar ele?",
+      "Você pode chamar ele",
+      "você pode chamar ele"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-084-ex-004",
+    "type": "typing",
+    "levelId": "pt-084",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"\"Thanks a lot!\" \"My pleasure!\"\"",
+    "acceptedAnswers": [
+      "\"Muito obrigado!\" \"O prazer é meu!\"",
+      "\"muito obrigado!\" \"o prazer é meu!\""
+    ],
+    "hint": ""
+  }
+]

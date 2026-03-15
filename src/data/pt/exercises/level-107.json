@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt-107-ex-001",
+    "type": "typing",
+    "levelId": "pt-107",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I dislike being alone.\"",
+    "acceptedAnswers": [
+      "Não gosto de ficar só.",
+      "não gosto de ficar só.",
+      "Não gosto de ficar só",
+      "não gosto de ficar só"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-107-ex-002",
+    "type": "typing",
+    "levelId": "pt-107",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Can I keep this?\"",
+    "acceptedAnswers": [
+      "Posso ficar com isto?",
+      "posso ficar com isto?",
+      "Posso ficar com isto",
+      "posso ficar com isto"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-107-ex-003",
+    "type": "typing",
+    "levelId": "pt-107",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Just don't forget this.\"",
+    "acceptedAnswers": [
+      "Só não vá esquecer isso.",
+      "só não vá esquecer isso.",
+      "Só não vá esquecer isso",
+      "só não vá esquecer isso"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-107-ex-004",
+    "type": "typing",
+    "levelId": "pt-107",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I want to stay here.\"",
+    "acceptedAnswers": [
+      "Quero ficar aqui.",
+      "quero ficar aqui.",
+      "Quero ficar aqui",
+      "quero ficar aqui"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-107-ex-005",
+    "type": "typing",
+    "levelId": "pt-107",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I have met him before.\"",
+    "acceptedAnswers": [
+      "Eu o encontrei antes.",
+      "eu o encontrei antes.",
+      "Eu o encontrei antes",
+      "eu o encontrei antes"
+    ],
+    "hint": ""
+  }
+]

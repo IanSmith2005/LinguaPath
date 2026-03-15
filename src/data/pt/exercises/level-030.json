@@ -142,5 +142,20 @@
       "Viajo"
     ],
     "hint": "First person of viajar: eu ___."
+  },
+  {
+    "id": "pt-030-ex-011",
+    "type": "typing",
+    "levelId": "pt-030",
+    "order": 11,
+    "points": 15,
+    "prompt": "Tell a local that Lisbon is beautiful and that you love travelling.",
+    "acceptedAnswers": [
+      "Lisboa é muito bonita. Adoro viajar!",
+      "lisboa é muito bonita. adoro viajar!",
+      "Lisboa é linda. Gosto muito de viajar.",
+      "lisboa é linda. gosto muito de viajar."
+    ],
+    "hint": "Bonita/linda = beautiful. Adoro / gosto de viajar = I love travelling."
   }
 ]

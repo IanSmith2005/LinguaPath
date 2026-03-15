@@ -1,0 +1,17 @@
+[
+  {
+    "id": "pt-091-ex-001",
+    "type": "typing",
+    "levelId": "pt-091",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I don't need your help.\"",
+    "acceptedAnswers": [
+      "Eu não preciso de sua ajuda.",
+      "eu não preciso de sua ajuda.",
+      "Eu não preciso de sua ajuda",
+      "eu não preciso de sua ajuda"
+    ],
+    "hint": ""
+  }
+]

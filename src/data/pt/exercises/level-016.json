@@ -227,5 +227,20 @@
       "muito obrigado! tchau!"
     ],
     "hint": "Obrigado/a + Tchau! — a warm send-off."
+  },
+  {
+    "id": "pt-016-ex-016",
+    "type": "typing",
+    "levelId": "pt-016",
+    "order": 16,
+    "points": 15,
+    "prompt": "Describe your day: you arrived in Lisbon, went to the hotel, and spoke Portuguese.",
+    "acceptedAnswers": [
+      "Eu cheguei em Lisboa, fui ao hotel e falei português.",
+      "eu cheguei em lisboa, fui ao hotel e falei português.",
+      "Cheguei em Lisboa, fui ao hotel e falei português.",
+      "cheguei em lisboa, fui ao hotel e falei português."
+    ],
+    "hint": "Cheguei = I arrived. Fui = I went. Falei = I spoke."
   }
 ]

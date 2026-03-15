@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pt-105-ex-001",
+    "type": "typing",
+    "levelId": "pt-105",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"It's a good deal.\"",
+    "acceptedAnswers": [
+      "É um bom acordo.",
+      "é um bom acordo.",
+      "É um bom acordo",
+      "é um bom acordo"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-105-ex-002",
+    "type": "typing",
+    "levelId": "pt-105",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I don't agree with you.\"",
+    "acceptedAnswers": [
+      "Não estou de acordo com você.",
+      "não estou de acordo com você.",
+      "Não estou de acordo com você",
+      "não estou de acordo com você"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-105-ex-003",
+    "type": "typing",
+    "levelId": "pt-105",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I am ready to go with you.\"",
+    "acceptedAnswers": [
+      "Estou pronto para ir com você.",
+      "estou pronto para ir com você.",
+      "Estou pronto para ir com você",
+      "estou pronto para ir com você"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-105-ex-004",
+    "type": "typing",
+    "levelId": "pt-105",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I've had coffee already.\"",
+    "acceptedAnswers": [
+      "Já tomei café.",
+      "já tomei café.",
+      "Já tomei café",
+      "já tomei café"
+    ],
+    "hint": ""
+  }
+]

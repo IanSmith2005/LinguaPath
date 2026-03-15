@@ -1,0 +1,32 @@
+[
+  {
+    "id": "pt-126-ex-001",
+    "type": "typing",
+    "levelId": "pt-126",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"It was a very big room.\"",
+    "acceptedAnswers": [
+      "Era uma sala muito grande.",
+      "era uma sala muito grande.",
+      "Era uma sala muito grande",
+      "era uma sala muito grande"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-126-ex-002",
+    "type": "typing",
+    "levelId": "pt-126",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"This room is not very large.\"",
+    "acceptedAnswers": [
+      "Esta sala não é muito grande.",
+      "esta sala não é muito grande.",
+      "Esta sala não é muito grande",
+      "esta sala não é muito grande"
+    ],
+    "hint": ""
+  }
+]

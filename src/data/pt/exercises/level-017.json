@@ -143,5 +143,20 @@
       "Reserva"
     ],
     "hint": "Reserva = reservation."
+  },
+  {
+    "id": "pt-017-ex-011",
+    "type": "typing",
+    "levelId": "pt-017",
+    "order": 11,
+    "points": 15,
+    "prompt": "Tell the receptionist you have a reservation and ask for your room key.",
+    "acceptedAnswers": [
+      "Eu tenho uma reserva. A chave do quarto, por favor.",
+      "eu tenho uma reserva. a chave do quarto, por favor.",
+      "Tenho uma reserva. Pode me dar a chave?",
+      "tenho uma reserva. pode me dar a chave?"
+    ],
+    "hint": "Reserva = reservation. Chave = key. Quarto = room."
   }
 ]

@@ -1,0 +1,169 @@
+[
+  {
+    "id": "pt-060-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-060",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'dividir' mean?",
+    "options": [
+      "to pay",
+      "to tip",
+      "to split / divide",
+      "to check"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Dividir' = to split or divide."
+  },
+  {
+    "id": "pt-060-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-060",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'troco' mean?",
+    "options": [
+      "tip",
+      "bill",
+      "change",
+      "total"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Troco' = change (money returned)."
+  },
+  {
+    "id": "pt-060-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-060",
+    "order": 3,
+    "points": 10,
+    "prompt": "'Incluído' means?",
+    "options": [
+      "extra",
+      "optional",
+      "included",
+      "excluded"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Incluído' = included."
+  },
+  {
+    "id": "pt-060-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-060",
+    "order": 4,
+    "points": 10,
+    "prompt": "Review: 'Conta' means?",
+    "options": [
+      "key",
+      "room",
+      "bill",
+      "card"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Conta' = bill — from chapters 2 and 3."
+  },
+  {
+    "id": "pt-060-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-060",
+    "order": 5,
+    "points": 10,
+    "prompt": "Your group of four wants to pay separately. Which phrase do you use?",
+    "options": [
+      "Conta separada.",
+      "Uma conta juntos.",
+      "Posso pagar mais tarde?",
+      "O troco está aqui."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Conta separada' = separate bill."
+  },
+  {
+    "id": "pt-060-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-060",
+    "order": 6,
+    "points": 10,
+    "prompt": "The waiter gives you €5 back after you pay. What is this?",
+    "options": [
+      "conta",
+      "cartão",
+      "troco",
+      "gorjeta"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Troco' = change — money back after paying."
+  },
+  {
+    "id": "pt-060-ex-007",
+    "type": "typing",
+    "levelId": "pt-060",
+    "order": 7,
+    "points": 15,
+    "prompt": "Ask for the bill. 'The bill, please.'",
+    "acceptedAnswers": [
+      "A conta, por favor.",
+      "a conta, por favor.",
+      "A conta por favor.",
+      "a conta por favor."
+    ],
+    "hint": "Conta = bill. Por favor = please."
+  },
+  {
+    "id": "pt-060-ex-008",
+    "type": "typing",
+    "levelId": "pt-060",
+    "order": 8,
+    "points": 15,
+    "prompt": "Ask if service is included.",
+    "acceptedAnswers": [
+      "O serviço está incluído?",
+      "o serviço está incluído?",
+      "O servico esta incluido?",
+      "o servico esta incluido?"
+    ],
+    "hint": "Serviço = service. Incluído = included."
+  },
+  {
+    "id": "pt-060-ex-009",
+    "type": "typing",
+    "levelId": "pt-060",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Podemos ___?' — can we split?",
+    "acceptedAnswers": [
+      "dividir",
+      "Dividir"
+    ],
+    "hint": "Dividir = to split / divide."
+  },
+  {
+    "id": "pt-060-ex-010",
+    "type": "typing",
+    "levelId": "pt-060",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Aqui está o ___.' — here is the change.",
+    "acceptedAnswers": [
+      "troco",
+      "Troco"
+    ],
+    "hint": "Troco = change."
+  },
+  {
+    "id": "pt-060-ex-011",
+    "type": "typing",
+    "levelId": "pt-060",
+    "order": 11,
+    "points": 15,
+    "prompt": "Ask for the bill and whether you can split it.",
+    "acceptedAnswers": [
+      "A conta, por favor. Podemos dividir?",
+      "a conta, por favor. podemos dividir?",
+      "A conta! Podemos dividir a conta?",
+      "a conta! podemos dividir a conta?"
+    ],
+    "hint": "A conta = the bill. Podemos dividir = can we split."
+  }
+]

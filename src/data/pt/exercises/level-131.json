@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt-131-ex-001",
+    "type": "typing",
+    "levelId": "pt-131",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Green suits you.\"",
+    "acceptedAnswers": [
+      "Você fica bem de verde.",
+      "você fica bem de verde.",
+      "Você fica bem de verde",
+      "você fica bem de verde"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-131-ex-002",
+    "type": "typing",
+    "levelId": "pt-131",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"You are very attractive in blue.\"",
+    "acceptedAnswers": [
+      "Você fica muito bem de azul.",
+      "você fica muito bem de azul.",
+      "Você fica muito bem de azul",
+      "você fica muito bem de azul"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-131-ex-003",
+    "type": "typing",
+    "levelId": "pt-131",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"What fruit is green?\"",
+    "acceptedAnswers": [
+      "Que fruta é verde?",
+      "que fruta é verde?",
+      "Que fruta é verde",
+      "que fruta é verde"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-131-ex-004",
+    "type": "typing",
+    "levelId": "pt-131",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I prefer the black one.\"",
+    "acceptedAnswers": [
+      "Eu prefiro o preto.",
+      "eu prefiro o preto.",
+      "Eu prefiro o preto",
+      "eu prefiro o preto"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-131-ex-005",
+    "type": "typing",
+    "levelId": "pt-131",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"The table is green.\"",
+    "acceptedAnswers": [
+      "A mesa é verde.",
+      "a mesa é verde.",
+      "A mesa é verde",
+      "a mesa é verde"
+    ],
+    "hint": ""
+  }
+]

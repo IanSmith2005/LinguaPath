@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt-112-ex-001",
+    "type": "typing",
+    "levelId": "pt-112",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"This wine tastes good.\"",
+    "acceptedAnswers": [
+      "Este vinho é gostoso.",
+      "este vinho é gostoso.",
+      "Este vinho é gostoso",
+      "este vinho é gostoso"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-112-ex-002",
+    "type": "typing",
+    "levelId": "pt-112",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"This soup is really good.\"",
+    "acceptedAnswers": [
+      "Esta sopa está muito boa.",
+      "esta sopa está muito boa.",
+      "Esta sopa está muito boa",
+      "esta sopa está muito boa"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-112-ex-003",
+    "type": "typing",
+    "levelId": "pt-112",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"This soup tastes good.\"",
+    "acceptedAnswers": [
+      "Esta sopa está gostosa.",
+      "esta sopa está gostosa.",
+      "Esta sopa está gostosa",
+      "esta sopa está gostosa"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-112-ex-004",
+    "type": "typing",
+    "levelId": "pt-112",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"The food is cold.\"",
+    "acceptedAnswers": [
+      "A comida está fria.",
+      "a comida está fria.",
+      "A comida está fria",
+      "a comida está fria"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-112-ex-005",
+    "type": "typing",
+    "levelId": "pt-112",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"This bed is cold.\"",
+    "acceptedAnswers": [
+      "Esta cama está fria.",
+      "esta cama está fria.",
+      "Esta cama está fria",
+      "esta cama está fria"
+    ],
+    "hint": ""
+  }
+]

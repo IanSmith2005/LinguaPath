@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pt-129-ex-001",
+    "type": "typing",
+    "levelId": "pt-129",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"This egg is fresh.\"",
+    "acceptedAnswers": [
+      "Este ovo está fresco.",
+      "este ovo está fresco.",
+      "Este ovo está fresco",
+      "este ovo está fresco"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-129-ex-002",
+    "type": "typing",
+    "levelId": "pt-129",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"It's cool today.\"",
+    "acceptedAnswers": [
+      "Está fresco hoje.",
+      "está fresco hoje.",
+      "Está fresco hoje",
+      "está fresco hoje"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-129-ex-003",
+    "type": "typing",
+    "levelId": "pt-129",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"The bread is fresh.\"",
+    "acceptedAnswers": [
+      "O pão é fresco.",
+      "o pão é fresco.",
+      "O pão é fresco",
+      "o pão é fresco"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-129-ex-004",
+    "type": "typing",
+    "levelId": "pt-129",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Is this bread fresh?\"",
+    "acceptedAnswers": [
+      "Esse pão é fresco?",
+      "esse pão é fresco?",
+      "Esse pão é fresco",
+      "esse pão é fresco"
+    ],
+    "hint": ""
+  }
+]

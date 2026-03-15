@@ -109,7 +109,10 @@ export function TopNav({ langCode, currentLevel, streak, streakActive, onOpenPas
             className="flex items-center gap-1.5 focus:outline-none"
             aria-label="Home"
           >
-            <span className="text-xl">🦜</span>
+            <svg className="w-5 h-5" style={{ color: '#b84d10' }} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+              <path strokeLinecap="round" strokeLinejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064" />
+              <path strokeLinecap="round" strokeLinejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
             <span
               className="text-base font-extrabold tracking-tight"
               style={{ color: '#3d2b1a', fontFamily: 'Georgia, serif' }}
@@ -140,7 +143,12 @@ export function TopNav({ langCode, currentLevel, streak, streakActive, onOpenPas
               }
               title={streakActive ? 'Streak active!' : 'Complete a level today to start your streak'}
             >
-              <span className="text-sm leading-none">{streakActive ? '🔥' : '🕯️'}</span>
+              <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
+                {streakActive
+                  ? <path d="M13.5 0.67s.74 2.65.74 4.8c0 2.06-1.35 3.73-3.41 3.73-2.07 0-3.63-1.67-3.63-3.73l.03-.36C5.21 7.51 4 10.62 4 14c0 4.42 3.58 8 8 8s8-3.58 8-8C20 8.61 17.41 3.8 13.5 0.67zM11.71 19c-1.78 0-3.22-1.4-3.22-3.14 0-1.62 1.05-2.76 2.81-3.12 1.77-.36 3.6-1.21 4.62-2.58.39 1.29.59 2.65.59 4.04 0 2.65-2.15 4.8-4.8 4.8z"/>
+                  : <path d="M12 2c-.5 0-1 .4-1 1v1.5c-2.4.8-4 3-4 5.5 0 2.4 1.4 4.5 3.5 5.4V17c0 .5.5 1 1 1h1c.5 0 1-.5 1-1v-1.6c2.1-.9 3.5-3 3.5-5.4 0-2.5-1.6-4.7-4-5.5V3c0-.6-.5-1-1-1zm0 12c-1.7 0-3-1.3-3-3s1.3-3 3-3 3 1.3 3 3-1.3 3-3 3z"/>
+                }
+              </svg>
               <span>{streak}</span>
             </div>
 

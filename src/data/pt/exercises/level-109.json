@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt-109-ex-001",
+    "type": "typing",
+    "levelId": "pt-109",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I like both.\"",
+    "acceptedAnswers": [
+      "Eu gosto dos dois.",
+      "eu gosto dos dois.",
+      "Eu gosto dos dois",
+      "eu gosto dos dois"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-109-ex-002",
+    "type": "typing",
+    "levelId": "pt-109",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"May I set the table?\"",
+    "acceptedAnswers": [
+      "Posso pôr a mesa?",
+      "posso pôr a mesa?",
+      "Posso pôr a mesa",
+      "posso pôr a mesa"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-109-ex-003",
+    "type": "typing",
+    "levelId": "pt-109",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"The food isn't very good here.\"",
+    "acceptedAnswers": [
+      "A comida não é muito boa aqui.",
+      "a comida não é muito boa aqui.",
+      "A comida não é muito boa aqui",
+      "a comida não é muito boa aqui"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-109-ex-004",
+    "type": "typing",
+    "levelId": "pt-109",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"The key is on the table.\"",
+    "acceptedAnswers": [
+      "A chave está na mesa.",
+      "a chave está na mesa.",
+      "A chave está na mesa",
+      "a chave está na mesa"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-109-ex-005",
+    "type": "typing",
+    "levelId": "pt-109",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Do you have a table?\"",
+    "acceptedAnswers": [
+      "Você tem uma mesa?",
+      "você tem uma mesa?",
+      "Você tem uma mesa",
+      "você tem uma mesa"
+    ],
+    "hint": ""
+  }
+]

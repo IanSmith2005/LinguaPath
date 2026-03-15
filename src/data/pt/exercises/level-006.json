@@ -116,7 +116,9 @@
       "Pode repetir",
       "pode repetir",
       "Pode repetir?",
-      "pode repetir?"
+      "pode repetir?",
+      "Você pode repetir",
+      "Você pode repetir?"
     ]
   },
   {
@@ -160,5 +162,22 @@
       "eu me chamo Maria. sou de Portugal."
     ],
     "hint": "Name introduction + Sou de Portugal = I am from Portugal."
+  },
+  {
+    "id": "pt-006-ex-012",
+    "type": "typing",
+    "levelId": "pt-006",
+    "order": 12,
+    "points": 15,
+    "prompt": "Put it all together: greet someone, give your name, and say where you're from.",
+    "acceptedAnswers": [
+      "Olá! Meu nome é Ana. Sou do Brasil.",
+      "olá! meu nome é ana. sou do brasil.",
+      "Bom dia! Sou João. Sou de Portugal.",
+      "bom dia! sou joão. sou de portugal.",
+      "Olá! Me chamo Ana. Sou do Brasil.",
+      "olá! me chamo ana. sou do brasil."
+    ],
+    "hint": "Olá/bom dia + meu nome é + sou de = the perfect introduction."
   }
 ]

@@ -153,5 +153,22 @@
       "preciso de informação. estou perdida."
     ],
     "hint": "Preciso de informação + Estou perdido/a."
+  },
+  {
+    "id": "pt-012-ex-011",
+    "type": "typing",
+    "levelId": "pt-012",
+    "order": 11,
+    "points": 15,
+    "prompt": "Tell someone you're lost and need information.",
+    "acceptedAnswers": [
+      "Estou perdido. Preciso de informação.",
+      "estou perdido. preciso de informação.",
+      "Estou perdido e preciso de ajuda.",
+      "estou perdido e preciso de ajuda.",
+      "Estou perdida. Preciso de ajuda.",
+      "estou perdida. preciso de ajuda."
+    ],
+    "hint": "Perdido/a = lost. Preciso de = I need. Informação = information."
   }
 ]

@@ -1,0 +1,175 @@
+[
+  {
+    "id": "pt-068-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-068",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'presente' mean?",
+    "options": [
+      "now / present",
+      "gift",
+      "souvenir",
+      "card"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Presente' = gift."
+  },
+  {
+    "id": "pt-068-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-068",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'lembrança' mean?",
+    "options": [
+      "memory / souvenir",
+      "gift",
+      "photo",
+      "story"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Lembrança' = souvenir / memory."
+  },
+  {
+    "id": "pt-068-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-068",
+    "order": 3,
+    "points": 10,
+    "prompt": "'Bonito' means?",
+    "options": [
+      "expensive",
+      "ugly",
+      "beautiful / nice",
+      "interesting"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Bonito' = beautiful / nice."
+  },
+  {
+    "id": "pt-068-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-068",
+    "order": 4,
+    "points": 10,
+    "prompt": "'Artesanal' means?",
+    "options": [
+      "imported",
+      "digital",
+      "handmade / artisan",
+      "cheap"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Artesanal' = handmade / artisan."
+  },
+  {
+    "id": "pt-068-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-068",
+    "order": 5,
+    "points": 10,
+    "prompt": "You want to buy something to remind you of Amsterdam. Which word describes it?",
+    "options": [
+      "camisa",
+      "lembrança",
+      "tamanho",
+      "preço"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Lembrança' = souvenir / memory."
+  },
+  {
+    "id": "pt-068-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-068",
+    "order": 6,
+    "points": 10,
+    "prompt": "'Este é único e artesanal.' What makes this item special?",
+    "options": [
+      "It is cheap and colourful.",
+      "It is one-of-a-kind and handmade.",
+      "It is imported and branded.",
+      "It is large and cheap."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Único' = unique. 'Artesanal' = handmade."
+  },
+  {
+    "id": "pt-068-ex-007",
+    "type": "typing",
+    "levelId": "pt-068",
+    "order": 7,
+    "points": 15,
+    "prompt": "Ask 'Is this a good gift?'",
+    "acceptedAnswers": [
+      "Isto é um bom presente?",
+      "isto é um bom presente?",
+      "É um bom presente?",
+      "é um bom presente?",
+      "Isso é um bom presente?",
+      "isso é um bom presente?"
+    ],
+    "hint": "Bom presente = good gift."
+  },
+  {
+    "id": "pt-068-ex-008",
+    "type": "typing",
+    "levelId": "pt-068",
+    "order": 8,
+    "points": 15,
+    "prompt": "Say 'This is very beautiful.'",
+    "acceptedAnswers": [
+      "Isto é muito bonito.",
+      "isto é muito bonito.",
+      "Isso é muito bonito.",
+      "isso é muito bonito.",
+      "É muito bonito.",
+      "é muito bonito."
+    ],
+    "hint": "Muito bonito = very beautiful."
+  },
+  {
+    "id": "pt-068-ex-009",
+    "type": "typing",
+    "levelId": "pt-068",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Eu quero comprar um ___.' — I want to buy a gift.",
+    "acceptedAnswers": [
+      "presente",
+      "Presente"
+    ],
+    "hint": "Presente = gift."
+  },
+  {
+    "id": "pt-068-ex-010",
+    "type": "typing",
+    "levelId": "pt-068",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Este objeto é ___.' — this object is unique.",
+    "acceptedAnswers": [
+      "único",
+      "Único",
+      "unico",
+      "Unico"
+    ],
+    "hint": "Único = unique."
+  },
+  {
+    "id": "pt-068-ex-011",
+    "type": "typing",
+    "levelId": "pt-068",
+    "order": 11,
+    "points": 15,
+    "prompt": "Say you're looking for a beautiful, unique gift for a friend.",
+    "acceptedAnswers": [
+      "Procuro um presente bonito e único para meu amigo.",
+      "procuro um presente bonito e único para meu amigo.",
+      "Estou procurando um presente bonito e único.",
+      "estou procurando um presente bonito e único."
+    ],
+    "hint": "Procuro = I'm looking for. Bonito = beautiful. Único = unique."
+  }
+]

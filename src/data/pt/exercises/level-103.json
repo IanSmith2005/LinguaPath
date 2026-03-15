@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pt-103-ex-001",
+    "type": "typing",
+    "levelId": "pt-103",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I don't wanna go back.\"",
+    "acceptedAnswers": [
+      "Eu não quero voltar.",
+      "eu não quero voltar.",
+      "Eu não quero voltar",
+      "eu não quero voltar"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-103-ex-002",
+    "type": "typing",
+    "levelId": "pt-103",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"What if he comes back now?\"",
+    "acceptedAnswers": [
+      "E se ele voltar agora?",
+      "e se ele voltar agora?",
+      "E se ele voltar agora",
+      "e se ele voltar agora"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-103-ex-003",
+    "type": "typing",
+    "levelId": "pt-103",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I'm not going back.\"",
+    "acceptedAnswers": [
+      "Eu não vou voltar.",
+      "eu não vou voltar.",
+      "Eu não vou voltar",
+      "eu não vou voltar"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-103-ex-004",
+    "type": "typing",
+    "levelId": "pt-103",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I'll come back.\"",
+    "acceptedAnswers": [
+      "Eu vou voltar.",
+      "eu vou voltar.",
+      "Eu vou voltar",
+      "eu vou voltar"
+    ],
+    "hint": ""
+  }
+]

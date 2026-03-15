@@ -1,0 +1,171 @@
+[
+  {
+    "id": "pt-069-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-069",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'posso ver' mean?",
+    "options": [
+      "Can I buy",
+      "Can I try",
+      "Can I see",
+      "Can I have"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Posso ver' = can I see."
+  },
+  {
+    "id": "pt-069-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-069",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'procuro' mean?",
+    "options": [
+      "I find",
+      "I'm looking for",
+      "I want",
+      "I buy"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Procuro' = I'm looking for."
+  },
+  {
+    "id": "pt-069-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-069",
+    "order": 3,
+    "points": 10,
+    "prompt": "'Posso ajudar?' What is the assistant offering?",
+    "options": [
+      "Can I sell you this?",
+      "Can I help you?",
+      "Can I show you?",
+      "Can I wrap this?"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Posso ajudar?' = Can I help you?"
+  },
+  {
+    "id": "pt-069-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-069",
+    "order": 4,
+    "points": 10,
+    "prompt": "'Onde fica a loja?' means? (ch3 review)",
+    "options": [
+      "When does the shop open?",
+      "What does the shop sell?",
+      "Where is the shop?",
+      "How big is the shop?"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Onde fica' = where is."
+  },
+  {
+    "id": "pt-069-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-069",
+    "order": 5,
+    "points": 10,
+    "prompt": "You walk into a shop looking for a specific item. Which phrase do you use first?",
+    "options": [
+      "A conta, por favor.",
+      "Procuro uma camisa azul.",
+      "Eu tenho uma reserva.",
+      "Posso ver o cardápio?"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Procuro' = I'm looking for."
+  },
+  {
+    "id": "pt-069-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-069",
+    "order": 6,
+    "points": 10,
+    "prompt": "You see a beautiful vase on the shelf. Which phrase do you use to look at it?",
+    "options": [
+      "Posso ver este vaso?",
+      "Quanto custa o vinho?",
+      "Onde fica o banheiro?",
+      "Tem um quarto disponível?"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Posso ver?' = Can I see / look at it?"
+  },
+  {
+    "id": "pt-069-ex-007",
+    "type": "typing",
+    "levelId": "pt-069",
+    "order": 7,
+    "points": 15,
+    "prompt": "Ask 'Can I see this, please?'",
+    "acceptedAnswers": [
+      "Posso ver isto, por favor?",
+      "posso ver isto, por favor?",
+      "Posso ver?",
+      "posso ver?",
+      "Posso ver isso, por favor?",
+      "posso ver isso, por favor?"
+    ],
+    "hint": "Posso ver = can I see. Por favor = please."
+  },
+  {
+    "id": "pt-069-ex-008",
+    "type": "typing",
+    "levelId": "pt-069",
+    "order": 8,
+    "points": 15,
+    "prompt": "Say 'I'm looking for a gift.'",
+    "acceptedAnswers": [
+      "Procuro um presente.",
+      "procuro um presente.",
+      "Estou procurando um presente.",
+      "estou procurando um presente."
+    ],
+    "hint": "Procuro = I'm looking for. Presente = gift."
+  },
+  {
+    "id": "pt-069-ex-009",
+    "type": "typing",
+    "levelId": "pt-069",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: '___ ajudar?' — can I help? (the assistant asks)",
+    "acceptedAnswers": [
+      "Posso",
+      "posso"
+    ],
+    "hint": "Posso = can I. Ajudar = to help."
+  },
+  {
+    "id": "pt-069-ex-010",
+    "type": "typing",
+    "levelId": "pt-069",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Onde ___ a loja de lembranças?' — where is the souvenir shop?",
+    "acceptedAnswers": [
+      "fica",
+      "Fica"
+    ],
+    "hint": "Onde fica = where is. From chapter 3."
+  },
+  {
+    "id": "pt-069-ex-011",
+    "type": "typing",
+    "levelId": "pt-069",
+    "order": 11,
+    "points": 15,
+    "prompt": "Tell the assistant you're looking for a shirt and ask if you can see it.",
+    "acceptedAnswers": [
+      "Procuro uma camisa. Posso ver?",
+      "procuro uma camisa. posso ver?",
+      "Estou procurando uma camisa. Posso ver esta?",
+      "estou procurando uma camisa. posso ver esta?"
+    ],
+    "hint": "Procuro = I'm looking for. Posso ver = can I see."
+  }
+]

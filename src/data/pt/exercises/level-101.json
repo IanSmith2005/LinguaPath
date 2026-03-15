@@ -1,0 +1,60 @@
+[
+  {
+    "id": "pt-101-ex-001",
+    "type": "typing",
+    "levelId": "pt-101",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I want to travel with you.\"",
+    "acceptedAnswers": [
+      "Eu quero viajar com você.",
+      "eu quero viajar com você.",
+      "Eu quero viajar com você",
+      "eu quero viajar com você"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-101-ex-002",
+    "type": "typing",
+    "levelId": "pt-101",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"You speak my language.\"",
+    "acceptedAnswers": [
+      "Você fala a minha língua.",
+      "você fala a minha língua.",
+      "Você fala a minha língua",
+      "você fala a minha língua"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-101-ex-003",
+    "type": "typing",
+    "levelId": "pt-101",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"\"Hello, people of the world!\"\"",
+    "acceptedAnswers": [
+      "\"Olá, mundo!\"",
+      "\"olá, mundo!\""
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-101-ex-004",
+    "type": "typing",
+    "levelId": "pt-101",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I like traveling.\"",
+    "acceptedAnswers": [
+      "Eu gosto de viajar.",
+      "eu gosto de viajar.",
+      "Eu gosto de viajar",
+      "eu gosto de viajar"
+    ],
+    "hint": ""
+  }
+]

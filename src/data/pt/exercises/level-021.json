@@ -142,5 +142,21 @@
       "Ajudar"
     ],
     "hint": "Ajudar = to help."
+  },
+  {
+    "id": "pt-021-ex-011",
+    "type": "typing",
+    "levelId": "pt-021",
+    "order": 11,
+    "points": 15,
+    "prompt": "Report a problem: your room is noisy and cold.",
+    "acceptedAnswers": [
+      "O meu quarto está com muito barulho e frio.",
+      "o meu quarto está com muito barulho e frio.",
+      "Meu quarto tem barulho e está frio.",
+      "meu quarto tem barulho e está frio.",
+      "Meu quarto tem muito barulho e está frio. Preciso de ajuda."
+    ],
+    "hint": "Barulho = noise. Frio = cold. Preciso de ajuda = I need help."
   }
 ]

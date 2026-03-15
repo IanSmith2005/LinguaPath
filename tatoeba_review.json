@@ -1,0 +1,8478 @@
+{
+  "pt-001": [
+    {
+      "en": "Have a nice day.",
+      "pt": "Um bom dia!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Good morning!",
+      "pt": "Bom dia!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Good morning!",
+      "pt": "Bom dia.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Good evening.",
+      "pt": "Boa noite!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Good day!",
+      "pt": "Bom dia!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Good morning.",
+      "pt": "Bom dia!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Morning!",
+      "pt": "Bom dia!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Mornin'!",
+      "pt": "Bom dia!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Good night!",
+      "pt": "Boa noite!",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Goodnight!",
+      "pt": "Boa noite!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Goodnight!",
+      "pt": "Boa noite.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Goodnight.",
+      "pt": "Boa noite!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Good evening, how are you?",
+      "pt": "Boa noite! Como você está?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Good afternoon.",
+      "pt": "Boa tarde.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Good afternoon.",
+      "pt": "Boa tarde!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What a nice day!",
+      "pt": "Que dia bom!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's been a good day.",
+      "pt": "Foi um dia bom.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Good night.",
+      "pt": "Boa noite.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Good afternoon!",
+      "pt": "Boa tarde!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It'll be a nice day.",
+      "pt": "Será um bom dia.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It was a good night.",
+      "pt": "Foi uma noite boa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Hello! Good morning!",
+      "pt": "Olá! Bom dia!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Bye, good night.",
+      "pt": "Tchau, boa noite.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Why does one say \"Good day\" when the day is not good?",
+      "pt": "Por que é que se diz \"Bom dia\" quando o dia não é bom?",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "To the whole world - good night, good day and good morning.",
+      "pt": "Para o mundo inteiro: Boa noite, boa tarde e bom dia.",
+      "score": 75,
+      "approved": false
+    }
+  ],
+  "pt-002": [
+    {
+      "en": "Good bye, and thanks.",
+      "pt": "Tchau, e obrigado.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Thank you for doing me this favor.",
+      "pt": "Obrigado por me fazer este favor.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "\"Thank you.\" \"No, thank you.\"",
+      "pt": "\"Obrigado.\" \"Obrigado a você.\"",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Thanks and good night!",
+      "pt": "Obrigado e boa noite!",
+      "score": 100,
+      "approved": true
+    }
+  ],
+  "pt-003": [
+    {
+      "en": "Will you do me a favor?",
+      "pt": "Você pode me fazer um favor?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Could you repeat that?",
+      "pt": "Você pode repetir isso?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Yes, I understand. Thank you.",
+      "pt": "Sim, entendo. Obrigado.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Maybe later.",
+      "pt": "Talvez mais tarde.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "You can do this, can't you?",
+      "pt": "Você pode fazer isso, não pode?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Can you do me a favour?",
+      "pt": "Você pode me fazer um favor?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Could you do me one favor?",
+      "pt": "Você pode me fazer um favor?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You can do that later.",
+      "pt": "Você pode fazer isso mais tarde.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You can see me, can't you?",
+      "pt": "Você pode me ver, não pode?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You can do that, can't you?",
+      "pt": "Você pode fazer isso, não pode?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He can't do that, can he?",
+      "pt": "Ele não pode fazer isso, pode?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He can do that, can't he?",
+      "pt": "Ele pode fazer isso, não pode?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Maybe yes, maybe not.",
+      "pt": "Talvez sim, talvez não.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Could you repeat that, please?",
+      "pt": "Você pode repetir, por favor?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Can you repeat that, please?",
+      "pt": "Você pode repetir, por favor?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm sorry, will you please excuse me?",
+      "pt": "Desculpe. Você pode me dar licença?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Could you please repeat that?",
+      "pt": "Pode voltar a repetir, por favor?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Can you please repeat the question?",
+      "pt": "Você pode repetir a pergunta, por favor?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Could you repeat the question, please?",
+      "pt": "Pode repetir a pergunta, por favor?",
+      "score": 75,
+      "approved": false
+    }
+  ],
+  "pt-004": [
+    {
+      "en": "Pleased to meet you.",
+      "pt": "Prazer em te conhecer.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Pleased to meet you.",
+      "pt": "Prazer em lhe conhecer.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Nice to meet you.",
+      "pt": "Prazer em te conhecer.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Glad to meet you.",
+      "pt": "Prazer em te conhecer.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Glad to meet you.",
+      "pt": "Prazer em lhe conhecer.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Nice to meet you!",
+      "pt": "Prazer em te conhecer.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Your name, please.",
+      "pt": "Seu nome, por favor.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Pleasure to meet you.",
+      "pt": "Prazer te conhecer.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Can you call him?",
+      "pt": "Você pode chamar ele?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "\"Thanks a lot!\" \"My pleasure!\"",
+      "pt": "\"Muito obrigado!\" \"O prazer é meu!\"",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "\"Nice to meet you.\" \"Nice to meet you, too.\"",
+      "pt": "\"Prazer em te conhecer.\" \"Prazer em te conhecer também.\"",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "No, my name is not Maria. My name is Teresa.",
+      "pt": "Não, não me chamo Maria. Chamo-me Teresa.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "My name's Cyril. Pleased to meet you.",
+      "pt": "Meu nome é Cyril. Prazer em te conhecer.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Hello, I am Taro. Nice to meet you.",
+      "pt": "Olá, eu sou o Taro. Prazer em conhecer-te.",
+      "score": 75,
+      "approved": false
+    }
+  ],
+  "pt-005": [
+    {
+      "en": "Portugal is a country.",
+      "pt": "Portugal é um país.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "He said good night to his parents.",
+      "pt": "Ele desejou boa noite a seus pais.",
+      "score": 75,
+      "approved": true
+    }
+  ],
+  "pt-007": [
+    {
+      "en": "Give me a coffee, please.",
+      "pt": "Um café, por favor.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "What was your name?",
+      "pt": "Qual era o seu nome?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What is your name?",
+      "pt": "Qual é o seu nome?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What is your name?",
+      "pt": "Qual é seu nome?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "What's your name?",
+      "pt": "Qual é o seu nome?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What's your name?",
+      "pt": "Qual é seu nome?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What's your name?",
+      "pt": "Qual o seu nome?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "What's her name?",
+      "pt": "Qual é o seu nome?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What's his name?",
+      "pt": "Qual é o seu nome?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "One cup of coffee, please.",
+      "pt": "Um café, por favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "More coffee, please.",
+      "pt": "Mais café, por favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Coffee, please.",
+      "pt": "Café, por favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Thanks for the coffee.",
+      "pt": "Obrigado pelo café.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "So, what's your name?",
+      "pt": "Então, qual é o seu nome?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This coffee is really good.",
+      "pt": "Este café está muito bom.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Is coffee good for you?",
+      "pt": "O café está bom para você?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "\"Coffee?\" \"Yes, please.\"",
+      "pt": "\"Café?\" \"Sim, por favor.\"",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "But the coffee isn't good.",
+      "pt": "Mas o café não é bom.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Excuse me. What's your name?",
+      "pt": "Com licença. Qual é o seu nome?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Sorry, what's your name?",
+      "pt": "Com licença. Qual é o seu nome?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What's your name, please?",
+      "pt": "Qual é o seu nome, por favor?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Hi, my name is Pekka. What is your name?",
+      "pt": "Olá, meu nome é Pekka. Qual é o seu nome?",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "Excuse me, what was the name again?",
+      "pt": "Desculpe-me, qual era mesmo o nome?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "What's Mary's boyfriend's name?",
+      "pt": "Qual é o nome do namorado de Maria?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Sorry, what was your name again?",
+      "pt": "Desculpe, qual é mesmo o seu nome?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "What's Mary's husband's name?",
+      "pt": "Qual é o nome do marido de Maria?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Please, what is your whole name?",
+      "pt": "Por favor, qual é o seu nome todo?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "What is your full name please?",
+      "pt": "Por favor, qual é o seu nome todo?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "\"What is your name?\" \"My name is Charles.\"",
+      "pt": "\"Qual é o seu nome?\" \"Meu nome é Carlos\".",
+      "score": 75,
+      "approved": false
+    }
+  ],
+  "pt-008": [
+    {
+      "en": "Have a nice flight.",
+      "pt": "Bom voo.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I have my passport.",
+      "pt": "Eu tenho meu passaporte.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Passport, please.",
+      "pt": "Passaporte, por favor.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Ticket, please.",
+      "pt": "O bilhete, por favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Ticket, please.",
+      "pt": "A passagem, por favor.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Your passport, please.",
+      "pt": "Seu passaporte, por favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have a passport.",
+      "pt": "Tenho um passaporte.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have a passport.",
+      "pt": "Eu tenho um passaporte.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have a passport.",
+      "pt": "Tenho passaporte.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have a passport.",
+      "pt": "Eu tenho passaporte.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Gotta go now, bye!",
+      "pt": "Tenho que ir, tchau!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Which is your suitcase?",
+      "pt": "Qual é a sua mala?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Which suitcase is yours?",
+      "pt": "Qual é a sua mala?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Which suitcase is yours?",
+      "pt": "Qual mala é sua?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have what I have.",
+      "pt": "Tenho o que tenho.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm glad to meet you.",
+      "pt": "Tenho muito prazer em te conhecer.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Will you show me your passport, please?",
+      "pt": "Você pode me mostrar seu passaporte, por favor?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Can you take me to the airport, please?",
+      "pt": "Você pode me levar ao aeroporto, por favor?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "I have to say goodnight to them.",
+      "pt": "Eu tenho que dizer boa noite para eles.",
+      "score": 75,
+      "approved": false
+    }
+  ],
+  "pt-009": [
+    {
+      "en": "Go ahead.",
+      "pt": "Vá em frente!",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Go ahead!",
+      "pt": "Vá em frente!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Go for it.",
+      "pt": "Vá em frente.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Take this exit.",
+      "pt": "Vá por esta saída.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "The exit is on the left.",
+      "pt": "A saída está à esquerda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The exit is on the left.",
+      "pt": "A saída é à esquerda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The exit is on the left.",
+      "pt": "A saída é pela esquerda.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "The exit is on the right.",
+      "pt": "A saída está à direita.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The exit is on the right.",
+      "pt": "A saída é pela direita.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This might be the way out.",
+      "pt": "Pode ser essa a saída.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "In case I am late, please go ahead of me.",
+      "pt": "Se eu me atrasar, por favor vá na minha frente.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "What country is it close to?",
+      "pt": "Ele fica perto de qual país?",
+      "score": 75,
+      "approved": false
+    }
+  ],
+  "pt-010": [
+    {
+      "en": "It's our pleasure.",
+      "pt": "O prazer é nosso.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I'm sorry I'm late.",
+      "pt": "Me desculpe por estar atrasado.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Is this our flight?",
+      "pt": "Este voo é o nosso?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Is this our flight?",
+      "pt": "Esse é o nosso voo?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Is this our flight?",
+      "pt": "Esse voo é o nosso?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "This is our passport.",
+      "pt": "Esse é o nosso passaporte.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Good day! A table for three, please.",
+      "pt": "Bom dia! Uma mesa para três, por favor.",
+      "score": 80,
+      "approved": false
+    }
+  ],
+  "pt-011": [
+    {
+      "en": "What time did you arrive there?",
+      "pt": "A que horas você chegou lá?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I have to leave now.",
+      "pt": "Tenho que ir agora.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I have got to go now.",
+      "pt": "Eu tenho que ir agora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Got to go now.",
+      "pt": "Tenho de ir agora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Why were you late?",
+      "pt": "Por que você chegou atrasado?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Why did you come early?",
+      "pt": "Por que você chegou cedo?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I must go right away.",
+      "pt": "Agora tenho de ir.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Would 9 o'clock be all right?",
+      "pt": "Às 9 horas está bom?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Has Flight 123 arrived?",
+      "pt": "O voo 123 chegou?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do I have to go right now?",
+      "pt": "Eu tenho que ir agora?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You do not have to do it now.",
+      "pt": "Você não é obrigado a fazer isso agora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I must be going now.",
+      "pt": "Eu preciso ir agora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I've got to go now.",
+      "pt": "Tenho que ir agora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I've got to go now.",
+      "pt": "Eu tenho que ir agora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have to go now.",
+      "pt": "Tenho que ir agora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have to go now.",
+      "pt": "Tenho de ir agora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have to go now.",
+      "pt": "Eu tenho que ir agora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Night came on.",
+      "pt": "A noite chegou.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I need a favor.",
+      "pt": "Preciso de um favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I need a favor.",
+      "pt": "Eu preciso de um favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Why didn't you get here sooner?",
+      "pt": "Por que você não chegou aqui mais cedo?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Excuse me, what time is it?",
+      "pt": "Desculpe-me, que horas são?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Excuse me, what time is it?",
+      "pt": "Com licença, que horas são?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Excuse me, what time is it?",
+      "pt": "Com licença, que horas é?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What time is it?",
+      "pt": "Que horas são agora?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What time is it?",
+      "pt": "Que hora é agora?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What time is it now?",
+      "pt": "Que horas são agora?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What's the time now?",
+      "pt": "Que horas são agora?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What's the time now?",
+      "pt": "Que hora é agora?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What is the time now?",
+      "pt": "Que horas são agora?",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-012": [
+    {
+      "en": "I don't need your help.",
+      "pt": "Não preciso de sua ajuda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't need your help.",
+      "pt": "Não preciso da ajuda de vocês.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't need your help.",
+      "pt": "Não preciso da sua ajuda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't need your help.",
+      "pt": "Eu não preciso da sua ajuda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't need your help.",
+      "pt": "Eu não preciso de sua ajuda.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I don't need your help.",
+      "pt": "Eu não preciso da ajuda de vocês.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Thank you for the information.",
+      "pt": "Obrigado pela informação.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have my passport.",
+      "pt": "Estou com o meu passaporte.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have my passport.",
+      "pt": "Eu estou com o meu passaporte.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Will you help me for a minute?",
+      "pt": "Você me ajuda um minuto?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm about to leave.",
+      "pt": "Estou de saída.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Thank you very much for your help.",
+      "pt": "Muito obrigado pela sua ajuda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Thank you very much for your help.",
+      "pt": "Muito obrigado por sua ajuda!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm fine, thank you.",
+      "pt": "Eu estou bem, obrigado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "\"Will you help me?\" \"I'll be glad to.\"",
+      "pt": "\"Você me ajuda?\" \"Com prazer.\"",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "\"How are you?\" \"I am fine, thank you.\"",
+      "pt": "\"Como você está?\" \"Estou bem, obrigado.\"",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm leaving now.",
+      "pt": "Já estou de saída.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I am badly in need of your help.",
+      "pt": "Preciso muito da sua ajuda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I am badly in need of your help.",
+      "pt": "Eu preciso muito da sua ajuda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I need your help.",
+      "pt": "Preciso da sua ajuda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I need your help.",
+      "pt": "Eu preciso de uma ajuda sua.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm at the airport now.",
+      "pt": "Estou no aeroporto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Will you please help me?",
+      "pt": "Você me ajuda, por favor?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Please help me.",
+      "pt": "Por favor, ajuda-me.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Please help me.",
+      "pt": "Ajuda-me, por favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Help me, please.",
+      "pt": "Por favor, ajuda-me.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Help me, please.",
+      "pt": "Ajuda-me, por favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I need his help.",
+      "pt": "Preciso de sua ajuda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I need his help.",
+      "pt": "Eu preciso da sua ajuda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Thanks for the info.",
+      "pt": "Obrigado pela informação.",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-013": [
+    {
+      "en": "The taxi has arrived.",
+      "pt": "O táxi chegou.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "You cannot go any farther.",
+      "pt": "Você não pode ir mais longe.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Don't go too far ahead of us.",
+      "pt": "Não vá para muito longe de nós.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "She is in her hotel now.",
+      "pt": "Ela está em seu hotel agora.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "What is your address?",
+      "pt": "Qual é o seu endereço?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I am fine, thank you.",
+      "pt": "Eu vou bem, obrigado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I am fine, thank you.",
+      "pt": "Vou bem, obrigado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The concert wasn't very good.",
+      "pt": "O show não foi muito bom.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Please, give me your address.",
+      "pt": "Por favor, dê-me seu endereço.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Is this our hotel?",
+      "pt": "Este é o nosso hotel?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "In which street?",
+      "pt": "Em qual rua?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "She's at the hotel now.",
+      "pt": "Agora ela está no hotel.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm fine, thanks.",
+      "pt": "Vou bem, obrigado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What's your address?",
+      "pt": "Qual é o seu endereço?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm going to make coffee.",
+      "pt": "Vou fazer café.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll do it now.",
+      "pt": "Eu vou fazer isso agora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't go downtown.",
+      "pt": "Não vou ao centro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I need a taxi!",
+      "pt": "Eu preciso de um táxi!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm going to the street.",
+      "pt": "Eu vou para a rua.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll give you another minute.",
+      "pt": "Vou te dar mais um minuto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll be with you in a minute.",
+      "pt": "Eu vou estar com você em um minuto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll be with you in a minute.",
+      "pt": "Eu vou estar com vocês em um minuto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll say it again.",
+      "pt": "Vou repetir.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm at the hotel.",
+      "pt": "Estou no hotel.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll go by taxi.",
+      "pt": "Eu vou de táxi.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Should I stay or should I go?",
+      "pt": "Vou ou não vou?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Please take us there.",
+      "pt": "Por favor, nos leve lá.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm going first!",
+      "pt": "Eu vou na frente!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What's the address?",
+      "pt": "Qual é o endereço?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What am I gonna do now?",
+      "pt": "O que eu vou fazer agora?",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-014": [
+    {
+      "en": "How much is it?",
+      "pt": "Quanto custa?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "How much is it?",
+      "pt": "Quanto custa isso?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "How much is it?",
+      "pt": "Quanto isso custa?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "How much is it?",
+      "pt": "Quanto custa isso?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Can I help you?",
+      "pt": "Posso ajudá-la?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm sorry I can't go.",
+      "pt": "Me desculpe, mas eu não posso ir.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Can you give me some money?",
+      "pt": "Pode me dar dinheiro?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "May I see your passport?",
+      "pt": "Posso ver seu passaporte?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "May I look at your passport?",
+      "pt": "Posso ver seu passaporte?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "However, I have no money.",
+      "pt": "Mas eu não tenho dinheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll pay for it.",
+      "pt": "Eu vou pagar por isso.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have a lot of money.",
+      "pt": "Eu tenho muito dinheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Could I help you?",
+      "pt": "Posso ajudá-la?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The trouble is that it costs too much.",
+      "pt": "O problema é que custa muito.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm afraid I can't.",
+      "pt": "Me desculpe, mas não posso.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't have much money.",
+      "pt": "Não tenho muito dinheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "How much does that cost?",
+      "pt": "Quanto custa?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "How much does that cost?",
+      "pt": "Quanto custa isso?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "How much does that cost?",
+      "pt": "Quanto isso custa?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "How much does this cost?",
+      "pt": "Quanto custa?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "How much does this cost?",
+      "pt": "Quanto custa isso?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "How much does it cost?",
+      "pt": "Quanto custa?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What does it cost?",
+      "pt": "Quanto custa?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What does it cost?",
+      "pt": "Quanto custa isso?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I haven't got much money.",
+      "pt": "Não tenho muito dinheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Can I see your passport?",
+      "pt": "Posso ver seu passaporte?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Can I see your passport?",
+      "pt": "Eu posso ver seu passaporte?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have no money.",
+      "pt": "Não tenho dinheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have no money.",
+      "pt": "Eu não tenho dinheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't have any money.",
+      "pt": "Não tenho dinheiro.",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-015": [
+    {
+      "en": "I can only wait.",
+      "pt": "Eu só posso esperar.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I am looking forward to seeing you.",
+      "pt": "Espero te ver em breve.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Can I have a word with you?",
+      "pt": "Posso falar com você?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Can I have a word with you?",
+      "pt": "Eu posso falar com você?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Where does this street lead to?",
+      "pt": "Onde sai essa rua?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "May I talk to you?",
+      "pt": "Posso falar com vocês?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "May I talk to you?",
+      "pt": "Eu posso falar com você?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can wait for you.",
+      "pt": "Posso te esperar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can wait for you.",
+      "pt": "Eu posso te esperar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You may as well wait here.",
+      "pt": "Você pode também esperar aqui.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "May I talk with you?",
+      "pt": "Posso falar com você?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "May I talk with you?",
+      "pt": "Eu posso falar com você?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can't wait for you.",
+      "pt": "Eu não posso esperar por você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I got out of the taxi.",
+      "pt": "Eu saí do táxi.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can but wait.",
+      "pt": "Eu só posso esperar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can but wait.",
+      "pt": "Só posso esperar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I must go out.",
+      "pt": "Eu tenho que sair.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll wait for you.",
+      "pt": "Eu vou esperar por você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll wait for you.",
+      "pt": "Vou esperar por você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll wait for you.",
+      "pt": "Vou esperar por vocês.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "She may not wait any longer.",
+      "pt": "Ela pode não esperar mais.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can wait no longer.",
+      "pt": "Eu não posso mais esperar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "May I speak to you?",
+      "pt": "Posso falar com você?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "May I speak to you?",
+      "pt": "Eu posso falar com você?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have to go out.",
+      "pt": "Eu tenho que sair.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have to go out.",
+      "pt": "Tenho que sair.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "How can I get there?",
+      "pt": "Como posso chegar lá?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll be there at once.",
+      "pt": "Eu vou chegar já, já.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can't talk.",
+      "pt": "Não posso falar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I hope that you are good.",
+      "pt": "Espero que você vá bem.",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-016": [
+    {
+      "en": "Is it far from here?",
+      "pt": "É longe daqui?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I want you to go.",
+      "pt": "Quero que você vá.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I would like the least expensive one.",
+      "pt": "Eu quero o mais barato.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Beat it.",
+      "pt": "Sai daqui!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I arrived here just now.",
+      "pt": "Eu cheguei aqui agora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I arrived here just now.",
+      "pt": "Cheguei aqui agora.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I do not want any money.",
+      "pt": "Não quero dinheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want money.",
+      "pt": "Eu quero dinheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Get away!",
+      "pt": "Sai daqui!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want to talk to you.",
+      "pt": "Quero falar com você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want to talk to you.",
+      "pt": "Eu quero falar com você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want to talk to you.",
+      "pt": "Quero falar com você!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't want to go out.",
+      "pt": "Não quero sair.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I cannot go, nor do I want to.",
+      "pt": "Eu não posso ir, nem quero.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can't go, nor do I want to.",
+      "pt": "Eu não posso e nem quero ir.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want him to go there.",
+      "pt": "Eu quero que ele vá.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want him to go there.",
+      "pt": "Eu quero que ele vá para lá.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want him to go there.",
+      "pt": "Eu quero que ele vá lá.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want to talk to her.",
+      "pt": "Eu quero falar com ela.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Go away.",
+      "pt": "Sai daqui!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want to go to a hotel.",
+      "pt": "Quero ir a um hotel.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's not far from here.",
+      "pt": "Não é longe daqui.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Get outta here!",
+      "pt": "Sai daqui!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want coffee.",
+      "pt": "Quero café.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want the address.",
+      "pt": "Eu quero o endereço.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't want to talk to you.",
+      "pt": "Eu não quero falar com você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't want to speak with you.",
+      "pt": "Eu não quero falar com você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Get her out of here.",
+      "pt": "Leve-a daqui.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't want to give you my money.",
+      "pt": "Não quero te dar meu dinheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want to talk to him.",
+      "pt": "Quero falar com ele.",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-033": [
+    {
+      "en": "I have to go to sleep.",
+      "pt": "Tenho de ir para cama.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have to go to bed.",
+      "pt": "Eu preciso ir para a cama.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "It's time to go to bed.",
+      "pt": "É hora de ir para a cama.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "It's time you went to bed.",
+      "pt": "É hora de ir para a cama.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "May I go to bed?",
+      "pt": "Posso ir para a cama?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "He went to bed early.",
+      "pt": "Ele foi para a cama cedo.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I can't walk any further.",
+      "pt": "Eu não posso mais andar.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "It's bedtime.",
+      "pt": "Está na hora de ir para a cama.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "May I go to the toilet?",
+      "pt": "Posso ir ao banheiro?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "May I go to the bathroom?",
+      "pt": "Posso ir ao banheiro?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "May I go to the restroom?",
+      "pt": "Posso ir ao banheiro?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want to go to my bed!",
+      "pt": "Quero ir para a minha cama!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want to go to bed!",
+      "pt": "Quero ir para a cama!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't want to go to bed.",
+      "pt": "Não quero ir para a cama.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's time to sleep.",
+      "pt": "Está na hora de ir para a cama.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I need to go to the bathroom.",
+      "pt": "Preciso ir ao banheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's time for bed.",
+      "pt": "Está na hora de ir para a cama.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have to go to the toilet.",
+      "pt": "Preciso ir ao banheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have to go to the toilet.",
+      "pt": "Eu tenho que ir ao banheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have to go to the bathroom.",
+      "pt": "Tenho de ir ao banheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't want to go to bed yet.",
+      "pt": "Ainda não quero ir para a cama!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Walking is nice.",
+      "pt": "Andar é bom.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Get out of my bed.",
+      "pt": "Sai da minha cama.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm in bed.",
+      "pt": "Estou na cama.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Go to bed!",
+      "pt": "Vá para cama!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm in the bathroom.",
+      "pt": "Estou no banheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I need to go to the toilet.",
+      "pt": "Preciso ir ao banheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I love your bag.",
+      "pt": "Gosto da sua mochila.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "May I walk with you?",
+      "pt": "Posso andar com você?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What floor?",
+      "pt": "Qual andar?",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-034": [
+    {
+      "en": "For how many nights?",
+      "pt": "Para quantas noites?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "What's the number?",
+      "pt": "Qual é o número?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "My room number is 5.",
+      "pt": "O meu número de quarto é 5.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "What is the number?",
+      "pt": "Qual é o número?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What is your number?",
+      "pt": "Qual é o seu número?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I don't have your number.",
+      "pt": "Eu não tenho o seu número.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "What's your number?",
+      "pt": "Qual é o seu número?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What is my room number?",
+      "pt": "Qual é o número do meu quarto?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What is my room number?",
+      "pt": "Qual é o número de meu quarto?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What's my room number?",
+      "pt": "Qual é o número do meu quarto?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What's my room number?",
+      "pt": "Qual é o número de meu quarto?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Your room number, please.",
+      "pt": "O número de seu quarto, por favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What is your room number?",
+      "pt": "Qual é o número de seu quarto?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What's your room number?",
+      "pt": "Qual é o número de seu quarto?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll look up the number for you.",
+      "pt": "Eu vou procurar o número para você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "How many schools are there in your city?",
+      "pt": "Quantas escolas há na sua cidade?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "\"What time?\" \"Three-thirty.\"",
+      "pt": "Quantas horas? - Três e meia.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "I want your name and badge number.",
+      "pt": "Quero seu nome e número do crachá.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "I want your name and badge number.",
+      "pt": "Eu quero seu nome e número do crachá.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "How many hours is the flight?",
+      "pt": "Quantas horas dura o voo?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Could you give me your name and phone number?",
+      "pt": "Pode dar-me o seu nome e número de telefone?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Can I have your name and telephone number?",
+      "pt": "Pode dar-me o seu nome e número de telefone?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "How many times do I need to repeat it?",
+      "pt": "Quantas vezes eu preciso repetir isso?",
+      "score": 75,
+      "approved": false
+    }
+  ],
+  "pt-035": [
+    {
+      "en": "You haven't any money.",
+      "pt": "Você não tem dinheiro.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Do you have a driver's license?",
+      "pt": "Você tem uma licença?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Do you have your passport?",
+      "pt": "Tem seu passaporte?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Do you have a minute?",
+      "pt": "Vocês têm um minuto?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you have a minute?",
+      "pt": "Você tem um minuto?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Do you have much money with you?",
+      "pt": "Você tem muito dinheiro com você?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What must you do now?",
+      "pt": "O que você tem que fazer agora?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you have an address?",
+      "pt": "Você tem um endereço?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You do not have to do it now.",
+      "pt": "Você não tem que fazer isso agora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You do not have to do it now.",
+      "pt": "Vocês não têm que fazer isso agora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "She does not have much money.",
+      "pt": "Ela não tem muito dinheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "She has a lot of money.",
+      "pt": "Ela tem muito dinheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you have one that's cheaper?",
+      "pt": "Você tem um mais barato?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "\"Thanks.\" \"You're welcome.\"",
+      "pt": "\"Obrigado.\" \"Não tem de quê.\"",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "\"Thank you!\" \"You're welcome!\"",
+      "pt": "\"Obrigado.\" \"Não tem de quê.\"",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You don't have any money.",
+      "pt": "Você não tem dinheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He has a lot of money.",
+      "pt": "Ele tem muito dinheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He has lots of money.",
+      "pt": "Ele tem muito dinheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you have money?",
+      "pt": "Você tem dinheiro?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Is there water?",
+      "pt": "Tem água?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you have a moment?",
+      "pt": "Você tem um minuto?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you have cash?",
+      "pt": "Você tem dinheiro?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You have a lot of money, I don't.",
+      "pt": "Você tem muito dinheiro, eu não.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He doesn't have much money.",
+      "pt": "Ele não tem muito dinheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He hasn't got much money with him.",
+      "pt": "Ele não tem muito dinheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you have a ticket?",
+      "pt": "Tem um bilhete?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you have a ticket?",
+      "pt": "Você tem um bilhete?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What do you have to do now?",
+      "pt": "O que você tem de fazer agora?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Have you got a ticket?",
+      "pt": "Tem um bilhete?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Have you got a ticket?",
+      "pt": "Você tem um bilhete?",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-036": [
+    {
+      "en": "Is that a common name?",
+      "pt": "Aquele é um nome comum?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "It's eight o'clock in the morning.",
+      "pt": "São oito da manhã.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "They have a lot in common.",
+      "pt": "Eles têm muito em comum.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "It is two o'clock in the morning.",
+      "pt": "São duas da manhã.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "It's two o'clock in the morning.",
+      "pt": "São duas da manhã.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have a lot in common with him.",
+      "pt": "Tenho muito em comum com ele.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I'm good at cooking.",
+      "pt": "Sou boa na cozinha.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm good at cooking.",
+      "pt": "Sou bom na cozinha.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Where's my breakfast?",
+      "pt": "Onde está o meu café da manhã?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want a kitchen like this.",
+      "pt": "Eu quero uma cozinha como esta.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's 5:00 a.m. here in Brazil.",
+      "pt": "São 5h00 da manhã aqui no Brasil.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm in the kitchen.",
+      "pt": "Estou na cozinha.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm right here in the kitchen.",
+      "pt": "Eu estou bem aqui na cozinha.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's a common name.",
+      "pt": "É um nome comum.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Breakfast!",
+      "pt": "Café da Manhã!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The living room is on the right.",
+      "pt": "A sala de estar é à direita.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't like my room.",
+      "pt": "Eu não gosto da minha sala.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "How was breakfast?",
+      "pt": "Como foi o café-da-manhã?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's 5:00 a.m. here in Brazil.",
+      "pt": "São cinco da manhã aqui no Brasil.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Thank you for breakfast.",
+      "pt": "Obrigado pelo café da manhã.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He arrived very early this morning.",
+      "pt": "Ele chegou muito cedo esta manhã.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I need coffee in the morning.",
+      "pt": "Eu preciso de café de manhã.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He has two classes in the morning and one in the afternoon.",
+      "pt": "Ele tem duas aulas de manhã e uma à tarde.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "I want breakfast in my room.",
+      "pt": "Eu quero tomar café da manhã no meu quarto.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "I eat breakfast at eight o'clock.",
+      "pt": "Eu tomo café da manhã às oito horas.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "Why were you late this morning?",
+      "pt": "Por que você chegou atrasado hoje de manhã?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Is there a flight in the morning?",
+      "pt": "Há algum voo para a manhã?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Is there a flight in the morning?",
+      "pt": "Há algum voo de manhã?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "He got up an hour early this morning.",
+      "pt": "Ele levantou-se uma hora mais cedo esta manhã.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "There is a reason to be late this morning.",
+      "pt": "Há uma razão para estar atrasado esta manhã.",
+      "score": 75,
+      "approved": false
+    }
+  ],
+  "pt-037": [
+    {
+      "en": "The towel is in the bathroom.",
+      "pt": "A toalha está no banheiro.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "They have only one blanket.",
+      "pt": "Eles só têm um cobertor.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I only have one blanket.",
+      "pt": "Eu só tenho um cobertor.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I need a blanket.",
+      "pt": "Eu preciso de um cobertor.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "There's only one pillow.",
+      "pt": "Só tem um travesseiro.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "There are no towels in room 15.",
+      "pt": "Não há toalhas no quarto de número quinze.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "Could you bring me a towel, please?",
+      "pt": "Pode me trazer uma toalha, por favor?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Can I get a pillow, please?",
+      "pt": "Pode arranjar-me um travesseiro, por favor?",
+      "score": 75,
+      "approved": false
+    }
+  ],
+  "pt-040": [
+    {
+      "en": "I want to travel with you.",
+      "pt": "Eu quero viajar com você.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "You speak my language.",
+      "pt": "Você fala a minha língua.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "\"Hello, people of the world!\"",
+      "pt": "\"Olá, mundo!\"",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I like traveling.",
+      "pt": "Eu gosto de viajar.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "\"I like traveling.\" \"So do I.\"",
+      "pt": "\"Eu gosto de viajar.\" \"Eu também.\"",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He talks well.",
+      "pt": "Ele fala bonito.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Hello, world!",
+      "pt": "Olá, mundo!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "When can I travel?",
+      "pt": "Quando eu posso viajar?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like to travel.",
+      "pt": "Eu gosto de viajar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I love to travel.",
+      "pt": "Eu gosto de viajar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "She speaks Portuguese.",
+      "pt": "Ela fala português.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I love traveling.",
+      "pt": "Eu gosto muito de viajar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I need to travel.",
+      "pt": "Eu preciso viajar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you speak Portuguese?",
+      "pt": "Você fala português?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you speak Portuguese?",
+      "pt": "Você fala Português?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you speak Portuguese?",
+      "pt": "Fala Português?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I enjoy traveling.",
+      "pt": "Eu gosto de viajar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you speak my language?",
+      "pt": "Você fala a minha língua?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you speak my language?",
+      "pt": "Fala a minha língua?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You don't say much, do you?",
+      "pt": "Você não fala muito, fala?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You don't talk much, do you?",
+      "pt": "Você não fala muito, fala?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want to see the world.",
+      "pt": "Quero ver o mundo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He speaks Portuguese.",
+      "pt": "Ele fala português.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "That's what I want most in the world.",
+      "pt": "Isso é o que eu mais quero no mundo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't enjoy traveling.",
+      "pt": "Eu não gosto de viajar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't speak your language.",
+      "pt": "Eu não falo sua língua.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "She doesn't speak my language.",
+      "pt": "Ela não fala a minha língua.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Does he speak Portuguese?",
+      "pt": "Ele fala português?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm too beautiful for this world.",
+      "pt": "Eu sou muito bonito para este mundo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm going on a trip.",
+      "pt": "Vou viajar.",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-041": [
+    {
+      "en": "Free Admission.",
+      "pt": "Entrada grátis.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Where is the entrance to the museum?",
+      "pt": "Onde é a entrada para o museu?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "She went to the museum by cab.",
+      "pt": "Ela foi ao museu de táxi.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "She went to the museum by taxi.",
+      "pt": "Ela foi ao museu de táxi.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Where's the entrance to the museum?",
+      "pt": "Onde é a entrada para o museu?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He has a ticket.",
+      "pt": "Ele tem uma entrada.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "She took a taxi to the museum.",
+      "pt": "Ela foi ao museu de táxi.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "\"Can I see your ticket?\" \"Yes. Here it is.\"",
+      "pt": "\"Posso ver a sua entrada?\" \"Sim. Aqui está.\"",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Attendance is free.",
+      "pt": "Entrada grátis.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll go shopping.",
+      "pt": "Vou ao mercado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Neither entrance, nor exit.",
+      "pt": "Nem entrada, nem saída.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I didn't go to the market.",
+      "pt": "Eu não fui ao mercado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I didn't go to the market.",
+      "pt": "Não fui ao mercado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I go to the market.",
+      "pt": "Vou ao mercado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll wait for you at the entrance.",
+      "pt": "Te espero na entrada.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "How much is the entrance fee?",
+      "pt": "Quanto custa a entrada?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "How much does it cost to get in?",
+      "pt": "Quanto custa a entrada?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "How much does it cost to enter?",
+      "pt": "Quanto custa a entrada?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Now I go to the market.",
+      "pt": "Agora, vou ao mercado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "How do I get to the museum?",
+      "pt": "Como posso chegar no museu?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Is there a museum in this town?",
+      "pt": "Há um museu nesta cidade?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Is there a museum in this town?",
+      "pt": "Há um museu nessa cidade?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "There is a big market for coffee.",
+      "pt": "Há um grande mercado de café.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "I cannot visit the museum. It's too late.",
+      "pt": "Não posso visitar o museu. Está muito tarde.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "We are now in front of the museum.",
+      "pt": "Estamos agora em frente ao museu.",
+      "score": 75,
+      "approved": false
+    }
+  ],
+  "pt-042": [
+    {
+      "en": "I don't wanna go back.",
+      "pt": "Não quero voltar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't wanna go back.",
+      "pt": "Eu não quero voltar.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "What if he comes back now?",
+      "pt": "E se ele voltar agora?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I'm not going back.",
+      "pt": "Eu não vou voltar.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I'll come back.",
+      "pt": "Eu vou voltar.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "The door is open.",
+      "pt": "A porta está aberta.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I won't go back.",
+      "pt": "Eu não vou voltar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I won't be coming back.",
+      "pt": "Eu não vou voltar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I will return.",
+      "pt": "Eu vou voltar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll go back.",
+      "pt": "Eu vou voltar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm on my way.",
+      "pt": "Estou a caminho.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You have to go back.",
+      "pt": "Vocês têm de voltar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can't go back.",
+      "pt": "Não posso voltar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't want to go back there.",
+      "pt": "Não quero voltar lá.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Get out of my way.",
+      "pt": "Sai do meu caminho!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll come back later.",
+      "pt": "Volto mais tarde.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll come back later.",
+      "pt": "Eu volto mais tarde.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The door's unlocked.",
+      "pt": "A porta está aberta.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The door's open.",
+      "pt": "A porta está aberta.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The door is unlocked.",
+      "pt": "A porta está aberta.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want to go back.",
+      "pt": "Eu quero voltar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't want to go back.",
+      "pt": "Eu não quero voltar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I won't come back again.",
+      "pt": "Eu não vou mais voltar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "There's no door.",
+      "pt": "Não tem porta.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "There's no door.",
+      "pt": "Não há porta.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I've got to go back.",
+      "pt": "Preciso voltar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I must go back.",
+      "pt": "Preciso voltar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I must go back.",
+      "pt": "Tenho de voltar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't want to be in your way.",
+      "pt": "Eu não quero estar em seu caminho.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't want to be in your way.",
+      "pt": "Não quero estar em seu caminho.",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-043": [
+    {
+      "en": "Speak more slowly.",
+      "pt": "Fale mais devagar.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Speak in my behalf.",
+      "pt": "Fale em meu nome.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Slowly, please.",
+      "pt": "Devagar, por favor.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "When she arrives, talk to her.",
+      "pt": "Quando ela chegar, fale com ela.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Speak slower.",
+      "pt": "Fale mais devagar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Talk slower.",
+      "pt": "Fale mais devagar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Speak slowly.",
+      "pt": "Fale devagar.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Talk slowly.",
+      "pt": "Fale devagar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Hold your horses!",
+      "pt": "Vá devagar!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Pace yourself.",
+      "pt": "Vá devagar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Slow down.",
+      "pt": "Vá mais devagar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Don't talk to them now.",
+      "pt": "Não fale com eles agora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Don't talk to them now.",
+      "pt": "Não fale com elas agora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Don't speak for me.",
+      "pt": "Não fale em meu nome.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Would you please slow down?",
+      "pt": "Dá para ir mais devagar, por favor?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Speak more slowly, please!",
+      "pt": "Fale mais devagar, por favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Please speak slowly.",
+      "pt": "Por favor, fale devagar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Speak more slowly, please.",
+      "pt": "Fale mais devagar, por favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Please speak more slowly.",
+      "pt": "Por favor, fale mais devagar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Speak slowly, please.",
+      "pt": "Fale devagar, por favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Speak slower, please.",
+      "pt": "Fala mais devagar, por favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll speak slower.",
+      "pt": "Eu vou falar mais devagar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll speak slower.",
+      "pt": "Vou falar mais devagar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I need someone who speaks Portuguese. Do you speak it?",
+      "pt": "Preciso de alguém que fale português, você o fala?",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "Could you speak more slowly, please?",
+      "pt": "Você poderia falar mais devagar, por favor?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Would you speak more slowly, please?",
+      "pt": "Você poderia falar mais devagar, por favor?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Can you speak a little slower?",
+      "pt": "Você poderia falar mais devagar, por favor?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Can you speak slower, please?",
+      "pt": "Você poderia falar mais devagar, por favor?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Can you speak slowly, please?",
+      "pt": "Poderia falar devagar, por favor?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Please tell Mary that she doesn't have to do that.",
+      "pt": "Por favor, fale à Mary que ela não tem que fazer isso.",
+      "score": 75,
+      "approved": false
+    }
+  ],
+  "pt-045": [
+    {
+      "en": "It's a good deal.",
+      "pt": "É um bom acordo.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I don't agree with you.",
+      "pt": "Não estou de acordo com você.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I am ready to go with you.",
+      "pt": "Eu estou pronto para ir com vocês.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I am ready to go with you.",
+      "pt": "Estou pronto para ir com você.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I've had coffee already.",
+      "pt": "Já tomei café.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I'm not ready yet.",
+      "pt": "Eu ainda não estou pronto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm not ready yet.",
+      "pt": "Ainda não estou pronto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Is the bath ready?",
+      "pt": "O banho está pronto?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The bath is ready.",
+      "pt": "O banho está pronto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Your bath is ready.",
+      "pt": "Seu banho está pronto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I cannot agree with you.",
+      "pt": "Não posso estar de acordo com você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "\"I agree with him.\" \"So do I.\"",
+      "pt": "Estou de acordo com ele. Eu também.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have not eaten breakfast yet.",
+      "pt": "Ainda não tomei café.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I haven't eaten breakfast yet.",
+      "pt": "Ainda não tomei café.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I do not get up early.",
+      "pt": "Eu não acordo cedo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I wake up early.",
+      "pt": "Eu acordo cedo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Are you ready to go out?",
+      "pt": "Você está pronto para sair?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I wake up at half past six in the morning.",
+      "pt": "Eu acordo às 6:30 da manhã.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I agree.",
+      "pt": "Estou de acordo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I agree.",
+      "pt": "Eu estou de acordo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I just got up.",
+      "pt": "Eu acordei agora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I am not ready yet.",
+      "pt": "Eu ainda não estou pronto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I am ready.",
+      "pt": "Estou pronto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I am ready.",
+      "pt": "Eu estou pronto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm already ready.",
+      "pt": "Eu já estou pronto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm already ready.",
+      "pt": "Já estou pronto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "A compromise was reached.",
+      "pt": "Chegou-se a um acordo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm still not ready.",
+      "pt": "Eu ainda não estou pronto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm not done.",
+      "pt": "Eu ainda não estou pronto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm not done.",
+      "pt": "Ainda não estou pronto.",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-046": [
+    {
+      "en": "How lucky you are!",
+      "pt": "Como você tem sorte!",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Enjoy your trip.",
+      "pt": "Boa viagem!",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Have a nice flight.",
+      "pt": "Boa viagem!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Where's the nearest museum?",
+      "pt": "Onde é o museu mais próximo?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "When can I see you?",
+      "pt": "Quando posso vê-la?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Good luck.",
+      "pt": "Boa sorte.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I want to see her very much.",
+      "pt": "Quero muito vê-la.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want to see you.",
+      "pt": "Eu quero vê-la.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I hope that I'll see her.",
+      "pt": "Espero vê-la.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Next person, please.",
+      "pt": "Próximo, por favor.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Are you ready for the trip?",
+      "pt": "Você está pronto para a viagem?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Have a nice trip!",
+      "pt": "Boa viagem!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Bon voyage!",
+      "pt": "Boa viagem!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Enjoy your flight.",
+      "pt": "Boa viagem!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The airport is close by.",
+      "pt": "O aeroporto está próximo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "When is your next show?",
+      "pt": "Quando é seu próximo show?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "She is lucky.",
+      "pt": "Ela tem sorte.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The journey was brief.",
+      "pt": "A viagem foi curta.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have to see it!",
+      "pt": "Tenho de vê-la!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It is good to see you.",
+      "pt": "É bom vê-la.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Where can I see you?",
+      "pt": "Onde posso vê-la?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "How can I see you?",
+      "pt": "Como posso vê-la?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This is your lucky day.",
+      "pt": "Esse é seu dia de sorte.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You are lucky.",
+      "pt": "Vocês têm sorte.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You are lucky.",
+      "pt": "Você tem sorte.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Now do you see?",
+      "pt": "Agora você vê?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's my lucky number.",
+      "pt": "É o meu número da sorte.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Was it a nice trip?",
+      "pt": "Foi uma boa viagem?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Was it a good trip?",
+      "pt": "Foi uma boa viagem?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "When and where can you meet her?",
+      "pt": "Quando e onde você pode vê-la?",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-047": [
+    {
+      "en": "I dislike being alone.",
+      "pt": "Não gosto de ficar só.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Can I keep this?",
+      "pt": "Posso ficar com isto?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Just don't forget this.",
+      "pt": "Só não vá esquecer isso.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I want to stay here.",
+      "pt": "Quero ficar aqui.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I have met him before.",
+      "pt": "Eu o encontrei antes.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I don't like to be alone.",
+      "pt": "Não gosto de ficar só.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I met her on the street.",
+      "pt": "Eu me encontrei com ela na rua.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I met her on the street.",
+      "pt": "Me encontrei com ela na rua.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Can you meet him?",
+      "pt": "Pode encontrar-se com ele?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He can't stay long.",
+      "pt": "Não posso ficar muito.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I forgot my money.",
+      "pt": "Esqueci meu dinheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I've forgotten your number.",
+      "pt": "Esqueci o seu número.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I've forgotten your number.",
+      "pt": "Eu esqueci o seu número.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like to be with you.",
+      "pt": "Eu gosto de ficar com você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like being with you.",
+      "pt": "Eu gosto de ficar com você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like to stay with you.",
+      "pt": "Eu gosto de ficar com você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like to stay with you.",
+      "pt": "Gosto de ficar com você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I've forgotten the name.",
+      "pt": "Esqueci o nome.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Sorry, I forgot.",
+      "pt": "Desculpe, esqueci.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You can have mine.",
+      "pt": "Você pode ficar com o meu.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I met her in the street.",
+      "pt": "Eu me encontrei com ela na rua.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't like being alone.",
+      "pt": "Não gosto de ficar só.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You can forget about that.",
+      "pt": "Você pode esquecer isso.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can't stay here.",
+      "pt": "Eu não posso ficar aqui.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can't stay here.",
+      "pt": "Não posso ficar aqui.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You don't have to stay.",
+      "pt": "Você não tem de ficar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You don't have to stay.",
+      "pt": "Vocês não têm de ficar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't want to meet her.",
+      "pt": "Não quero encontrar-me com ela.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't want to meet her.",
+      "pt": "Eu não quero encontrar-me com ela.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want to stay.",
+      "pt": "Quero ficar.",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-048": [
+    {
+      "en": "I felt cold.",
+      "pt": "Eu fiquei com frio.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I felt cold.",
+      "pt": "Fiquei com frio.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I stayed silent.",
+      "pt": "Eu fiquei em silêncio.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I stayed silent.",
+      "pt": "Fiquei em silêncio.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I've become very good at doing that.",
+      "pt": "Eu fiquei muito bom em fazer isso.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I was supposed to meet her here.",
+      "pt": "Eu fiquei de me encontrar com ela aqui.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I stayed at a cheap hotel.",
+      "pt": "Fiquei num hotel barato.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I was surprised to find what I found.",
+      "pt": "Eu fiquei surpreso ao encontrar o que encontrei.",
+      "score": 75,
+      "approved": false
+    }
+  ],
+  "pt-049": [
+    {
+      "en": "I like both.",
+      "pt": "Eu gosto dos dois.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "May I set the table?",
+      "pt": "Posso pôr a mesa?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "The food isn't very good here.",
+      "pt": "A comida não é muito boa aqui.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "The key is on the table.",
+      "pt": "A chave está na mesa.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Do you have a table?",
+      "pt": "Você tem uma mesa?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Thanks for the meal.",
+      "pt": "Obrigado pela comida.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The money on the table isn't mine.",
+      "pt": "O dinheiro que está na mesa não é meu.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The meal is good.",
+      "pt": "A comida é boa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "One of the two has to go.",
+      "pt": "Um dos dois tem que ir.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "There is no food left.",
+      "pt": "Não tem mais comida.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "There's no food left.",
+      "pt": "Não tem mais comida.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "A day will be and food will be.",
+      "pt": "Um dia será e comida será.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you see your table?",
+      "pt": "Você vê a sua mesa?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm calling the waiter.",
+      "pt": "Eu chamo o garçom.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The food is good.",
+      "pt": "A comida está boa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Take two.",
+      "pt": "Leve dois.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have food.",
+      "pt": "Eu tenho comida.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "There's a table.",
+      "pt": "Há uma mesa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "There's no food.",
+      "pt": "Não há comida.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm going to set the table.",
+      "pt": "Eu vou pôr a mesa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Thanks for the food.",
+      "pt": "Obrigado pela comida.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like cooking.",
+      "pt": "Eu gosto de fazer comida.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like to cook.",
+      "pt": "Eu gosto de fazer comida.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Give me a day or two.",
+      "pt": "Dê-me um dia ou dois.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You can have both.",
+      "pt": "Você pode ter os dois.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't need a table.",
+      "pt": "Eu não preciso de uma mesa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want more food.",
+      "pt": "Eu quero mais comida.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The food is fine.",
+      "pt": "A comida está boa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The food is on the table.",
+      "pt": "A comida está na mesa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I asked for food.",
+      "pt": "Eu pedi comida.",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-050": [
+    {
+      "en": "What do you want now?",
+      "pt": "O que você quer agora?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What do you want now?",
+      "pt": "O que quer agora?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Would you do me a favor?",
+      "pt": "Quer me fazer um favor?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Won't you have some more coffee?",
+      "pt": "Não quer mais café?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Do you want to stay any longer?",
+      "pt": "Você quer ficar ainda?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Some juice, please.",
+      "pt": "Suco, por favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Will you have some coffee?",
+      "pt": "Você quer café?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Would you like more coffee?",
+      "pt": "Quer mais café?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Would you like some coffee?",
+      "pt": "Quer café?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He wants the money.",
+      "pt": "Ele quer o dinheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Don't you want to go out?",
+      "pt": "Você não quer sair?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "How many does he want?",
+      "pt": "Quantas ele quer?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He wants to go out with her.",
+      "pt": "Ele quer sair com ela.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What do you want to say?",
+      "pt": "O que você quer falar?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What's for dessert?",
+      "pt": "Qual é a sobremesa?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "May I help you?",
+      "pt": "Quer ajuda?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you want me to go with you?",
+      "pt": "Você quer que eu vá com você?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you want help?",
+      "pt": "Quer ajuda?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you want help?",
+      "pt": "Você quer ajuda?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't understand what you want to do.",
+      "pt": "Não entendo o que você quer fazer.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't understand what you want to do.",
+      "pt": "Eu não entendo o que você quer fazer.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "She wants to go out with him.",
+      "pt": "Ela quer sair com ele.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you want to wait?",
+      "pt": "Você quer esperar?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you want money?",
+      "pt": "Você quer dinheiro?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "That wine is good.",
+      "pt": "Este vinho é bom.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He wants to speak.",
+      "pt": "Ele quer falar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Should I come with you?",
+      "pt": "Quer que eu vá com você?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He wants me to go with him.",
+      "pt": "Ele quer que eu vá com ele.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't like wine.",
+      "pt": "Eu não gosto de vinho.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have wine.",
+      "pt": "Eu tenho vinho.",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-051": [
+    {
+      "en": "I like pizza very much.",
+      "pt": "Gosto muito de pizza.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Give it to me, please.",
+      "pt": "Dê isso para mim, por favor.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I met a friend there.",
+      "pt": "Eu encontrei um amigo lá.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "As for me, I am satisfied.",
+      "pt": "Para mim, está bom.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "You are not our friend.",
+      "pt": "Você não é nosso amigo.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I want a friend.",
+      "pt": "Eu quero um amigo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What do you want from me?",
+      "pt": "O que você quer de mim?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He was a good friend.",
+      "pt": "Ele era um bom amigo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I really like pizza.",
+      "pt": "Gosto muito de pizza.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I met my friend.",
+      "pt": "Encontrei meu amigo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't like pizza anymore.",
+      "pt": "Não gosto mais de pizza.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What I need is to have a friend.",
+      "pt": "O que eu preciso é de um amigo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "That is good to me.",
+      "pt": "Isso é bom para mim.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This is good for me.",
+      "pt": "Isso é bom para mim.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you want to be my friend?",
+      "pt": "Quer ser meu amigo?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What is it that you want from me?",
+      "pt": "O que você quer de mim?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What is it that you want from me?",
+      "pt": "O que é que você quer de mim?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Thank you, my friend.",
+      "pt": "Obrigado, meu amigo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Hello, my friend!",
+      "pt": "Olá, meu amigo!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I just want to be your friend.",
+      "pt": "Eu só quero ser seu amigo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I just want to be your friend.",
+      "pt": "Só quero ser seu amigo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You're a good friend.",
+      "pt": "Você é um bom amigo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Thank you for being my friend.",
+      "pt": "Obrigado por ser meu amigo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Thanks for being my friend.",
+      "pt": "Obrigado por ser meu amigo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't want to be your friend.",
+      "pt": "Não quero ser seu amigo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What is it you want from me?",
+      "pt": "O que é que você quer de mim?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What else do you want from me?",
+      "pt": "O que mais você quer de mim?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What more do you want from me?",
+      "pt": "O que mais você quer de mim?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I do want to be your friend.",
+      "pt": "Eu quero ser seu amigo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Hey, my friend. How are you?",
+      "pt": "Olá, meu amigo. Como você está?",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-052": [
+    {
+      "en": "This wine tastes good.",
+      "pt": "Este vinho é gostoso.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "This soup is really good.",
+      "pt": "Esta sopa está muito boa.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "This soup tastes good.",
+      "pt": "Esta sopa está gostosa.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "The food is cold.",
+      "pt": "A comida está fria.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "This bed is cold.",
+      "pt": "Esta cama está fria.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "The water is cold.",
+      "pt": "A água está fria.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want soup.",
+      "pt": "Eu quero sopa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want soup.",
+      "pt": "Quero sopa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The soup's cold.",
+      "pt": "A sopa está fria.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The room is very cold.",
+      "pt": "A sala está muito fria.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Thank you for the soup.",
+      "pt": "Obrigado pela sopa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like candy.",
+      "pt": "Eu gosto de doce.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The soup is cold.",
+      "pt": "A sopa está fria.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It was a cold night.",
+      "pt": "Foi uma noite fria.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This pizza is cold.",
+      "pt": "Esta pizza está fria.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Does the soup taste good?",
+      "pt": "A sopa está gostosa?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Thanks for the soup.",
+      "pt": "Obrigado pela sopa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Is the water cold?",
+      "pt": "A água está fria?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The night will be cold.",
+      "pt": "A noite será fria.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Don't you want soup?",
+      "pt": "Você não quer sopa?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The water is too cold.",
+      "pt": "A água está muito fria.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll make soup.",
+      "pt": "Vou fazer sopa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll make soup.",
+      "pt": "Eu vou fazer sopa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The water isn't cold.",
+      "pt": "A água não está fria.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "My soup is cold.",
+      "pt": "Minha sopa está fria.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't want soup.",
+      "pt": "Não quero sopa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This soup tastes of wine.",
+      "pt": "Esta sopa está com gosto de vinho.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Cold water, please.",
+      "pt": "Água fria, por favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't like cold soup.",
+      "pt": "Eu não gosto de sopa fria.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I believe this fish is a freshwater fish.",
+      "pt": "Acho que este peixe é um peixe de água doce.",
+      "score": 80,
+      "approved": false
+    }
+  ],
+  "pt-053": [
+    {
+      "en": "Which do you recommend?",
+      "pt": "Qual você recomenda?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "How was today's game?",
+      "pt": "Como foi a partida de hoje?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Today I have a lot of things to do.",
+      "pt": "Hoje, tenho muito o que fazer.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "It is pretty cold today.",
+      "pt": "Está bem frio hoje.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Thank you for today.",
+      "pt": "Obrigado por hoje.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "It is very cold today.",
+      "pt": "Hoje está muito frio.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It is very cold today.",
+      "pt": "Está muito frio hoje.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It is very cold today, isn't it?",
+      "pt": "Está muito frio hoje, não é?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's cold today.",
+      "pt": "Está frio hoje.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's cold today.",
+      "pt": "Hoje está frio.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Today is not your day.",
+      "pt": "Hoje não é o seu dia.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's really cold today.",
+      "pt": "Está muito frio hoje.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What day is it today?",
+      "pt": "Que dia é hoje?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What do you want to do today?",
+      "pt": "O que você quer fazer hoje?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Today is not my day.",
+      "pt": "Hoje não é meu dia.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Today is very cold.",
+      "pt": "Hoje está muito frio.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What date is today?",
+      "pt": "Que dia é hoje?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have a lot to do today.",
+      "pt": "Tenho muito o que fazer hoje.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It is not cold today.",
+      "pt": "Não está frio hoje.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Not tonight.",
+      "pt": "Não hoje à noite.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It'll be tonight.",
+      "pt": "Será hoje à noite.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's pretty cold today.",
+      "pt": "Está bem frio hoje.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's not cold today.",
+      "pt": "Não está frio hoje.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Where do you want to go today?",
+      "pt": "Para onde você quer ir hoje?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Where do you want to go today?",
+      "pt": "Onde você quer ir hoje?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I am a vegetarian, I don't eat meat.",
+      "pt": "Sou vegetariano, não como carne.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I am a vegetarian, I don't eat meat.",
+      "pt": "Sou vegetariana, não como carne.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Today, here and now.",
+      "pt": "Hoje, aqui e agora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm not going to do that today.",
+      "pt": "Não vou fazer isso hoje.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Thank you very much for today.",
+      "pt": "Muito obrigado por hoje.",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-054": [
+    {
+      "en": "Is the wine red?",
+      "pt": "É vinho tinto?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Yes, the wine is red.",
+      "pt": "Sim, o vinho é tinto.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "The wine was red.",
+      "pt": "O vinho era tinto.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Is this red wine?",
+      "pt": "É vinho tinto?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Red wine, please.",
+      "pt": "Vinho tinto, por favor.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I like red wine.",
+      "pt": "Eu gosto de vinho tinto.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "There's no more red wine.",
+      "pt": "Já não há vinho tinto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I prefer red wine to white.",
+      "pt": "Eu gosto mais de vinho tinto do que de vinho branco.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "I like red wine better than white wine.",
+      "pt": "Gosto mais de vinho tinto do que de vinho branco.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "Is there a vegetarian dish on the menu?",
+      "pt": "Há algum prato vegetariano no cardápio?",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "Would you like white wine or red?",
+      "pt": "Você quer vinho branco ou tinto?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "A glass of red wine, please.",
+      "pt": "Um copo de vinho tinto, por favor.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "A glass of red wine, please.",
+      "pt": "Uma taça de vinho tinto, por favor.",
+      "score": 75,
+      "approved": false
+    }
+  ],
+  "pt-056": [
+    {
+      "en": "Chicken, please.",
+      "pt": "Frango, por favor.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Do you have rice?",
+      "pt": "Você tem arroz?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "That meat is chicken.",
+      "pt": "Esta carne é de frango.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "The rice is delicious.",
+      "pt": "O arroz está gostoso.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I don't eat red meat.",
+      "pt": "Não como carne vermelha.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I don't eat red meat.",
+      "pt": "Eu não como carne vermelha.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like chicken.",
+      "pt": "Eu gosto de frango.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The rice is yummy.",
+      "pt": "O arroz está gostoso.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't want any beans.",
+      "pt": "Eu não quero feijão.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like beans.",
+      "pt": "Eu gosto de feijão.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like beans.",
+      "pt": "Gosto de feijão.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like rice.",
+      "pt": "Eu gosto de arroz.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like rice.",
+      "pt": "Gosto de arroz.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Don't you want any rice?",
+      "pt": "Não quer arroz?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The towel is red.",
+      "pt": "A toalha é vermelha.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "There is no rice here anymore.",
+      "pt": "Não há mais arroz aqui.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "There is no rice here anymore.",
+      "pt": "Aqui não tem mais arroz.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like rice more than bread.",
+      "pt": "Gosto mais de arroz do que de pão.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It tastes like chicken.",
+      "pt": "Tem gosto de frango.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like red meat.",
+      "pt": "Eu gosto de carne vermelha.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Which wine goes best with red meat?",
+      "pt": "Qual vinho combina mais com carne vermelha?",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "Thanks, Mike. I don't like chicken.",
+      "pt": "Obrigado, Mike. Eu não gosto de frango.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Thanks, Mike. I don't like chicken.",
+      "pt": "Obrigado, Mike. Não gosto de frango.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Which do you prefer, rice or bread?",
+      "pt": "Qual você prefere: arroz ou pão?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "\"Do you want a T-shirt?\" \"Yes, I want a red one.\"",
+      "pt": "\"Você quer uma camiseta?\" \"Sim, quero uma vermelha.\"",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "\"Do you want a T-shirt?\" \"Yes, I want a red one.\"",
+      "pt": "\"Você quer uma camisa?\" \"Sim, quero uma vermelha.\"",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "I'm eating rice now.",
+      "pt": "Eu estou comendo arroz agora.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "I'm eating rice now.",
+      "pt": "Estou comendo arroz agora.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "\"Do you want a shirt?\" \"Yes, I want a red one.\"",
+      "pt": "\"Você quer uma camiseta?\" \"Sim, eu quero uma vermelha\".",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "It tastes a lot like chicken.",
+      "pt": "Tem bastante gosto de frango.",
+      "score": 75,
+      "approved": false
+    }
+  ],
+  "pt-057": [
+    {
+      "en": "Won't you have some fruit?",
+      "pt": "Não quer fruta?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Yes, the milk is very good.",
+      "pt": "Sim, o leite está muito bom.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I don't like eggs.",
+      "pt": "Eu não gosto de ovos.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I dislike eggs.",
+      "pt": "Eu não gosto de ovos.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like fruit.",
+      "pt": "Eu gosto de fruta.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like fruit.",
+      "pt": "Eu gosto de frutas.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "This fruit doesn't taste good.",
+      "pt": "Esta fruta não está gostosa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you want some milk?",
+      "pt": "Você quer leite?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you want milk?",
+      "pt": "Você quer leite?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I really like toast.",
+      "pt": "Gosto muito de torradas.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I need some milk.",
+      "pt": "Preciso de leite.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Is there milk?",
+      "pt": "Tem leite?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Is there any milk?",
+      "pt": "Tem leite?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want more milk.",
+      "pt": "Eu quero mais leite.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you have more milk?",
+      "pt": "Você tem mais leite?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Thanks for the fruit.",
+      "pt": "Obrigado pela fruta.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I didn't drink the milk.",
+      "pt": "Não tomei o leite.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you have eggs?",
+      "pt": "Você tem ovos?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Have you got any milk?",
+      "pt": "Vocês têm leite?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you have any milk?",
+      "pt": "Vocês têm leite?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you have any milk?",
+      "pt": "Você tem leite?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The toast is cold.",
+      "pt": "A torrada está fria.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like milk.",
+      "pt": "Eu gosto de leite.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want milk.",
+      "pt": "Eu quero leite.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "She has milk.",
+      "pt": "Ela tem leite.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This is a milk roll.",
+      "pt": "Isto é um pão de leite.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I will have mine with milk, please.",
+      "pt": "O meu com leite, por favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What does the menu include?",
+      "pt": "O que inclui o menu?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What does the menu include?",
+      "pt": "O que o cardápio inclui?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want a quart of milk.",
+      "pt": "Quero um quarto de leite.",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-058": [
+    {
+      "en": "No problem at all!",
+      "pt": "Sem problema!",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I'd rather stay here.",
+      "pt": "Prefiro ficar aqui.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I like coffee better.",
+      "pt": "Eu prefiro café.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like coffee better.",
+      "pt": "Prefiro café.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I would rather stay here.",
+      "pt": "Prefiro ficar aqui.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "No problem!",
+      "pt": "Sem problema!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "No prob.",
+      "pt": "Sem problema.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "No problem.",
+      "pt": "Sem problema.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "No worries!",
+      "pt": "Sem problema!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I prefer the black one.",
+      "pt": "Eu prefiro a preta.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I prefer coffee.",
+      "pt": "Eu prefiro café.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I prefer coffee.",
+      "pt": "Prefiro café.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Without you, I am not well.",
+      "pt": "Sem você, não fico bem.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can't do it without you.",
+      "pt": "Não posso fazer isso sem você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can't make it without you.",
+      "pt": "Não posso fazer isso sem você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can't do this without you guys.",
+      "pt": "Não posso fazer isto sem vocês.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I've done OK without you.",
+      "pt": "Eu me saí bem sem você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm not going without you.",
+      "pt": "Eu não vou sem você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I prefer to stay.",
+      "pt": "Eu prefiro ficar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I prefer the cold.",
+      "pt": "Eu prefiro o frio.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I prefer the cold.",
+      "pt": "Prefiro o frio.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'd rather have the more expensive one.",
+      "pt": "Eu prefiro ter o mais caro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'd rather have the more expensive one.",
+      "pt": "Eu prefiro o mais caro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'd like it if you didn't go.",
+      "pt": "Prefiro que você não vá.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm broke.",
+      "pt": "Estou sem dinheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have an allergy to milk.",
+      "pt": "Tenho alergia ao leite.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm short of money.",
+      "pt": "Estou sem dinheiro.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'd prefer meat to fish.",
+      "pt": "Prefiro carne a peixe.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I prefer fish to meat.",
+      "pt": "Eu prefiro peixe a carne.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can't be without you.",
+      "pt": "Não posso ficar sem você.",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-059": [
+    {
+      "en": "What is it that you want me to do?",
+      "pt": "O que que você quer que eu faça?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What is it that you want me to do?",
+      "pt": "O que você quer que eu faça?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "What do you want me to do?",
+      "pt": "O que que você quer que eu faça?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What do you want me to do?",
+      "pt": "O que você quer que eu faça?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Make your bed.",
+      "pt": "Faça a sua cama.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Don't be noisy here.",
+      "pt": "Não faça barulho aqui.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Don't make noise here.",
+      "pt": "Não faça barulho aqui.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Make coffee.",
+      "pt": "Faça café.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Do as I told you.",
+      "pt": "Faça como eu te falei.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do it right now!",
+      "pt": "Faça-o agora, pois!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Give me a glass of water.",
+      "pt": "Dê-me um copo d'água.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Give me a glass of milk.",
+      "pt": "Dá-me um copo de leite.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Give me a glass of milk.",
+      "pt": "Me dê um copo de leite.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "That's not a knife. THIS is a knife.",
+      "pt": "Isso não é uma faca. ISSO é uma faca.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Be quiet!",
+      "pt": "Não faça barulho!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Don't make noise.",
+      "pt": "Não faça barulho.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Don't make noise.",
+      "pt": "Não faça barulho!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Don't make noise!",
+      "pt": "Não faça barulho!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Don't say, do.",
+      "pt": "Não fale, faça.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Quiet down!",
+      "pt": "Não faça barulho!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I need a knife.",
+      "pt": "Preciso de uma faca.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "There's a glass here.",
+      "pt": "Há um copo aqui.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What is it you want me to do?",
+      "pt": "O que você quer que eu faça?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What shall I do with the knife?",
+      "pt": "Que tenho que fazer com a faca?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Don't make me wait!",
+      "pt": "Não me faça esperar!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Yeah, I want you to do it.",
+      "pt": "Sim, eu quero que você faça isso.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I hope you don't do that.",
+      "pt": "Espero que não faça isso.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You want me to do what?",
+      "pt": "Você quer que eu faça isso?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you want me to do it?",
+      "pt": "Você quer que eu faça isso?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you want me to do that?",
+      "pt": "Você quer que eu faça isso?",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-060": [
+    {
+      "en": "We can get along very well without you.",
+      "pt": "Nós podemos nos dar muito bem sem você.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I wonder if we could have the table over there.",
+      "pt": "Será que podemos pôr a mesa ali?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What is your job?",
+      "pt": "Qual é o seu serviço?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "We might be able to help her.",
+      "pt": "Nós podemos ajudá-la.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "We can't stay here.",
+      "pt": "Nós não podemos ficar aqui.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "We can't stay here.",
+      "pt": "Não podemos ficar aqui.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "We can't go back.",
+      "pt": "Nós não podemos voltar.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "We can't do this without you.",
+      "pt": "Não podemos fazer isto sem você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "We can't go back out there.",
+      "pt": "Não podemos voltar para lá.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "We can't wait much longer.",
+      "pt": "Não podemos esperar mais.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "We can pay.",
+      "pt": "Nós podemos pagar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "We can't attend.",
+      "pt": "Nós não podemos esperar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Am I included?",
+      "pt": "Eu estou incluído?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Am I included?",
+      "pt": "Estou incluído?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you have any change?",
+      "pt": "Você tem troco?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "We're still not allowed to see it.",
+      "pt": "Ainda não podemos vê-la.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Could we do this later?",
+      "pt": "Podemos fazer isso mais tarde?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Can we go now?",
+      "pt": "Podemos ir agora?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Can we talk to you?",
+      "pt": "Podemos falar com você?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Can we talk to you?",
+      "pt": "Nós podemos falar com vocês?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "We can't go back there.",
+      "pt": "Não podemos voltar lá.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Can we forget about that?",
+      "pt": "Podemos esquecer isso?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Can we forget about that?",
+      "pt": "Nós podemos esquecer isso?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Where can we meet?",
+      "pt": "Onde podemos nos encontrar?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "We can still talk to him.",
+      "pt": "Nós ainda podemos falar com ele.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "We can still talk to him.",
+      "pt": "Ainda podemos falar com ele.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Could we speak to you?",
+      "pt": "Podemos falar com vocês?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What else can we expect?",
+      "pt": "O que mais podemos esperar?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Why can't we do it now?",
+      "pt": "Por que não podemos fazer isso agora?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Can we wait here?",
+      "pt": "Podemos esperar aqui?",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-061": [
+    {
+      "en": "You must do your best.",
+      "pt": "Você tem que fazer seu melhor.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "It's better than it was before.",
+      "pt": "Está melhor do que estava.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "It was really good.",
+      "pt": "Estava muito bom.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Do your best.",
+      "pt": "Faça o seu melhor!",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Well, I loved it.",
+      "pt": "Bom, eu adorei.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "This hotel is better than that hotel.",
+      "pt": "Este hotel é melhor do que aquele.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do your best!",
+      "pt": "Faça o seu melhor!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do your very best.",
+      "pt": "Faça o seu melhor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The more, the merrier.",
+      "pt": "Quanto mais, melhor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The more, the better.",
+      "pt": "Quanto mais, melhor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He can do it far better than I can.",
+      "pt": "Ele pode fazer isso bem melhor do que eu.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He was, is, and will be, my best friend.",
+      "pt": "Ele era, é e será meu melhor amigo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He can do it well, and you can do it even better.",
+      "pt": "Ele pode fazer isso bem, e você melhor ainda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He is my best friend.",
+      "pt": "Ele é meu melhor amigo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "She was there in the morning.",
+      "pt": "Ela estava lá de manhã.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This bread is delicious.",
+      "pt": "Este pão está delicioso.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Did you like the meal?",
+      "pt": "Gostou da comida?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I've gotten better.",
+      "pt": "Estou melhor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Give me your best food.",
+      "pt": "Dê-me sua melhor comida.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He's my best friend.",
+      "pt": "Ele é meu melhor amigo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He's my best friend.",
+      "pt": "Ele é o meu melhor amigo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I am better.",
+      "pt": "Estou melhor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You'd better leave now.",
+      "pt": "É melhor você ir agora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm better than him.",
+      "pt": "Estou melhor que ele.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It was very cold.",
+      "pt": "Estava muito frio.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You'd better not speak.",
+      "pt": "É melhor você não falar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Give it your best shot.",
+      "pt": "Faça o seu melhor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It was about time.",
+      "pt": "Já estava na hora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm feeling better.",
+      "pt": "Estou melhor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It was already very late.",
+      "pt": "Já estava muito tarde.",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-062": [
+    {
+      "en": "Was I wrong?",
+      "pt": "Eu estava errado?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Am I wrong?",
+      "pt": "Estou errado?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "What's the matter with it?",
+      "pt": "O que há de errado com ele?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What's the matter with it?",
+      "pt": "O que há de errado com ela?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I was wrong.",
+      "pt": "Eu estava errado.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Am I mistaken?",
+      "pt": "Estou errado?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What's wrong with you?",
+      "pt": "O que há de errado com você?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What's wrong with you?",
+      "pt": "O que tem de errado com você?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want to change that.",
+      "pt": "Eu quero trocar isso.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What is wrong with you?",
+      "pt": "O que há de errado com você?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What is wrong with you?",
+      "pt": "O que tem de errado com você?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It was a wrong number.",
+      "pt": "Era um número errado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What's wrong with it?",
+      "pt": "O que há de errado com isso?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I won't be long.",
+      "pt": "Eu não vou demorar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I wasn't wrong.",
+      "pt": "Eu não estava errado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm not mistaken.",
+      "pt": "Eu não estou errado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm not mistaken.",
+      "pt": "Não estou errado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm not wrong.",
+      "pt": "Eu não estou errado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I've been wrong.",
+      "pt": "Eu estava errado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You were wrong.",
+      "pt": "Você estava errado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You weren't wrong.",
+      "pt": "Você não estava errado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I won't take very long.",
+      "pt": "Eu não vou demorar muito.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I won't take very long.",
+      "pt": "Não vou demorar muito.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Sorry for the delay.",
+      "pt": "Desculpe a demora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You're on the wrong floor.",
+      "pt": "Você está no andar errado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What's wrong with these?",
+      "pt": "O que há de errado com eles?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "How very wrong he was.",
+      "pt": "Como ele estava errado!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm wrong.",
+      "pt": "Estou errado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I am wrong.",
+      "pt": "Eu estou errado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What's wrong with you people?",
+      "pt": "O que tem de errado com vocês?",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-063": [
+    {
+      "en": "Wait here till I come back.",
+      "pt": "Espere aqui até eu voltar.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "What will you have to drink?",
+      "pt": "O que você quer beber?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "What would you like to drink?",
+      "pt": "O que você quer beber?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can't eat any more.",
+      "pt": "Não posso comer mais.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Why don't we order pizza?",
+      "pt": "Por que não pedir pizza?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Please hold on.",
+      "pt": "Por favor, espere.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Can I eat this?",
+      "pt": "Posso comer isto?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Here or to go?",
+      "pt": "Para viagem ou para comer aqui?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Please wait here.",
+      "pt": "Por favor espere aqui.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Please wait here.",
+      "pt": "Espere aqui, por favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You have only to ask for it.",
+      "pt": "Você só tem que pedir.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Don't expect too much of me.",
+      "pt": "Não espere muito de mim.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'd better not eat that.",
+      "pt": "É melhor eu não comer isso.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can't drink any more.",
+      "pt": "Eu não posso mais beber.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't want to eat any more.",
+      "pt": "Não quero comer mais.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I have to eat, too.",
+      "pt": "Eu tenho que comer também.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "When can we eat?",
+      "pt": "Quando podemos comer?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Time for dinner.",
+      "pt": "É hora de comer.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What do you want to eat?",
+      "pt": "O que você quer comer?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What do you want to drink?",
+      "pt": "O que você quer beber?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What do you want to drink?",
+      "pt": "O que quer para beber?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm hungry!",
+      "pt": "Quero comer.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I am hungry.",
+      "pt": "Quero comer.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You don't have to eat it.",
+      "pt": "Você não tem que comer isso.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll eat here.",
+      "pt": "Eu vou comer aqui.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll eat it here.",
+      "pt": "Eu vou comer aqui.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll eat it here.",
+      "pt": "Vou comer aqui.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What'll you have to drink?",
+      "pt": "O que você quer beber?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I hope he'll wait for me.",
+      "pt": "Eu espero que ele me espere.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "May I eat this?",
+      "pt": "Posso comer isto?",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-064": [
+    {
+      "en": "This food is delicious.",
+      "pt": "Esta comida é deliciosa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This food is delicious.",
+      "pt": "Esta comida está deliciosa.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "The food is delicious.",
+      "pt": "A comida está deliciosa.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "This water is delicious.",
+      "pt": "Esta água está deliciosa.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "The pizza is delicious.",
+      "pt": "A pizza está deliciosa.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "What's the most delicious fruit in Japan?",
+      "pt": "Qual é a fruta mais deliciosa no Japão?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "The Italian food was delicious.",
+      "pt": "A comida italiana estava deliciosa.",
+      "score": 75,
+      "approved": false
+    }
+  ],
+  "pt-065": [
+    {
+      "en": "Thanks, that's all.",
+      "pt": "Obrigado, isso é tudo.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Money is not everything.",
+      "pt": "Dinheiro não é tudo.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "What is the price?",
+      "pt": "Qual é o preço?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Okay. Sorry.",
+      "pt": "Tudo bem. Desculpe-me.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Hi! How are you?",
+      "pt": "Olá! Tudo bem?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Everything is ready.",
+      "pt": "Está tudo pronto.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Does that include everything?",
+      "pt": "Isso inclui tudo?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "So far everything has been going well.",
+      "pt": "Até agora tudo bem.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This is all he has to do.",
+      "pt": "Isso é tudo o que ele tem de fazer.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Thank you very much for everything.",
+      "pt": "Muito obrigado por tudo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What do you want to buy for her?",
+      "pt": "O que você quer comprar para ela?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You have everything.",
+      "pt": "Você tem tudo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You have everything.",
+      "pt": "Vocês têm tudo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This is all I can do for you.",
+      "pt": "Isto é tudo o que posso fazer por você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This is all I can do for you.",
+      "pt": "Isto é tudo o que posso fazer por vocês.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can come at three.",
+      "pt": "Às três, tudo bem.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I must buy one.",
+      "pt": "Eu tenho que comprar um.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Hello, how are you?",
+      "pt": "Olá, tudo bem?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Everything is all right now.",
+      "pt": "Agora tudo está bem.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Would three o'clock be all right?",
+      "pt": "Tudo bem às três?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm game for it.",
+      "pt": "Por mim, tudo bem.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This is all I can do.",
+      "pt": "Isto é tudo que eu posso fazer.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This is all I can do.",
+      "pt": "Isto é tudo o que posso fazer.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's OK with me.",
+      "pt": "Está tudo bem para mim.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "That sounds good to me.",
+      "pt": "Por mim tudo bem.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "That's just fine with me.",
+      "pt": "Por mim tudo bem.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you have everything?",
+      "pt": "Você tem tudo?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Everything's all right now.",
+      "pt": "Agora tudo está bem.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Now everything's OK.",
+      "pt": "Agora tudo está bem.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Is that OK now?",
+      "pt": "Tudo bem agora?",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-066": [
+    {
+      "en": "Louder, please.",
+      "pt": "Mais alto, por favor.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Speak up!",
+      "pt": "Fale mais alto!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Speak up!",
+      "pt": "Fala mais alto!",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "You are tall, but he is still taller.",
+      "pt": "Você é alto, mas ele ainda é mais alto.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Count from one to ten.",
+      "pt": "Conta de um a dez.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "He is the tallest of the three.",
+      "pt": "Ele é o mais alto dos três.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I will go at 10.",
+      "pt": "Vou às dez.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I will go at 10.",
+      "pt": "Eu vou às dez.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The price is too high.",
+      "pt": "O preço é muito alto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's ten o'clock.",
+      "pt": "São dez horas.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's 7:50.",
+      "pt": "São dez para as oito.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "She talks very loud.",
+      "pt": "Ela fala muito alto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It is ten o'clock.",
+      "pt": "São dez horas.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Money talks.",
+      "pt": "O dinheiro fala mais alto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Speak louder, please.",
+      "pt": "Fala mais alto, por favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Speak louder, please.",
+      "pt": "Fale mais alto, por favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's already ten o'clock at night.",
+      "pt": "Já são dez horas da noite.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You must not speak so loudly here.",
+      "pt": "Você não pode falar muito alto aqui.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's ten to eight in the morning.",
+      "pt": "São dez para as oito da manhã.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Speak up, please.",
+      "pt": "Fale mais alto, por favor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Please speak louder.",
+      "pt": "Por favor, fale mais alto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Eight plus two is ten.",
+      "pt": "Oito mais dois é dez.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You're ten minutes late.",
+      "pt": "Você está dez minutos atrasado.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can only give you ten minutes.",
+      "pt": "Eu só lhe posso dar dez minutos.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Is it louder on the left or the right?",
+      "pt": "É mais alto na esquerda ou na direita?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The bus arrived ten minutes behind time.",
+      "pt": "O ônibus chegou dez minutos atrasado.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "The bus leaves every ten minutes.",
+      "pt": "O ônibus sai de dez em dez minutos.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "The train was ten minutes behind time.",
+      "pt": "O trem estava dez minutos atrasado.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "I arrived at the station ten minutes late.",
+      "pt": "Eu cheguei à estação dez minutos atrasado.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "I usually go to bed before ten.",
+      "pt": "Normalmente vou para a cama antes das dez.",
+      "score": 80,
+      "approved": false
+    }
+  ],
+  "pt-067": [
+    {
+      "en": "How big?",
+      "pt": "Grande quanto?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It was a very big room.",
+      "pt": "Era uma sala muito grande.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "The store was not a big one, was it?",
+      "pt": "A loja não era grande, não é?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This room is not very large.",
+      "pt": "Este quarto não é muito grande.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This room is not very large.",
+      "pt": "Esta sala não é muito grande.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "This fish is big.",
+      "pt": "Este peixe é grande.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This fish is big.",
+      "pt": "Esse peixe é grande.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This fish is big.",
+      "pt": "Esse peixe está grande.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It is a great pleasure to be here.",
+      "pt": "É um grande prazer estar aqui.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "That room is not very large.",
+      "pt": "Esse quarto não é muito grande.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It'll be a big day.",
+      "pt": "Será um grande dia.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you want this shirt?",
+      "pt": "Você quer esta camisa?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What a big number!",
+      "pt": "Que número grande!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The market is big.",
+      "pt": "O mercado é grande.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This store isn't very big.",
+      "pt": "Esta loja não é muito grande.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want that shirt too.",
+      "pt": "Eu também quero essa camisa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The city is big.",
+      "pt": "A cidade é grande.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Your room is big.",
+      "pt": "O seu quarto é grande.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You're a big help.",
+      "pt": "Você é uma grande ajuda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Your room is very big.",
+      "pt": "O seu quarto é muito grande.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "That's a big help.",
+      "pt": "Isso é uma grande ajuda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "That's a big help.",
+      "pt": "Essa é uma grande ajuda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's a big world.",
+      "pt": "É um mundo grande.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This is a big help.",
+      "pt": "Isto é uma grande ajuda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "When's the big day?",
+      "pt": "Quando é o grande dia?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You've been quite helpful.",
+      "pt": "Você foi de grande ajuda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This is my best shirt.",
+      "pt": "Esta é a minha melhor camisa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You're a great friend!",
+      "pt": "Você é um grande amigo!",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This room is very large.",
+      "pt": "Essa sala é bem grande.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You were very helpful.",
+      "pt": "Você foi de grande ajuda.",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-068": [
+    {
+      "en": "I'll give you a present.",
+      "pt": "Eu vou te dar um presente.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Thank you for the present.",
+      "pt": "Obrigado pelo presente.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "You're the only one who can do this.",
+      "pt": "Você é o único que pode fazer isso.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Thank you for the gift.",
+      "pt": "Obrigado pelo presente.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Thanks for the gift.",
+      "pt": "Obrigado pelo presente.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Thanks for your gift.",
+      "pt": "Obrigado pelo presente.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "That was not the only problem.",
+      "pt": "Esse não era o único problema.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I have a gift for you.",
+      "pt": "Eu tenho um presente para você.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I have a gift for you.",
+      "pt": "Tenho um presente para você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's the only one in the world.",
+      "pt": "É o único no mundo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "That wasn't the only problem.",
+      "pt": "Esse não era o único problema.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This gift is for my friend.",
+      "pt": "Esse presente é para o meu amigo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm not the only one who wants to go.",
+      "pt": "Não sou o único que quer ir.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm the only one here who can do that.",
+      "pt": "Eu sou o único aqui que pode fazer isso.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You're the only friend I have.",
+      "pt": "Você é o meu único amigo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's the only one on your right.",
+      "pt": "É o único que estar a sua direita.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "She didn't like the present.",
+      "pt": "Ela não gostou do presente.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm glad you like my present.",
+      "pt": "Que bom que gostou do meu presente.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You're the only one for me now.",
+      "pt": "Você é o único para mim agora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The only one who has a problem is you.",
+      "pt": "O único que tem um problema é você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want to buy a gift for them.",
+      "pt": "Eu quero comprar um presente para eles.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want to buy a gift for them.",
+      "pt": "Eu quero comprar um presente para elas.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want to buy a gift for them.",
+      "pt": "Eu quero lhes comprar um presente.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You're the only friend I have.",
+      "pt": "Você é o único amigo que eu tenho.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I forgot to buy you a present.",
+      "pt": "Esqueci de comprar um presente para você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I forgot to buy a present.",
+      "pt": "Esqueci de comprar um presente.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Wine is his only friend.",
+      "pt": "Seu único amigo é o vinho.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I forgot to buy a gift.",
+      "pt": "Esqueci de comprar um presente.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I need money to buy Tom a present.",
+      "pt": "Preciso de dinheiro para comprar um presente para Tom.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "I might not be at tonight's party.",
+      "pt": "Eu posso não estar presente na festa de hoje à noite.",
+      "score": 80,
+      "approved": false
+    }
+  ],
+  "pt-069": [
+    {
+      "en": "Where is the bathroom?",
+      "pt": "Onde fica o banheiro?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Can I help you?",
+      "pt": "Posso lhe ajudar?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Can I help you?",
+      "pt": "Posso te ajudar?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Where's the restroom?",
+      "pt": "Onde fica o banheiro?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Where's the toilet?",
+      "pt": "Onde fica o banheiro?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Keep the change!",
+      "pt": "Fica com o troco!",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Where is your room?",
+      "pt": "Onde fica o seu quarto?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Where is Room 105?",
+      "pt": "Onde fica a sala 105?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Could I help you?",
+      "pt": "Posso te ajudar?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Can I help?",
+      "pt": "Posso ajudar?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Where is the museum?",
+      "pt": "Onde fica o museu?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Where's the museum?",
+      "pt": "Onde fica o museu?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Where's the airport?",
+      "pt": "Onde fica o aeroporto?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's there to the left.",
+      "pt": "Fica ali à esquerda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Where is the restroom?",
+      "pt": "Onde fica o banheiro?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Can you help me?",
+      "pt": "Você pode me ajudar?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "How can I help you?",
+      "pt": "Em que posso lhe ajudar?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "May I help you?",
+      "pt": "Posso te ajudar?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Since you're here, you can help me.",
+      "pt": "Já que está aqui, você pode me ajudar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What can I help you with?",
+      "pt": "Em que posso lhe ajudar?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can't help you.",
+      "pt": "Não posso te ajudar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I can't help you.",
+      "pt": "Não posso lhe ajudar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You want to help me.",
+      "pt": "Você quer me ajudar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I will help you.",
+      "pt": "Eu vou ajudar vocês.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll help you.",
+      "pt": "Eu vou ajudar vocês.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm here to help.",
+      "pt": "Eu estou aqui para ajudar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm here to help.",
+      "pt": "Estou aqui para ajudar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "That shirt looks good on you.",
+      "pt": "Essa camisa fica bem em você.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What can I do to help you?",
+      "pt": "O que posso fazer para te ajudar?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "What can I do for you?",
+      "pt": "O que posso fazer para te ajudar?",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-072": [
+    {
+      "en": "This egg is fresh.",
+      "pt": "Este ovo está fresco.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "It's cool today.",
+      "pt": "Está fresco hoje.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "The bread is fresh.",
+      "pt": "O pão é fresco.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Is this bread fresh?",
+      "pt": "Esse pão é fresco?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "The product is good.",
+      "pt": "O produto é bom.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I was able to buy fresh fish in the market.",
+      "pt": "Consegui comprar peixe fresco no mercado.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "It is cool after the rain.",
+      "pt": "Fica fresco após a chuva.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Coffee is Brazil's main product.",
+      "pt": "O café é o principal produto brasileiro.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "I have a much fresher piece of bread than you.",
+      "pt": "Eu tenho um pedaço de pão muito mais fresco do que você.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Was there fresh bread in the box?",
+      "pt": "Tem pão fresco na caixa?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "There is an ample market for this product.",
+      "pt": "Há um mercado amplo para este produto.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "It's cool after the rain.",
+      "pt": "Fica fresco após a chuva.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "The fish I bought from the market is fresh.",
+      "pt": "O peixe que eu comprei no mercado está fresco.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "I got here Monday night.",
+      "pt": "Eu cheguei aqui segunda-feira à noite.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Where were you at 2:30 Monday afternoon?",
+      "pt": "Onde você estava às 2:30 da tarde de segunda-feira?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "I hope to be back by Monday.",
+      "pt": "Espero voltar na segunda-feira.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "I can't help you until Monday.",
+      "pt": "Eu não posso te ajudar até segunda-feira.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Where were you last Monday afternoon?",
+      "pt": "Onde você estava na segunda-feira à tarde?",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "I may stay here until Monday.",
+      "pt": "Eu posso ficar aqui até segunda-feira.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "I may stay here until Monday.",
+      "pt": "Posso ficar aqui até segunda-feira.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "I'm doing my best to get everything done by Monday.",
+      "pt": "Estou dando o meu melhor para ter tudo pronto na segunda-feira.",
+      "score": 71,
+      "approved": false
+    }
+  ],
+  "pt-073": [
+    {
+      "en": "Is that black bag yours?",
+      "pt": "Essa bolsa preta é sua?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I want that bag.",
+      "pt": "Eu quero aquela bolsa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want that bag.",
+      "pt": "Quero esta bolsa.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "What do you have in your bag?",
+      "pt": "O que você tem na bolsa?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "You look different today.",
+      "pt": "Você está diferente hoje.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Your purse is open.",
+      "pt": "Sua bolsa está aberta.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I expect the worst.",
+      "pt": "Espero o pior.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He wants to be different.",
+      "pt": "Ele quer ser diferente.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I just want to be different.",
+      "pt": "Eu só quero ser diferente.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't want to be different.",
+      "pt": "Eu não quero ser diferente.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't want to be different.",
+      "pt": "Não quero ser diferente.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Everything's different.",
+      "pt": "Está tudo diferente.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm different.",
+      "pt": "Estou diferente.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Where's Mary's purse?",
+      "pt": "Onde está a bolsa de Maria?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I need a bag.",
+      "pt": "Preciso de uma bolsa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want this bag.",
+      "pt": "Eu quero esta bolsa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want this bag.",
+      "pt": "Quero esta bolsa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "There's another one in my bag.",
+      "pt": "Há mais um em minha bolsa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's worse than before.",
+      "pt": "Está pior do que antes.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Is it worse than before?",
+      "pt": "Está pior do que antes?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This is worse than everything else.",
+      "pt": "Isso é pior que tudo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "That black bag is yours?",
+      "pt": "Essa bolsa preta é sua?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It's even worse than it was before.",
+      "pt": "Está ainda pior do que antes.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "It was worse today.",
+      "pt": "Foi pior hoje.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want my purse.",
+      "pt": "Quero minha bolsa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want my bag.",
+      "pt": "Quero minha bolsa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Please give me my bag.",
+      "pt": "Por favor, me dê minha bolsa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Please give me my purse.",
+      "pt": "Por favor, me dê minha bolsa.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This is the worst hotel in town.",
+      "pt": "Este é o pior hotel da cidade.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "There is no money in my bag.",
+      "pt": "Não há dinheiro na minha bolsa.",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-074": [
+    {
+      "en": "Green suits you.",
+      "pt": "Você fica bem de verde.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Green suits you.",
+      "pt": "O verde fica-te bem.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Green suits you.",
+      "pt": "O verde fica-vos bem.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You are very attractive in blue.",
+      "pt": "Você fica muito bem de azul.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "What fruit is green?",
+      "pt": "Que fruta é verde?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I prefer the black one.",
+      "pt": "Eu prefiro o preto.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "The table is green.",
+      "pt": "A mesa é verde.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Do you have green?",
+      "pt": "Tem verde?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Red is better.",
+      "pt": "O vermelho é o melhor.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This is not yellow; it's green.",
+      "pt": "Isso não é amarelo; é verde.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like blue.",
+      "pt": "Eu gosto de azul.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like blue.",
+      "pt": "Gosto de azul.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The water was blue.",
+      "pt": "A água era azul.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like the colour yellow.",
+      "pt": "Eu gosto de amarelo.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Blue suits you well.",
+      "pt": "Você fica bem de azul.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This is a green fish.",
+      "pt": "Isto é um peixe verde.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The fruit is yellow.",
+      "pt": "A fruta é amarela.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Black looks good on you.",
+      "pt": "Você fica bem de preto.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want a green one.",
+      "pt": "Eu quero um verde.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I want a green one.",
+      "pt": "Eu quero uma verde.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I like the blue.",
+      "pt": "Eu gosto do azul.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The water is green.",
+      "pt": "A água é verde.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You're very attractive in blue.",
+      "pt": "Você fica muito bem de azul.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The water is blue.",
+      "pt": "A água é azul.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Mine is blue with red.",
+      "pt": "O meu é azul com vermelho.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I don't like red.",
+      "pt": "Eu não gosto de vermelho.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He was blue from the cold.",
+      "pt": "Ele estava azul de frio.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you have this shirt in black?",
+      "pt": "Você tem essa camisa em preto?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Maybe the red one? It is cheaper.",
+      "pt": "Talvez o vermelho? É mais barato.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The water was blue.",
+      "pt": "A água estava azul.",
+      "score": 100,
+      "approved": false
+    }
+  ],
+  "pt-075": [
+    {
+      "en": "I want a discount.",
+      "pt": "Eu quero um desconto.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Do you want a receipt?",
+      "pt": "Você quer um recibo?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Do you want a receipt?",
+      "pt": "Quer um recibo?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "How much was the discount?",
+      "pt": "De quanto foi o desconto?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I need a receipt.",
+      "pt": "Eu preciso de um recibo.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Is there a discount?",
+      "pt": "Tem desconto?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "May I see your claim tags?",
+      "pt": "Você pode me mostrar seu recibo?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The discount is included in the price.",
+      "pt": "O desconto está incluído no preço.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I give you five minutes to solve this problem.",
+      "pt": "Eu te dou cinco minutos para resolver este problema.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "I saw the receipt on the kitchen table.",
+      "pt": "Eu vi o recibo na mesa da cozinha.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "I also teach Brazilian Portuguese classes.",
+      "pt": "Eu também dou aulas de português brasileiro.",
+      "score": 75,
+      "approved": false
+    }
+  ],
+  "pt-076": [
+    {
+      "en": "I'll give it back.",
+      "pt": "Eu vou devolver isso.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll give it back.",
+      "pt": "Vou devolver isso.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "The milk is sour.",
+      "pt": "O leite está azedo.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Can I still return this?",
+      "pt": "Ainda posso devolver isto?",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I've got to remember to return this money to him.",
+      "pt": "Eu tenho que me lembrar de devolver o dinheiro para ele.",
+      "score": 75,
+      "approved": true
+    },
+    {
+      "en": "She was ready to give him back all his money.",
+      "pt": "Ela estava pronta em devolver seu dinheiro a ele.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Could you please give me back my key?",
+      "pt": "Poderia devolver a minha chave, por favor?",
+      "score": 75,
+      "approved": false
+    }
+  ],
+  "pt-077": [
+    {
+      "en": "He was the last person to arrive.",
+      "pt": "Ele foi o último a chegar.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "It's a quarter to three.",
+      "pt": "São quinze para as três.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "It's a quarter till two.",
+      "pt": "São quinze para as duas.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "The last one is the best.",
+      "pt": "O último é o melhor.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "It's been a pleasure doing business with you.",
+      "pt": "Foi um prazer negociar com você.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I got accepted.",
+      "pt": "Eu fui aceito.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I will only accept if you pay on time.",
+      "pt": "Só aceito se você pagar na hora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I was the last one out.",
+      "pt": "Eu fui o último a sair.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "This is our last day here.",
+      "pt": "Este é o nosso último dia aqui.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "The bus leaves every fifteen minutes.",
+      "pt": "O ônibus sai de quinze em quinze minutos.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "3 multiplied by 5 is 15.",
+      "pt": "Três vezes cinco é igual a quinze.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "Get up fifteen minutes earlier in the morning.",
+      "pt": "Acorde quinze minutos mais cedo de manhã.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "He went to the store at the last minute, just before it closed.",
+      "pt": "Ele foi para a loja no último minuto, antes que fechasse.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "He went to the store at the last minute, just before it closed.",
+      "pt": "Ele foi à loja no último minuto, antes de fechar.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "Today is our last day of school.",
+      "pt": "Hoje é nosso último dia de aula.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "Today is our last day of school.",
+      "pt": "Hoje é o nosso último dia de aula.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "I'll go at three, or rather at a quarter past three.",
+      "pt": "Irei às três, ou melhor, às três e quinze.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "Tom showed up 15 minutes late.",
+      "pt": "Tom chegou quinze minutos atrasado.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "I don't like to wait until the last minute to do something.",
+      "pt": "Eu não gosto de esperar até o último minuto para fazer algo.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "I got here less than fifteen minutes ago.",
+      "pt": "Eu cheguei aqui há menos de quinze minutos.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "It's a quarter past nine.",
+      "pt": "São nove horas e quinze minutos.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "It looks like it's quarter past ten now.",
+      "pt": "Agora devem ser umas dez e quinze.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "He always wants to have the last word.",
+      "pt": "Ele quer sempre ser o último a falar.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "He always wants to be the last to speak.",
+      "pt": "Ele quer sempre ser o último a falar.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Tom was the last one to arrive this morning.",
+      "pt": "Tom foi o último a chegar esta manhã.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Today is the last day of January.",
+      "pt": "Hoje é o último dia de janeiro.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "He leaves everything to the last minute.",
+      "pt": "Ele deixa tudo para o ultimo minuto.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Today is the last day of school.",
+      "pt": "Hoje é o último dia de aula.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Today is the last day of the year.",
+      "pt": "Hoje é o último dia do ano.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Today was my last day of school.",
+      "pt": "Hoje foi o meu último dia de aula.",
+      "score": 75,
+      "approved": false
+    }
+  ],
+  "pt-078": [
+    {
+      "en": "Turn to the right.",
+      "pt": "Vire à direita.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Turn to the left.",
+      "pt": "Vire à esquerda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I took a walk.",
+      "pt": "Fui a pé.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I will go on foot.",
+      "pt": "Eu vou a pé.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Is it possible to go there walking?",
+      "pt": "Pode-se ir a pé?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Turn left.",
+      "pt": "Vire à esquerda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Turn right.",
+      "pt": "Vire à direita.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I was going on foot.",
+      "pt": "Fui a pé.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Turn to the left!",
+      "pt": "Vire à esquerda!",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "I went on foot.",
+      "pt": "Fui a pé.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm standing.",
+      "pt": "Eu estou de pé.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Turn around slowly.",
+      "pt": "Vire-se devagar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I walked.",
+      "pt": "Fui a pé.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I went.",
+      "pt": "Fui a pé.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I stood.",
+      "pt": "Eu estava em pé.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'm still up.",
+      "pt": "Eu ainda estou de pé.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "He's now up.",
+      "pt": "Ele está de pé agora.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Can you stand up?",
+      "pt": "Pode ficar de pé?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Please turn right.",
+      "pt": "Por favor, vire à direita.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Take the next right.",
+      "pt": "Vire à próxima direita.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Take the next left.",
+      "pt": "Vire à próxima esquerda.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Please turn left at the first corner.",
+      "pt": "Por favor vire à esquerda na próxima curva.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "Please turn right at the next intersection.",
+      "pt": "Por favor, vire à direita no próximo cruzamento.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "I can walk to school in 10 minutes.",
+      "pt": "Posso ir à escola a pé em 10 minutos.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "The city is at the foot of the mountain.",
+      "pt": "A cidade fica no pé da montanha.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Turn left at the next corner.",
+      "pt": "Vire à esquerda na próxima esquina.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Turn right at the next corner.",
+      "pt": "Vire à direita na próxima esquina.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "It is a five-minute walk to the library.",
+      "pt": "São cinco minutos a pé até a biblioteca.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "She left me standing there for two hours.",
+      "pt": "Ela me deixou lá de pé por duas horas.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "Turn right at the next intersection.",
+      "pt": "Vire à direita no próximo cruzamento.",
+      "score": 75,
+      "approved": false
+    }
+  ],
+  "pt-079": [
+    {
+      "en": "Any time.",
+      "pt": "A qualquer hora.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Anybody can do that.",
+      "pt": "Qualquer um pode fazer isso.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "Anybody can do this.",
+      "pt": "Qualquer um pode fazer isso.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Not choosing is choosing already.",
+      "pt": "Não escolher já é escolher.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You have to pick one.",
+      "pt": "Você tem de escolher um.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You have to pick one.",
+      "pt": "Você tem que escolher um.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You have to pick one.",
+      "pt": "Você tem que escolher um.",
+      "score": 100,
+      "approved": true
+    },
+    {
+      "en": "You have to pick one.",
+      "pt": "Você tem que escolher uma.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You have to choose one.",
+      "pt": "Você tem de escolher um.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You have to choose one.",
+      "pt": "Você tem que escolher um.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I will choose one.",
+      "pt": "Eu vou escolher um.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I chose the wine.",
+      "pt": "Eu escolhi o vinho.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Why do I have to choose?",
+      "pt": "Por que tenho que escolher?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Why do I have to choose?",
+      "pt": "Por que tenho de escolher?",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I'll choose one.",
+      "pt": "Eu vou escolher um.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You may choose any of them.",
+      "pt": "Você pode escolher qualquer um.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Don't make any noise.",
+      "pt": "Não faça qualquer barulho.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "You can't choose your parents.",
+      "pt": "Você não pode escolher seus pais.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "I wasn't the one who chose this wine.",
+      "pt": "Não fui eu que escolhi este vinho.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Anyone can help.",
+      "pt": "Qualquer um pode ajudar.",
+      "score": 100,
+      "approved": false
+    },
+    {
+      "en": "Your friend can come any moment.",
+      "pt": "Seu amigo pode chegar a qualquer momento.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "Tom can do that without any help.",
+      "pt": "Tom pode fazer isso sem qualquer ajuda.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "We did it all without any help.",
+      "pt": "Fizemos tudo sem qualquer ajuda.",
+      "score": 80,
+      "approved": false
+    },
+    {
+      "en": "In doing anything, do your best.",
+      "pt": "Ao fazer qualquer coisa, faça o seu melhor.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "You may choose whichever you want.",
+      "pt": "Você pode escolher qualquer um que quiser.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "You can have either of these, but not both.",
+      "pt": "Você pode ter qualquer um dos dois, mas não ambos.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "You may choose any of them.",
+      "pt": "Você pode escolher qualquer um deles.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "You may choose any of them.",
+      "pt": "Você pode escolher qualquer uma delas.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "You can call me at any time you like.",
+      "pt": "Você pode me ligar a qualquer hora.",
+      "score": 75,
+      "approved": false
+    },
+    {
+      "en": "I have to choose between these two.",
+      "pt": "Tenho de escolher entre os dois.",
+      "score": 75,
+      "approved": false
+    }
+  ]
+}

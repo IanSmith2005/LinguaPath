@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pt-090-ex-001",
+    "type": "typing",
+    "levelId": "pt-090",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"What time did you arrive there?\"",
+    "acceptedAnswers": [
+      "A que horas você chegou lá?",
+      "a que horas você chegou lá?",
+      "A que horas você chegou lá",
+      "a que horas você chegou lá"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-090-ex-002",
+    "type": "typing",
+    "levelId": "pt-090",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I have to leave now.\"",
+    "acceptedAnswers": [
+      "Tenho que ir agora.",
+      "tenho que ir agora.",
+      "Tenho que ir agora",
+      "tenho que ir agora"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-090-ex-003",
+    "type": "typing",
+    "levelId": "pt-090",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Why were you late?\"",
+    "acceptedAnswers": [
+      "Por que você chegou atrasado?",
+      "por que você chegou atrasado?",
+      "Por que você chegou atrasado",
+      "por que você chegou atrasado"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-090-ex-004",
+    "type": "typing",
+    "levelId": "pt-090",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Why did you come early?\"",
+    "acceptedAnswers": [
+      "Por que você chegou cedo?",
+      "por que você chegou cedo?",
+      "Por que você chegou cedo",
+      "por que você chegou cedo"
+    ],
+    "hint": ""
+  }
+]

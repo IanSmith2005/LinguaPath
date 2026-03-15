@@ -21,6 +21,8 @@ export function RoadmapPage() {
   const [openChapterId, setOpenChapterId] = useState<string | null>(null)
   // Which chapter is highlighted on the globe
   const [activeChapterId, setActiveChapterId] = useState<string | null>(null)
+  // Globe zoom — lifted so sidebar can drive it
+  const [globeZoom, setGlobeZoom] = useState<'world' | 'region' | 'country'>('world')
   // Passport modal
   const [passportOpen, setPassportOpen] = useState(false)
   // Dev mode: unlock all levels
@@ -83,6 +85,58 @@ export function RoadmapPage() {
         onOpenPassport={() => setPassportOpen(true)}
       />
 
+      {/* ── Continue banner ── */}
+      {!isLoading && (() => {
+        const COLOR_MAP: Record<string, string> = {
+          'bg-green-500': '#22c55e', 'bg-blue-500': '#3b82f6', 'bg-teal-500': '#14b8a6',
+          'bg-orange-500': '#f97316', 'bg-purple-500': '#a855f7', 'bg-pink-500': '#ec4899',
+          'bg-yellow-500': '#eab308', 'bg-red-500': '#ef4444', 'bg-indigo-500': '#6366f1',
+          'bg-cyan-500': '#06b6d4',
+        }
+        const activeNode = chapterNodes.find((n) => n.state === 'available') ?? chapterNodes.find((n) => n.state !== 'locked')
+        if (!activeNode) return null
+        const nextLevel = activeNode.levels.find((l) => l.state !== 'completed') ?? activeNode.levels[0]
+        if (!nextLevel) return null
+        const accent = COLOR_MAP[nextLevel.level.colorClass] ?? '#9c7a55'
+        return (
+          <div
+            className="shrink-0 flex items-center justify-between px-4 border-b"
+            style={{
+              background: `linear-gradient(to right, ${accent}18, ${accent}08)`,
+              borderColor: `${accent}40`,
+              borderLeft: `3px solid ${accent}`,
+              minHeight: 34,
+            }}
+          >
+            <div className="flex items-center gap-2 min-w-0 py-1">
+              <span className="text-[11px] font-medium truncate" style={{ color: '#5a3e28' }}>
+                <span className="font-bold" style={{ color: accent }}>{nextLevel.level.title}</span>
+                <span className="text-[#9c7a55]"> · {activeNode.chapter.title}</span>
+              </span>
+            </div>
+            <button
+              onClick={async () => {
+                if (!languageConfig) return
+                const exercises = await languageConfig.getExercisesForLevel(nextLevel.level.id)
+                if (exercises.length === 0) return
+                const completedIds = new Set(
+                  langProgress?.levels[nextLevel.level.id]?.exerciseResults.map((r) => r.exerciseId) ?? []
+                )
+                const first = exercises.find((ex) => !completedIds.has(ex.id)) ?? exercises[0]
+                navigate(`/learn/${langCode}/level/${nextLevel.level.id}/exercise/${first.id}`)
+              }}
+              className="shrink-0 ml-3 flex items-center gap-1 px-2.5 py-1 rounded-md text-[11px] font-bold transition-opacity hover:opacity-80"
+              style={{ background: accent, color: '#fff' }}
+            >
+              <svg className="w-3 h-3" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+              Continue
+            </button>
+          </div>
+        )
+      })()}
+
       {/* Loading */}
       {isLoading && (
         <div className="flex-1 flex items-center justify-center">
@@ -106,10 +160,13 @@ export function RoadmapPage() {
               activeChapterId={activeChapterId}
               openChapterId={openChapterId}
               onChapterOpen={setOpenChapterId}
-              onChapterSelect={(id) => setActiveChapterId(id)}
-              onLessonClick={(levelId) => {
+              onChapterSelect={(id) => {
+                setActiveChapterId(id)
+                setGlobeZoom('country')
+              }}
+              onLessonClick={async (levelId) => {
                 if (!languageConfig) return
-                const exercises = languageConfig.getExercisesForLevel(levelId)
+                const exercises = await languageConfig.getExercisesForLevel(levelId)
                 if (exercises.length === 0) return
                 const completedIds = new Set(
                   langProgress?.levels[levelId]?.exerciseResults.map((r) => r.exerciseId) ?? []
@@ -129,6 +186,8 @@ export function RoadmapPage() {
                 setActiveChapterId(id)
                 setOpenChapterId(id)
               }}
+              zoomLevel={globeZoom}
+              onZoomChange={setGlobeZoom}
             />
             {/* Dev mode toggle */}
             <button

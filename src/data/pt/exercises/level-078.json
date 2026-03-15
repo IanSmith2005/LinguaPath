@@ -1,0 +1,171 @@
+[
+  {
+    "id": "pt-078-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-078",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'perto' mean?",
+    "options": [
+      "far",
+      "near",
+      "straight",
+      "opposite"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Perto' = near."
+  },
+  {
+    "id": "pt-078-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-078",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'longe' mean?",
+    "options": [
+      "near",
+      "close",
+      "far",
+      "around"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Longe' = far."
+  },
+  {
+    "id": "pt-078-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-078",
+    "order": 3,
+    "points": 10,
+    "prompt": "'Direita' means?",
+    "options": [
+      "left",
+      "straight",
+      "right",
+      "back"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Direita' = right."
+  },
+  {
+    "id": "pt-078-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-078",
+    "order": 4,
+    "points": 10,
+    "prompt": "'Esquerda' means?",
+    "options": [
+      "right",
+      "left",
+      "straight",
+      "forward"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Esquerda' = left."
+  },
+  {
+    "id": "pt-078-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-078",
+    "order": 5,
+    "points": 10,
+    "prompt": "A passerby says 'Está perto — só dois minutos a pé.' Is the destination close or far?",
+    "options": [
+      "Far — take a taxi",
+      "Close — just two minutes on foot",
+      "Upstairs — take the lift",
+      "Across the river"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Perto' = near. 'Dois minutos a pé' = two minutes on foot."
+  },
+  {
+    "id": "pt-078-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-078",
+    "order": 6,
+    "points": 10,
+    "prompt": "The sign says 'Vire à direita.' Which way do you go?",
+    "options": [
+      "Left",
+      "Straight ahead",
+      "Right",
+      "Back"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Direita' = right."
+  },
+  {
+    "id": "pt-078-ex-007",
+    "type": "typing",
+    "levelId": "pt-078",
+    "order": 7,
+    "points": 15,
+    "prompt": "Ask 'Is the market far from here?'",
+    "acceptedAnswers": [
+      "A feira está longe daqui?",
+      "a feira está longe daqui?",
+      "O mercado está longe?",
+      "o mercado está longe?",
+      "É longe daqui?",
+      "é longe daqui?"
+    ],
+    "hint": "Longe = far. Daqui = from here."
+  },
+  {
+    "id": "pt-078-ex-008",
+    "type": "typing",
+    "levelId": "pt-078",
+    "order": 8,
+    "points": 15,
+    "prompt": "Say 'Turn left.'",
+    "acceptedAnswers": [
+      "Vire à esquerda.",
+      "vire à esquerda.",
+      "Vire a esquerda.",
+      "vire a esquerda."
+    ],
+    "hint": "Vire = turn. À esquerda = to the left."
+  },
+  {
+    "id": "pt-078-ex-009",
+    "type": "typing",
+    "levelId": "pt-078",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'A loja fica ___.' — the shop is nearby.",
+    "acceptedAnswers": [
+      "perto",
+      "Perto"
+    ],
+    "hint": "Perto = nearby / near."
+  },
+  {
+    "id": "pt-078-ex-010",
+    "type": "typing",
+    "levelId": "pt-078",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Vire à ___.' — turn right.",
+    "acceptedAnswers": [
+      "direita",
+      "Direita"
+    ],
+    "hint": "Direita = right."
+  },
+  {
+    "id": "pt-078-ex-011",
+    "type": "typing",
+    "levelId": "pt-078",
+    "order": 11,
+    "points": 15,
+    "prompt": "Ask if the market is near and confirm you turn right to get there.",
+    "acceptedAnswers": [
+      "A feira está perto? Viro à direita?",
+      "a feira está perto? viro à direita?",
+      "É longe? Viro à direita para chegar?",
+      "é longe? viro à direita para chegar?"
+    ],
+    "hint": "Perto = near. Viro à direita = I turn right."
+  }
+]

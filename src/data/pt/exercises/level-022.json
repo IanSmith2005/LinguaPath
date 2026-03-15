@@ -156,5 +156,20 @@
       "Qual e a senha do wifi?",
       "qual e a senha do wifi?"
     ]
+  },
+  {
+    "id": "pt-022-ex-013",
+    "type": "typing",
+    "levelId": "pt-022",
+    "order": 13,
+    "points": 15,
+    "prompt": "Ask for your room key and say you have a reservation for one night.",
+    "acceptedAnswers": [
+      "A chave do quarto, por favor. Tenho uma reserva para uma noite.",
+      "a chave do quarto, por favor. tenho uma reserva para uma noite.",
+      "Tenho uma reserva para uma noite. A chave, por favor.",
+      "tenho uma reserva para uma noite. a chave, por favor."
+    ],
+    "hint": "Chave = key. Reserva = reservation. Uma noite = one night."
   }
 ]

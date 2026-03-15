@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt-100-ex-001",
+    "type": "typing",
+    "levelId": "pt-100",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"The towel is in the bathroom.\"",
+    "acceptedAnswers": [
+      "A toalha está no banheiro.",
+      "a toalha está no banheiro.",
+      "A toalha está no banheiro",
+      "a toalha está no banheiro"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-100-ex-002",
+    "type": "typing",
+    "levelId": "pt-100",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"They have only one blanket.\"",
+    "acceptedAnswers": [
+      "Eles só têm um cobertor.",
+      "eles só têm um cobertor.",
+      "Eles só têm um cobertor",
+      "eles só têm um cobertor"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-100-ex-003",
+    "type": "typing",
+    "levelId": "pt-100",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I only have one blanket.\"",
+    "acceptedAnswers": [
+      "Eu só tenho um cobertor.",
+      "eu só tenho um cobertor.",
+      "Eu só tenho um cobertor",
+      "eu só tenho um cobertor"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-100-ex-004",
+    "type": "typing",
+    "levelId": "pt-100",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I need a blanket.\"",
+    "acceptedAnswers": [
+      "Eu preciso de um cobertor.",
+      "eu preciso de um cobertor.",
+      "Eu preciso de um cobertor",
+      "eu preciso de um cobertor"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-100-ex-005",
+    "type": "typing",
+    "levelId": "pt-100",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"There's only one pillow.\"",
+    "acceptedAnswers": [
+      "Só tem um travesseiro.",
+      "só tem um travesseiro.",
+      "Só tem um travesseiro",
+      "só tem um travesseiro"
+    ],
+    "hint": ""
+  }
+]

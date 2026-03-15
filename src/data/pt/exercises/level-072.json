@@ -1,0 +1,171 @@
+[
+  {
+    "id": "pt-072-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-072",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'feira' mean?",
+    "options": [
+      "shop",
+      "fair / market",
+      "stall",
+      "price"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Feira' = market or fair."
+  },
+  {
+    "id": "pt-072-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-072",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'vendedor' mean?",
+    "options": [
+      "customer",
+      "buyer",
+      "vendor / seller",
+      "cashier"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Vendedor' = vendor or seller."
+  },
+  {
+    "id": "pt-072-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-072",
+    "order": 3,
+    "points": 10,
+    "prompt": "'Produto' means?",
+    "options": [
+      "price",
+      "product",
+      "size",
+      "label"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Produto' = product."
+  },
+  {
+    "id": "pt-072-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-072",
+    "order": 4,
+    "points": 10,
+    "prompt": "'Fresco' means?",
+    "options": [
+      "frozen",
+      "old",
+      "fresh",
+      "expensive"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Fresco' = fresh."
+  },
+  {
+    "id": "pt-072-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-072",
+    "order": 5,
+    "points": 10,
+    "prompt": "You're at Amsterdam's famous flower market. The person selling flowers is called a...?",
+    "options": [
+      "cliente",
+      "comprador",
+      "vendedor",
+      "pagador"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Vendedor' = vendor / seller."
+  },
+  {
+    "id": "pt-072-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-072",
+    "order": 6,
+    "points": 10,
+    "prompt": "A sign reads 'Frutas frescas hoje!' What is being sold?",
+    "options": [
+      "Fresh vegetables today",
+      "Fresh fruits today",
+      "Cheap products today",
+      "New arrivals today"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Frutas frescas' = fresh fruits. 'Hoje' = today."
+  },
+  {
+    "id": "pt-072-ex-007",
+    "type": "typing",
+    "levelId": "pt-072",
+    "order": 7,
+    "points": 15,
+    "prompt": "Ask the vendor 'Is this fresh?'",
+    "acceptedAnswers": [
+      "Isto é fresco?",
+      "isto é fresco?",
+      "Isso é fresco?",
+      "isso é fresco?",
+      "É fresco?",
+      "é fresco?"
+    ],
+    "hint": "Fresco = fresh."
+  },
+  {
+    "id": "pt-072-ex-008",
+    "type": "typing",
+    "levelId": "pt-072",
+    "order": 8,
+    "points": 15,
+    "prompt": "Ask 'Where is the market?'",
+    "acceptedAnswers": [
+      "Onde é a feira?",
+      "onde é a feira?",
+      "Onde fica a feira?",
+      "onde fica a feira?"
+    ],
+    "hint": "Onde é/fica = where is. Feira = market."
+  },
+  {
+    "id": "pt-072-ex-009",
+    "type": "typing",
+    "levelId": "pt-072",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'A ___ começa às 8h.' — the market starts at 8am.",
+    "acceptedAnswers": [
+      "feira",
+      "Feira"
+    ],
+    "hint": "Feira = market."
+  },
+  {
+    "id": "pt-072-ex-010",
+    "type": "typing",
+    "levelId": "pt-072",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'O ___ vende flores.' — the vendor sells flowers.",
+    "acceptedAnswers": [
+      "vendedor",
+      "Vendedor"
+    ],
+    "hint": "Vendedor = vendor / seller."
+  },
+  {
+    "id": "pt-072-ex-011",
+    "type": "typing",
+    "levelId": "pt-072",
+    "order": 11,
+    "points": 15,
+    "prompt": "Ask if the product is fresh and where the market is.",
+    "acceptedAnswers": [
+      "Este produto é fresco? Onde fica a feira?",
+      "este produto é fresco? onde fica a feira?",
+      "É fresco? Onde é a feira?",
+      "é fresco? onde é a feira?"
+    ],
+    "hint": "Fresco = fresh. Onde fica = where is. Feira = market."
+  }
+]

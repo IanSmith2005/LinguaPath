@@ -1,22 +1,43 @@
 import { useMemo, useState, useEffect, useRef } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
-import type { Exercise } from '../types/exercise'
 import type { ExerciseResult } from '../types/progress'
 import { PageShell } from '../components/layout/PageShell'
 import { FlashcardExercise } from '../components/exercises/FlashcardExercise'
 import { MultipleChoiceExercise } from '../components/exercises/MultipleChoiceExercise'
 import { TypingExercise } from '../components/exercises/TypingExercise'
 import { ListeningExercise } from '../components/exercises/ListeningExercise'
+import { GapFillExercise } from '../components/exercises/GapFillExercise'
 import { ProgressBar } from '../components/ui/ProgressBar'
-import { Button } from '../components/ui/Button'
-import { Modal } from '../components/ui/Modal'
 import { useLanguage } from '../hooks/useLanguage'
 import { useLevels } from '../hooks/useLevels'
 import { useProgress } from '../hooks/useProgress'
 import { recordExerciseResult, removeFromReviewQueue } from '../services/progressService'
+import { buildGapFill } from '../services/exerciseService'
+import type { Exercise } from '../types/exercise'
 import { cn } from '../utils/cn'
 
 type Phase = 'lesson' | 'retry' | 'review'
+
+function shuffleNoConsecutive(items: Exercise[]): Exercise[] {
+  if (items.length <= 1) return [...items]
+  const arr = [...items]
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[arr[i], arr[j]] = [arr[j], arr[i]]
+  }
+  const srcOf = (ex: Exercise) => ex.type === 'gap-fill' ? ex.sourceId : ex.id
+  for (let i = 1; i < arr.length; i++) {
+    if (srcOf(arr[i]) === srcOf(arr[i - 1])) {
+      for (let j = i + 1; j < arr.length; j++) {
+        if (srcOf(arr[j]) !== srcOf(arr[i - 1])) {
+          ;[arr[i], arr[j]] = [arr[j], arr[i]]
+          break
+        }
+      }
+    }
+  }
+  return arr
+}
 
 function ExerciseComponent({
   exercise,
@@ -34,12 +55,16 @@ function ExerciseComponent({
       return <TypingExercise exercise={exercise} onComplete={onComplete} />
     case 'listening':
       return <ListeningExercise exercise={exercise} onComplete={onComplete} />
+    case 'gap-fill':
+      return <GapFillExercise exercise={exercise} onComplete={onComplete} />
   }
 }
 
 function getFeedbackDetail(exercise: Exercise, passed: boolean): string | null {
   if ('explanation' in exercise && exercise.explanation) return exercise.explanation
   if (!passed) {
+    if (exercise.type === 'gap-fill')
+      return `Answer: ${exercise.segments.map((s) => s.text).join(' ')}`
     if ('acceptedAnswers' in exercise)
       return `Answer: ${(exercise as { acceptedAnswers: string[] }).acceptedAnswers[0]}`
     if ('speechText' in exercise)
@@ -67,6 +92,7 @@ export function ExercisePage() {
   const reviewLoaded = useRef(false)
 
   const [sessionFailedIds, setSessionFailedIds] = useState<string[]>([])
+  const [sessionFailedResults, setSessionFailedResults] = useState<Map<string, ExerciseResult>>(new Map())
   const [levelCompleted, setLevelCompleted] = useState(false)
   const [levelCompletedModal, setLevelCompletedModal] = useState(false)
   const [answeredResult, setAnsweredResult] = useState<ExerciseResult | null>(null)
@@ -77,9 +103,10 @@ export function ExercisePage() {
     [levels, levelId]
   )
 
-  const exercises: Exercise[] = useMemo(() => {
-    if (!level || !languageConfig) return []
-    return languageConfig.getExercisesForLevel(level.id)
+  const [exercises, setExercises] = useState<Exercise[]>([])
+  useEffect(() => {
+    if (!level || !languageConfig) return
+    languageConfig.getExercisesForLevel(level.id).then(setExercises)
   }, [level, languageConfig])
 
   // Load cross-lesson review items once (after progress + exercises are ready)
@@ -91,11 +118,13 @@ export function ExercisePage() {
 
     const queue = langProg.reviewQueue ?? []
     const items = queue.filter((item) => item.levelId !== levelId).slice(0, 3)
-    const loaded = items.flatMap((item) =>
-      languageConfig.getExercisesForLevel(item.levelId)
-        .filter((ex) => ex.id === item.exerciseId)
-    )
-    setReviewList(loaded)
+    Promise.all(
+      items.map((item) =>
+        languageConfig.getExercisesForLevel(item.levelId).then((exs) =>
+          exs.filter((ex) => ex.id === item.exerciseId)
+        )
+      )
+    ).then((results) => setReviewList(results.flat()))
   }, [progress, langCode, levelId, languageConfig, languageProgress])
 
   // ── Derive active exercise ──
@@ -133,10 +162,14 @@ export function ExercisePage() {
         setSessionFailedIds((prev) =>
           prev.includes(exercise.id) ? prev : [...prev, exercise.id]
         )
+        setSessionFailedResults((prev) => new Map(prev).set(exercise.id, result))
       }
-      const { levelJustCompleted } = await recordExerciseResult(langCode, level, result)
-      await refresh()
-      if (levelJustCompleted) setLevelCompleted(true)
+      // Gap-fill is a derived practice exercise — don't record it in progress
+      if (exercise.type !== 'gap-fill') {
+        const { levelJustCompleted } = await recordExerciseResult(langCode, level, result)
+        await refresh()
+        if (levelJustCompleted) setLevelCompleted(true)
+      }
     } else {
       // review phase: just clear from queue, no level scoring
       void removeFromReviewQueue(langCode, exercise.id)
@@ -174,8 +207,18 @@ export function ExercisePage() {
       }
       // End of lesson — start retry if there were failures
       if (sessionFailedIds.length > 0) {
-        const failed = exercises.filter((ex) => sessionFailedIds.includes(ex.id))
-        setRetryList(failed)
+        const pool: Exercise[] = sessionFailedIds.flatMap((id) => {
+          const ex = exercises.find((e) => e.id === id)
+          if (!ex) return []
+          if (ex.type === 'typing' || ex.type === 'listening') {
+            const res = sessionFailedResults.get(id)
+            if (res?.wordDiff && res.wordDiff.some((w) => !w.correct)) {
+              return [buildGapFill(ex, res.wordDiff)]
+            }
+          }
+          return [ex]
+        })
+        setRetryList(shuffleNoConsecutive(pool))
         setPhase('retry')
         setLocalIndex(0)
         return
@@ -288,8 +331,11 @@ export function ExercisePage() {
             )}
           >
             <div className="text-white">
-              <p className="font-extrabold text-base leading-tight">
-                {answeredResult.passed ? '✓ Correct!' : '✗ Not quite'}
+              <p className="font-extrabold text-base leading-tight flex items-center gap-2">
+                {answeredResult.passed
+                  ? <><svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" /></svg>Correct</>
+                  : <><svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>Not quite</>
+                }
               </p>
               {feedbackDetail && (
                 <p className="text-sm opacity-90 mt-2 leading-snug">{feedbackDetail}</p>
@@ -300,34 +346,91 @@ export function ExercisePage() {
               className={cn(
                 'mt-4 w-full px-6 py-3 rounded-xl font-extrabold text-sm',
                 'transition-all duration-150 hover:brightness-105 active:scale-95',
+                'flex items-center justify-center gap-2',
                 answeredResult.passed ? 'bg-white text-green-700' : 'bg-white text-red-700'
               )}
             >
-              Next →
+              Next
+              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
             </button>
           </div>
         )}
       </div>
 
-      {/* Level completion modal */}
-      <Modal
-        isOpen={levelCompletedModal}
-        onClose={handleModalClose}
-        title="Level Complete! 🎉"
-      >
-        <div className="text-center py-2">
-          <p className="text-6xl mb-4">{level.icon}</p>
-          <p className="text-gray-600 mb-1">
-            You completed <strong>{level.title}</strong>!
-          </p>
-          <p className="text-sm text-gray-500 mb-6">
-            The next level is now unlocked.
-          </p>
-          <Button fullWidth size="lg" onClick={handleModalClose}>
-            Back to Roadmap
-          </Button>
+      {/* Level completion celebration overlay */}
+      {levelCompletedModal && (
+        <div
+          className="fixed inset-0 z-50 flex flex-col items-center justify-center"
+          style={{ background: 'rgba(10,20,10,0.82)', backdropFilter: 'blur(6px)' }}
+        >
+          {/* Animated check ring */}
+          <div className="animate-pop-in mb-8" style={{ opacity: 0 }}>
+            <div className="relative flex items-center justify-center">
+              {/* Glow ring */}
+              <div
+                className="absolute rounded-full"
+                style={{
+                  width: 140, height: 140,
+                  background: 'radial-gradient(circle, rgba(74,222,128,0.25) 0%, transparent 70%)',
+                }}
+              />
+              {/* Circle */}
+              <svg width="120" height="120" viewBox="0 0 120 120">
+                <circle
+                  cx="60" cy="60" r="54"
+                  fill="none"
+                  stroke="#22c55e"
+                  strokeWidth="5"
+                  opacity="0.25"
+                />
+                <circle
+                  cx="60" cy="60" r="54"
+                  fill="none"
+                  stroke="#22c55e"
+                  strokeWidth="5"
+                  strokeDasharray="339"
+                  strokeDashoffset="0"
+                  strokeLinecap="round"
+                />
+                {/* Checkmark */}
+                <polyline
+                  points="36,62 52,78 84,44"
+                  fill="none"
+                  stroke="#22c55e"
+                  strokeWidth="6"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeDasharray="60"
+                  className="animate-draw-check"
+                  style={{ strokeDashoffset: 60 }}
+                />
+              </svg>
+            </div>
+          </div>
+
+          {/* Text */}
+          <div className="text-center px-8 animate-pop-in" style={{ opacity: 0, animationDelay: '0.15s' }}>
+            <p className="text-xs font-bold uppercase tracking-widest mb-2" style={{ color: '#4ade80' }}>
+              Level complete
+            </p>
+            <h2 className="text-3xl font-extrabold text-white mb-2" style={{ fontFamily: 'Georgia, serif' }}>
+              {level.title}
+            </h2>
+            <p className="text-sm mb-8" style={{ color: 'rgba(255,255,255,0.55)' }}>
+              The next level is now unlocked.
+            </p>
+            <button
+              onClick={handleModalClose}
+              className="px-8 py-3.5 rounded-2xl font-extrabold text-sm transition-all hover:brightness-110 active:scale-95"
+              style={{ background: '#22c55e', color: '#fff' }}
+            >
+              Continue
+            </button>
+          </div>
         </div>
-      </Modal>
+      )}
     </PageShell>
   )
 }

@@ -1,0 +1,169 @@
+[
+  {
+    "id": "pt-075-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-075",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'desconto' mean?",
+    "options": [
+      "tax",
+      "total",
+      "discount",
+      "receipt"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Desconto' = discount."
+  },
+  {
+    "id": "pt-075-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-075",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'recibo' mean?",
+    "options": [
+      "bill",
+      "receipt",
+      "change",
+      "tax"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Recibo' = receipt."
+  },
+  {
+    "id": "pt-075-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-075",
+    "order": 3,
+    "points": 10,
+    "prompt": "Review: 'Troco' means? (ch4)",
+    "options": [
+      "bill",
+      "card",
+      "change",
+      "discount"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Troco' = change — from chapter 4."
+  },
+  {
+    "id": "pt-075-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-075",
+    "order": 4,
+    "points": 10,
+    "prompt": "'Dou um desconto de 10%.' What are they offering?",
+    "options": [
+      "A 10% tax",
+      "A 10% tip",
+      "A 10% discount",
+      "A 10% receipt"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Desconto de 10%' = 10% discount."
+  },
+  {
+    "id": "pt-075-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-075",
+    "order": 5,
+    "points": 10,
+    "prompt": "You pay €50 for something that costs €30. What is the 'troco'?",
+    "options": [
+      "€10",
+      "€20",
+      "€30",
+      "€50"
+    ],
+    "correctIndex": 1,
+    "explanation": "€50 - €30 = €20. The change is €20."
+  },
+  {
+    "id": "pt-075-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-075",
+    "order": 6,
+    "points": 10,
+    "prompt": "You want proof of purchase. What do you ask for?",
+    "options": [
+      "desconto",
+      "troco",
+      "recibo",
+      "cartão"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Recibo' = receipt — proof of purchase."
+  },
+  {
+    "id": "pt-075-ex-007",
+    "type": "typing",
+    "levelId": "pt-075",
+    "order": 7,
+    "points": 15,
+    "prompt": "Ask for a receipt.",
+    "acceptedAnswers": [
+      "Posso ter um recibo, por favor?",
+      "posso ter um recibo, por favor?",
+      "Um recibo, por favor.",
+      "um recibo, por favor."
+    ],
+    "hint": "Recibo = receipt. Por favor = please."
+  },
+  {
+    "id": "pt-075-ex-008",
+    "type": "typing",
+    "levelId": "pt-075",
+    "order": 8,
+    "points": 15,
+    "prompt": "Ask for a discount.",
+    "acceptedAnswers": [
+      "Tem desconto?",
+      "tem desconto?",
+      "Há desconto?",
+      "há desconto?"
+    ],
+    "hint": "Tem desconto = is there a discount?"
+  },
+  {
+    "id": "pt-075-ex-009",
+    "type": "typing",
+    "levelId": "pt-075",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Posso pagar com ___?' — can I pay by card?",
+    "acceptedAnswers": [
+      "cartão",
+      "Cartão"
+    ],
+    "hint": "Cartão = card."
+  },
+  {
+    "id": "pt-075-ex-010",
+    "type": "typing",
+    "levelId": "pt-075",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'O ___ é de cinco euros.' — the change is five euros.",
+    "acceptedAnswers": [
+      "troco",
+      "Troco"
+    ],
+    "hint": "Troco = change."
+  },
+  {
+    "id": "pt-075-ex-011",
+    "type": "typing",
+    "levelId": "pt-075",
+    "order": 11,
+    "points": 15,
+    "prompt": "Ask for a discount and a receipt.",
+    "acceptedAnswers": [
+      "Tem desconto? Posso ter um recibo?",
+      "tem desconto? posso ter um recibo?",
+      "Tem desconto? Preciso de um recibo.",
+      "tem desconto? preciso de um recibo."
+    ],
+    "hint": "Desconto = discount. Recibo = receipt."
+  }
+]

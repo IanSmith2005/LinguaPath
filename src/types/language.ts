@@ -12,7 +12,7 @@ export interface LanguageMeta {
 export interface LanguageConfig {
   meta: LanguageMeta
   loadLevels: () => Promise<Level[]>
-  getExercisesForLevel: (levelId: string) => Exercise[]
+  getExercisesForLevel: (levelId: string) => Promise<Exercise[]>
 }
 
 // Forward references — imported at bottom to avoid circular issues at type-check time.

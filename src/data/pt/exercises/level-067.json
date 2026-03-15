@@ -1,0 +1,175 @@
+[
+  {
+    "id": "pt-067-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-067",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'camisa' mean?",
+    "options": [
+      "shoes",
+      "shirt",
+      "jacket",
+      "trousers"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Camisa' = shirt."
+  },
+  {
+    "id": "pt-067-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-067",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'tamanho' mean?",
+    "options": [
+      "colour",
+      "brand",
+      "size",
+      "style"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Tamanho' = size."
+  },
+  {
+    "id": "pt-067-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-067",
+    "order": 3,
+    "points": 10,
+    "prompt": "'Grande' means?",
+    "options": [
+      "small",
+      "medium",
+      "large / big",
+      "extra large"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Grande' = large / big."
+  },
+  {
+    "id": "pt-067-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-067",
+    "order": 4,
+    "points": 10,
+    "prompt": "'Médio' means?",
+    "options": [
+      "large",
+      "small",
+      "medium",
+      "extra"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Médio' = medium."
+  },
+  {
+    "id": "pt-067-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-067",
+    "order": 5,
+    "points": 10,
+    "prompt": "The shirt fits perfectly — not too big, not too small. Which size is it?",
+    "options": [
+      "pequeno",
+      "médio",
+      "grande",
+      "enorme"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Médio' = medium — the perfect fit."
+  },
+  {
+    "id": "pt-067-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-067",
+    "order": 6,
+    "points": 10,
+    "prompt": "You try on a jacket and it's too small. What do you ask?",
+    "options": [
+      "Tem no tamanho grande?",
+      "Qual é o preço?",
+      "Posso devolver?",
+      "Tem outro?"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Tem no tamanho grande?' = Do you have it in large?"
+  },
+  {
+    "id": "pt-067-ex-007",
+    "type": "typing",
+    "levelId": "pt-067",
+    "order": 7,
+    "points": 15,
+    "prompt": "Ask 'Do you have this in medium?'",
+    "acceptedAnswers": [
+      "Tem no tamanho médio?",
+      "tem no tamanho médio?",
+      "Tem no tamanho medio?",
+      "tem no tamanho medio?",
+      "Tem em médio?",
+      "tem em médio?",
+      "Você tem no tamanho médio?",
+      "Você tem em médio?"
+    ],
+    "hint": "Tem = do you have. Tamanho médio = medium size."
+  },
+  {
+    "id": "pt-067-ex-008",
+    "type": "typing",
+    "levelId": "pt-067",
+    "order": 8,
+    "points": 15,
+    "prompt": "Ask if a shirt comes in large.",
+    "acceptedAnswers": [
+      "Tem esta camisa no tamanho grande?",
+      "tem esta camisa no tamanho grande?",
+      "Tem no tamanho grande?",
+      "tem no tamanho grande?",
+      "Você tem esta camisa no tamanho grande?",
+      "Você tem no tamanho grande?"
+    ],
+    "hint": "Esta camisa = this shirt. Tamanho grande = large size."
+  },
+  {
+    "id": "pt-067-ex-009",
+    "type": "typing",
+    "levelId": "pt-067",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Esta ___ é muito grande.' — this shirt is too big.",
+    "acceptedAnswers": [
+      "camisa",
+      "Camisa"
+    ],
+    "hint": "Camisa = shirt."
+  },
+  {
+    "id": "pt-067-ex-010",
+    "type": "typing",
+    "levelId": "pt-067",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Qual é o seu ___?' — what is your size?",
+    "acceptedAnswers": [
+      "tamanho",
+      "Tamanho"
+    ],
+    "hint": "Tamanho = size."
+  },
+  {
+    "id": "pt-067-ex-011",
+    "type": "typing",
+    "levelId": "pt-067",
+    "order": 11,
+    "points": 15,
+    "prompt": "Ask for a medium shirt and say the large one is too big.",
+    "acceptedAnswers": [
+      "Tem no tamanho médio? O grande está muito grande.",
+      "tem no tamanho médio? o grande está muito grande.",
+      "Quero no tamanho médio. O grande é muito grande.",
+      "quero no tamanho médio. o grande é muito grande."
+    ],
+    "hint": "Tamanho médio = medium size. Grande = large / big."
+  }
+]

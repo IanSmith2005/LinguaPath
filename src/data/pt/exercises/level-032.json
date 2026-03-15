@@ -189,5 +189,20 @@
       "eu gosto de Lisboa. é muito bonito.",
       "Eu gosto de Lisboa. E muito bonito."
     ]
+  },
+  {
+    "id": "pt-032-ex-016",
+    "type": "typing",
+    "levelId": "pt-032",
+    "order": 16,
+    "points": 15,
+    "prompt": "Describe your day: you walked the city, ordered coffee, and paid the bill.",
+    "acceptedAnswers": [
+      "Andei na cidade, pedi um café e paguei a conta.",
+      "andei na cidade, pedi um café e paguei a conta.",
+      "Eu andei pela cidade, pedi café e paguei.",
+      "eu andei pela cidade, pedi café e paguei."
+    ],
+    "hint": "Andei = I walked. Pedi = I ordered. Paguei = I paid."
   }
 ]

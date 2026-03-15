@@ -1,4 +1,4 @@
-export type ExerciseType = 'flashcard' | 'multiple-choice' | 'typing' | 'listening'
+export type ExerciseType = 'flashcard' | 'multiple-choice' | 'typing' | 'listening' | 'gap-fill'
 
 interface BaseExercise {
   id: string
@@ -37,8 +37,17 @@ export interface ListeningExercise extends BaseExercise {
   acceptedAnswers: string[]
 }
 
+export interface GapFillExercise extends BaseExercise {
+  type: 'gap-fill'
+  prompt: string
+  segments: Array<{ text: string; isBlank: boolean }>
+  acceptedBlanks: string[][]  // per blank: list of accepted normalized words
+  sourceId: string            // original exercise id
+}
+
 export type Exercise =
   | FlashcardExercise
   | MultipleChoiceExercise
   | TypingExercise
   | ListeningExercise
+  | GapFillExercise

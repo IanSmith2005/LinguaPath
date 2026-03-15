@@ -140,5 +140,20 @@
       "Chuveiro"
     ],
     "hint": "Chuveiro = shower."
+  },
+  {
+    "id": "pt-019-ex-011",
+    "type": "typing",
+    "levelId": "pt-019",
+    "order": 11,
+    "points": 15,
+    "prompt": "Ask the receptionist if the room has a bathroom and a towel.",
+    "acceptedAnswers": [
+      "O quarto tem banheiro e toalha?",
+      "o quarto tem banheiro e toalha?",
+      "O quarto tem banheiro? Tem toalha?",
+      "o quarto tem banheiro? tem toalha?"
+    ],
+    "hint": "O quarto tem = does the room have. Banheiro = bathroom. Toalha = towel."
   }
 ]

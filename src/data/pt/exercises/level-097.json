@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt-097-ex-001",
+    "type": "typing",
+    "levelId": "pt-097",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"For how many nights?\"",
+    "acceptedAnswers": [
+      "Para quantas noites?",
+      "para quantas noites?",
+      "Para quantas noites",
+      "para quantas noites"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-097-ex-002",
+    "type": "typing",
+    "levelId": "pt-097",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"What's the number?\"",
+    "acceptedAnswers": [
+      "Qual é o número?",
+      "qual é o número?",
+      "Qual é o número",
+      "qual é o número"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-097-ex-003",
+    "type": "typing",
+    "levelId": "pt-097",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"My room number is 5.\"",
+    "acceptedAnswers": [
+      "O meu número de quarto é 5.",
+      "o meu número de quarto é 5.",
+      "O meu número de quarto é 5",
+      "o meu número de quarto é 5"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-097-ex-004",
+    "type": "typing",
+    "levelId": "pt-097",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"What is your number?\"",
+    "acceptedAnswers": [
+      "Qual é o seu número?",
+      "qual é o seu número?",
+      "Qual é o seu número",
+      "qual é o seu número"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-097-ex-005",
+    "type": "typing",
+    "levelId": "pt-097",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I don't have your number.\"",
+    "acceptedAnswers": [
+      "Eu não tenho o seu número.",
+      "eu não tenho o seu número.",
+      "Eu não tenho o seu número",
+      "eu não tenho o seu número"
+    ],
+    "hint": ""
+  }
+]

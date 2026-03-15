@@ -1,0 +1,171 @@
+[
+  {
+    "id": "pt-034-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-034",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'número' mean?",
+    "options": [
+      "name",
+      "number",
+      "room",
+      "door"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Número' = number."
+  },
+  {
+    "id": "pt-034-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-034",
+    "order": 2,
+    "points": 10,
+    "prompt": "'Noite' means? (ch2 review)",
+    "options": [
+      "morning",
+      "afternoon",
+      "night",
+      "day"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Noite' = night."
+  },
+  {
+    "id": "pt-034-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-034",
+    "order": 3,
+    "points": 10,
+    "prompt": "The receptionist asks 'Qual é o seu nome?' What are they asking?",
+    "options": [
+      "What is your room number?",
+      "What is your name?",
+      "Do you have a reservation?",
+      "How many nights?"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Nome' = name — from chapter 1."
+  },
+  {
+    "id": "pt-034-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-034",
+    "order": 4,
+    "points": 10,
+    "prompt": "'Eu preciso do seu passaporte.' What do they need?",
+    "options": [
+      "your key",
+      "your credit card",
+      "your passport",
+      "your room number"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Passaporte' = passport."
+  },
+  {
+    "id": "pt-034-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-034",
+    "order": 5,
+    "points": 10,
+    "prompt": "You booked online. Which phrase do you say first?",
+    "options": [
+      "Eu tenho uma cama.",
+      "Eu tenho uma reserva.",
+      "Meu passaporte está aqui.",
+      "Eu fico uma noite."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Eu tenho uma reserva.' = I have a reservation."
+  },
+  {
+    "id": "pt-034-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-034",
+    "order": 6,
+    "points": 10,
+    "prompt": "The receptionist asks 'Quantas noites?' What are they asking?",
+    "options": [
+      "Where are you from?",
+      "Do you have a passport?",
+      "How many nights?",
+      "What is your name?"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Quantas noites?' = How many nights?"
+  },
+  {
+    "id": "pt-034-ex-007",
+    "type": "typing",
+    "levelId": "pt-034",
+    "order": 7,
+    "points": 15,
+    "prompt": "Hand over your ID and say 'Here is my passport.'",
+    "acceptedAnswers": [
+      "Aqui está meu passaporte.",
+      "aqui está meu passaporte.",
+      "Aqui esta meu passaporte.",
+      "aqui esta meu passaporte."
+    ],
+    "hint": "Aqui está = here is. Passaporte = passport."
+  },
+  {
+    "id": "pt-034-ex-008",
+    "type": "typing",
+    "levelId": "pt-034",
+    "order": 8,
+    "points": 15,
+    "prompt": "Tell the receptionist you'll be staying for three nights.",
+    "acceptedAnswers": [
+      "Eu fico três noites.",
+      "eu fico três noites.",
+      "Eu fico tres noites.",
+      "eu fico tres noites.",
+      "Fico três noites.",
+      "fico três noites."
+    ],
+    "hint": "Eu fico = I stay. Três = three. Noites = nights."
+  },
+  {
+    "id": "pt-034-ex-009",
+    "type": "typing",
+    "levelId": "pt-034",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Eu tenho uma ___.' — you have a booking.",
+    "acceptedAnswers": [
+      "reserva",
+      "Reserva"
+    ],
+    "hint": "Reserva = reservation."
+  },
+  {
+    "id": "pt-034-ex-010",
+    "type": "typing",
+    "levelId": "pt-034",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Qual é o seu ___?' — they want your name.",
+    "acceptedAnswers": [
+      "nome",
+      "Nome"
+    ],
+    "hint": "Nome = name."
+  },
+  {
+    "id": "pt-034-ex-011",
+    "type": "typing",
+    "levelId": "pt-034",
+    "order": 11,
+    "points": 15,
+    "prompt": "Check in: say you have a reservation and show your passport.",
+    "acceptedAnswers": [
+      "Eu tenho uma reserva. Aqui está meu passaporte.",
+      "eu tenho uma reserva. aqui está meu passaporte.",
+      "Tenho uma reserva. Aqui está meu passaporte.",
+      "tenho uma reserva. aqui está meu passaporte."
+    ],
+    "hint": "Reserva = reservation. Aqui está = here is. Passaporte = passport."
+  }
+]

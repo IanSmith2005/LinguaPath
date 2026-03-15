@@ -1,0 +1,171 @@
+[
+  {
+    "id": "pt-052-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-052",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'gostoso' mean?",
+    "options": [
+      "spicy",
+      "tasty / delicious",
+      "salty",
+      "cold"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Gostoso' = tasty / delicious."
+  },
+  {
+    "id": "pt-052-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-052",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'doce' mean?",
+    "options": [
+      "salty",
+      "bitter",
+      "sweet",
+      "sour"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Doce' = sweet."
+  },
+  {
+    "id": "pt-052-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-052",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'salgado' mean?",
+    "options": [
+      "sweet",
+      "spicy",
+      "salty / savoury",
+      "bland"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Salgado' = salty / savoury."
+  },
+  {
+    "id": "pt-052-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-052",
+    "order": 4,
+    "points": 10,
+    "prompt": "What does 'frio' mean?",
+    "options": [
+      "hot",
+      "warm",
+      "cold",
+      "fresh"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Frio' = cold."
+  },
+  {
+    "id": "pt-052-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-052",
+    "order": 5,
+    "points": 10,
+    "prompt": "Your soup arrives steaming. What word describes it?",
+    "options": [
+      "frio",
+      "doce",
+      "quente",
+      "salgado"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Quente' = hot."
+  },
+  {
+    "id": "pt-052-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-052",
+    "order": 6,
+    "points": 10,
+    "prompt": "You take a bite of the tiramisu and close your eyes. 'Que ___!' — which word fits?",
+    "options": [
+      "salgado",
+      "frio",
+      "gostoso",
+      "quente"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Gostoso' = tasty — perfect for dessert."
+  },
+  {
+    "id": "pt-052-ex-007",
+    "type": "typing",
+    "levelId": "pt-052",
+    "order": 7,
+    "points": 15,
+    "prompt": "Complain that your soup is cold. 'This soup is cold!'",
+    "acceptedAnswers": [
+      "Esta sopa está fria!",
+      "esta sopa está fria!",
+      "A sopa está fria!",
+      "a sopa está fria!"
+    ],
+    "hint": "Fria = cold (feminine). Está = is."
+  },
+  {
+    "id": "pt-052-ex-008",
+    "type": "typing",
+    "levelId": "pt-052",
+    "order": 8,
+    "points": 15,
+    "prompt": "Say 'This dessert is very sweet.'",
+    "acceptedAnswers": [
+      "Esta sobremesa é muito doce.",
+      "esta sobremesa é muito doce.",
+      "A sobremesa é muito doce.",
+      "a sobremesa é muito doce."
+    ],
+    "hint": "Muito doce = very sweet. Sobremesa = dessert."
+  },
+  {
+    "id": "pt-052-ex-009",
+    "type": "typing",
+    "levelId": "pt-052",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'O pão está muito ___.' — the bread is very salty.",
+    "acceptedAnswers": [
+      "salgado",
+      "Salgado"
+    ],
+    "hint": "Salgado = salty."
+  },
+  {
+    "id": "pt-052-ex-010",
+    "type": "typing",
+    "levelId": "pt-052",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'A comida está muito ___.' — the food is very tasty.",
+    "acceptedAnswers": [
+      "gostosa",
+      "Gostosa",
+      "gostoso",
+      "Gostoso"
+    ],
+    "hint": "Gostosa/o = tasty / delicious."
+  },
+  {
+    "id": "pt-052-ex-011",
+    "type": "typing",
+    "levelId": "pt-052",
+    "order": 11,
+    "points": 15,
+    "prompt": "Tell the waiter the soup is cold but the dessert is very sweet and delicious.",
+    "acceptedAnswers": [
+      "A sopa está fria mas a sobremesa está muito doce e gostosa.",
+      "a sopa está fria mas a sobremesa está muito doce e gostosa.",
+      "A sopa está fria. Mas a sobremesa está muito gostosa!",
+      "a sopa está fria. mas a sobremesa está muito gostosa!"
+    ],
+    "hint": "Fria = cold. Mas = but. Doce = sweet. Gostosa = delicious."
+  }
+]

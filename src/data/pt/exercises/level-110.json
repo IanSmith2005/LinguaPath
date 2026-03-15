@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pt-110-ex-001",
+    "type": "typing",
+    "levelId": "pt-110",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"What do you want now?\"",
+    "acceptedAnswers": [
+      "O que quer agora?",
+      "o que quer agora?",
+      "O que quer agora",
+      "o que quer agora"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-110-ex-002",
+    "type": "typing",
+    "levelId": "pt-110",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Would you do me a favor?\"",
+    "acceptedAnswers": [
+      "Quer me fazer um favor?",
+      "quer me fazer um favor?",
+      "Quer me fazer um favor",
+      "quer me fazer um favor"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-110-ex-003",
+    "type": "typing",
+    "levelId": "pt-110",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Won't you have some more coffee?\"",
+    "acceptedAnswers": [
+      "Não quer mais café?",
+      "não quer mais café?",
+      "Não quer mais café",
+      "não quer mais café"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-110-ex-004",
+    "type": "typing",
+    "levelId": "pt-110",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Do you want to stay any longer?\"",
+    "acceptedAnswers": [
+      "Você quer ficar ainda?",
+      "você quer ficar ainda?",
+      "Você quer ficar ainda",
+      "você quer ficar ainda"
+    ],
+    "hint": ""
+  }
+]

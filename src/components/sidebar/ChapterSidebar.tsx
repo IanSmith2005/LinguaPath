@@ -33,7 +33,7 @@ function LessonRow({ node, onClick }: { node: LevelNode; onClick: () => void }) 
       disabled={isLocked}
       className={cn(
         'w-full flex items-center gap-3 px-5 py-2.5 text-left transition-colors',
-        isLocked ? 'opacity-40 cursor-not-allowed' : 'hover:bg-[#f0e2c0] cursor-pointer',
+        isLocked ? 'opacity-40 cursor-not-allowed' : 'hover:bg-[#e8d5a3] cursor-pointer',
       )}
     >
       {/* Dotted connector line on left */}
@@ -56,7 +56,11 @@ function LessonRow({ node, onClick }: { node: LevelNode; onClick: () => void }) 
         </p>
         <p className="text-[11px] truncate" style={{ color: '#9c7a55' }}>{level.description}</p>
       </div>
-      {isCompleted && <span className="text-xs shrink-0">✅</span>}
+      {isCompleted && (
+        <svg className="w-4 h-4 shrink-0" style={{ color: '#2d6a4f' }} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+          <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+        </svg>
+      )}
     </button>
   )
 }
@@ -103,10 +107,10 @@ function ChapterItem({
             'w-full text-left rounded-xl overflow-hidden transition-shadow duration-200 cursor-pointer',
           )}
           style={{
-            background: '#fff',
+            background: isCompleted ? '#f0faf4' : '#fff',
             boxShadow: isOpen
-              ? `0 8px 24px rgba(100, 70, 20, 0.22), 0 0 0 2px ${isActive && !isLocked ? color : 'transparent'}`
-              : '0 3px 10px rgba(100, 70, 20, 0.14)',
+              ? `0 8px 24px rgba(100, 70, 20, 0.22), 0 0 0 2px ${isActive && !isLocked ? color : isCompleted ? '#2d6a4f' : 'transparent'}`
+              : `0 3px 10px rgba(100, 70, 20, 0.14)${isCompleted ? ', 0 0 0 1px rgba(45,106,79,0.25)' : ''}`,
           }}
         >
           {/* Photo strip */}
@@ -119,7 +123,13 @@ function ChapterItem({
                 opacity: isLocked ? 0.6 : 1,
               }}
             >
-              <span className="text-2xl">{isLocked ? '🔒' : chapter.icon}</span>
+              {isLocked ? (
+                <svg className="w-5 h-5" style={{ color: 'rgba(255,255,255,0.6)' }} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                </svg>
+              ) : (
+                <span className="text-2xl">{chapter.icon}</span>
+              )}
             </div>
 
             {/* Caption area */}
@@ -139,8 +149,11 @@ function ChapterItem({
               >
                 {chapter.title}
               </p>
-              <p className="text-[11px] truncate mt-0.5" style={{ color: '#9c7a55' }}>
-                📍 {chapter.location.label}
+              <p className="text-[11px] truncate mt-0.5 flex items-center gap-0.5" style={{ color: '#9c7a55' }}>
+                <svg className="w-2.5 h-2.5 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                </svg>
+                {chapter.location.label}
               </p>
 
               {/* Progress bar */}
@@ -211,8 +224,8 @@ function ChapterItem({
         <div
           className="mt-1 rounded-b-xl overflow-hidden"
           style={{
-            background: '#fef9f0',
-            border: '1px solid #e8d5a3',
+            background: '#f8eed8',
+            border: '1px solid #d4b896',
             borderTop: 'none',
           }}
         >
@@ -264,28 +277,32 @@ export function ChapterSidebar({
     <aside
       className="flex flex-col h-full overflow-hidden"
       style={{
-        background: '#faf0d7',
-        backgroundImage: `
-          radial-gradient(circle, rgba(180,140,80,0.06) 1px, transparent 1px)
-        `,
+        background: '#ede0c4',
+        backgroundImage: `radial-gradient(circle, rgba(160,120,60,0.08) 1px, transparent 1px)`,
         backgroundSize: '18px 18px',
-        borderRight: '1px solid #e8d5a3',
+        borderRight: '1px solid #d4b896',
       }}
     >
       {/* Sidebar header */}
       <div
-        className="px-5 py-4 shrink-0 border-b"
-        style={{ borderColor: '#e8d5a3', background: 'rgba(254,249,240,0.7)' }}
+        className="px-5 py-4 shrink-0 border-b flex items-center gap-2.5"
+        style={{ borderColor: '#d4b896', background: 'rgba(248,238,216,0.85)' }}
       >
-        <p
-          className="text-[11px] font-bold uppercase tracking-widest"
-          style={{ color: '#9c7a55', fontFamily: 'Georgia, serif' }}
-        >
-          ✈ Learning Journey
-        </p>
-        <p className="text-xs mt-0.5" style={{ color: '#6b4c2a' }}>
-          {completedCount} of {chapterNodes.length} chapters visited
-        </p>
+        <svg className="w-4 h-4 shrink-0" style={{ color: '#9c7a55' }} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+          <path strokeLinecap="round" strokeLinejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064" />
+          <path strokeLinecap="round" strokeLinejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+        <div>
+          <p
+            className="text-[11px] font-bold uppercase tracking-widest leading-none"
+            style={{ color: '#9c7a55', fontFamily: 'Georgia, serif' }}
+          >
+            Learning Journey
+          </p>
+          <p className="text-xs mt-0.5" style={{ color: '#6b4c2a' }}>
+            {completedCount} of {chapterNodes.length} chapters visited
+          </p>
+        </div>
       </div>
 
       {/* Chapter list grouped by Act */}

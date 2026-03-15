@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pt-094-ex-001",
+    "type": "typing",
+    "levelId": "pt-094",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I can only wait.\"",
+    "acceptedAnswers": [
+      "Eu só posso esperar.",
+      "eu só posso esperar.",
+      "Eu só posso esperar",
+      "eu só posso esperar"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-094-ex-002",
+    "type": "typing",
+    "levelId": "pt-094",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I am looking forward to seeing you.\"",
+    "acceptedAnswers": [
+      "Espero te ver em breve.",
+      "espero te ver em breve.",
+      "Espero te ver em breve",
+      "espero te ver em breve"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-094-ex-003",
+    "type": "typing",
+    "levelId": "pt-094",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Can I have a word with you?\"",
+    "acceptedAnswers": [
+      "Eu posso falar com você?",
+      "eu posso falar com você?",
+      "Eu posso falar com você",
+      "eu posso falar com você"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-094-ex-004",
+    "type": "typing",
+    "levelId": "pt-094",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Where does this street lead to?\"",
+    "acceptedAnswers": [
+      "Onde sai essa rua?",
+      "onde sai essa rua?",
+      "Onde sai essa rua",
+      "onde sai essa rua"
+    ],
+    "hint": ""
+  }
+]

@@ -1,0 +1,179 @@
+[
+  {
+    "id": "pt-080-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-080",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'loja' mean?",
+    "options": [
+      "market",
+      "shop / store",
+      "price",
+      "mall"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Loja' = shop / store."
+  },
+  {
+    "id": "pt-080-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-080",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'desconto' mean?",
+    "options": [
+      "tax",
+      "total",
+      "discount",
+      "receipt"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Desconto' = discount."
+  },
+  {
+    "id": "pt-080-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-080",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'escolher' mean?",
+    "options": [
+      "to pay",
+      "to want",
+      "to choose",
+      "to look"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Escolher' = to choose."
+  },
+  {
+    "id": "pt-080-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-080",
+    "order": 4,
+    "points": 10,
+    "prompt": "You want to know the price of a jacket. What do you ask?",
+    "options": [
+      "Tem no tamanho grande?",
+      "Quanto custa esta jaqueta?",
+      "Posso devolver?",
+      "É bonito?"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Quanto custa' = how much does it cost. 'Jaqueta' = jacket."
+  },
+  {
+    "id": "pt-080-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-080",
+    "order": 5,
+    "points": 10,
+    "prompt": "'Posso ajudar?' What is the assistant saying?",
+    "options": [
+      "Can I sell you this?",
+      "Can I help you?",
+      "Can I show you the price?",
+      "Can I wrap this?"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Posso ajudar?' = Can I help you?"
+  },
+  {
+    "id": "pt-080-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-080",
+    "order": 6,
+    "points": 10,
+    "prompt": "You've bought a damaged item. What do you say?",
+    "options": [
+      "Está delicioso!",
+      "É muito bonito.",
+      "Está estragado. Posso trocar?",
+      "Não preciso de nada."
+    ],
+    "correctIndex": 2,
+    "explanation": "'Estragado' = damaged. 'Posso trocar?' = can I exchange it?"
+  },
+  {
+    "id": "pt-080-ex-007",
+    "type": "typing",
+    "levelId": "pt-080",
+    "order": 7,
+    "points": 15,
+    "prompt": "Ask for the shirt in your size. 'Do you have this shirt in medium?'",
+    "acceptedAnswers": [
+      "Tem esta camisa no tamanho médio?",
+      "tem esta camisa no tamanho médio?",
+      "Tem no tamanho médio?",
+      "tem no tamanho médio?",
+      "Tem esta camisa no tamanho medio?",
+      "tem esta camisa no tamanho medio?",
+      "Você tem esta camisa no tamanho médio?",
+      "Você tem no tamanho médio?"
+    ],
+    "hint": "Esta camisa = this shirt. Tamanho médio = medium size."
+  },
+  {
+    "id": "pt-080-ex-008",
+    "type": "typing",
+    "levelId": "pt-080",
+    "order": 8,
+    "points": 15,
+    "prompt": "Say you're looking for a gift for your friend.",
+    "acceptedAnswers": [
+      "Procuro um presente para meu amigo.",
+      "procuro um presente para meu amigo.",
+      "Estou procurando um presente para meu amigo.",
+      "estou procurando um presente para meu amigo."
+    ],
+    "hint": "Procuro = I'm looking for. Presente = gift. Para meu amigo = for my friend."
+  },
+  {
+    "id": "pt-080-ex-009",
+    "type": "typing",
+    "levelId": "pt-080",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Não tenho ___, só ___.' — I don't have cash, only card.",
+    "acceptedAnswers": [
+      "dinheiro, só cartão",
+      "dinheiro, so cartao",
+      "dinheiro só cartão",
+      "dinheiro so cartao"
+    ],
+    "hint": "Dinheiro = cash. Só = only. Cartão = card."
+  },
+  {
+    "id": "pt-080-ex-010",
+    "type": "typing",
+    "levelId": "pt-080",
+    "order": 10,
+    "points": 15,
+    "prompt": "Translate: 'This is very beautiful. How much does it cost?'",
+    "acceptedAnswers": [
+      "Isto é muito bonito. Quanto custa?",
+      "isto é muito bonito. quanto custa?",
+      "Isso é muito bonito. Quanto custa?",
+      "isso é muito bonito. quanto custa?",
+      "É muito bonito. Quanto custa?",
+      "é muito bonito. quanto custa?"
+    ],
+    "hint": "Muito bonito = very beautiful. Quanto custa = how much does it cost."
+  },
+  {
+    "id": "pt-080-ex-011",
+    "type": "typing",
+    "levelId": "pt-080",
+    "order": 11,
+    "points": 15,
+    "prompt": "Summarize your Amsterdam shopping: you found a beautiful gift and paid with cash.",
+    "acceptedAnswers": [
+      "Encontrei um presente bonito e paguei com dinheiro.",
+      "encontrei um presente bonito e paguei com dinheiro.",
+      "Procurei um presente. Era muito bonito. Paguei com dinheiro.",
+      "procurei um presente. era muito bonito. paguei com dinheiro."
+    ],
+    "hint": "Encontrei = I found. Bonito = beautiful. Paguei = I paid. Dinheiro = cash."
+  }
+]

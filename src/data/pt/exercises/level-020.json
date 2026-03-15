@@ -143,5 +143,20 @@
       "Aqui"
     ],
     "hint": "Aqui = here."
+  },
+  {
+    "id": "pt-020-ex-011",
+    "type": "typing",
+    "levelId": "pt-020",
+    "order": 11,
+    "points": 15,
+    "prompt": "Ask if breakfast is included and if there's wifi.",
+    "acceptedAnswers": [
+      "O café da manhã está incluído? Tem wifi?",
+      "o café da manhã está incluído? tem wifi?",
+      "O café da manhã é incluído? Qual é a senha do wifi?",
+      "o café da manhã é incluído? qual é a senha do wifi?"
+    ],
+    "hint": "Café da manhã = breakfast. Incluído = included. Tem wifi = is there wifi."
   }
 ]

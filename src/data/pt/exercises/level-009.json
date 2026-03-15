@@ -154,5 +154,20 @@
       "Onde é o portão 5? Fica perto?"
     ],
     "hint": "Two questions: Onde é o portão 5? + É perto?"
+  },
+  {
+    "id": "pt-009-ex-011",
+    "type": "typing",
+    "levelId": "pt-009",
+    "order": 11,
+    "points": 15,
+    "prompt": "Ask for directions to the exit and thank them.",
+    "acceptedAnswers": [
+      "Com licença, onde é a saída? Obrigado!",
+      "com licença, onde é a saída? obrigado!",
+      "Onde fica a saída? Muito obrigado!",
+      "onde fica a saída? muito obrigado!"
+    ],
+    "hint": "Com licença = excuse me. Saída = exit. Obrigado = thank you."
   }
 ]

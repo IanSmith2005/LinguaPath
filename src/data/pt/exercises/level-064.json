@@ -1,0 +1,172 @@
+[
+  {
+    "id": "pt-064-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-064",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'garçom' mean?",
+    "options": [
+      "chef",
+      "table",
+      "waiter",
+      "menu"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Garçom' = waiter."
+  },
+  {
+    "id": "pt-064-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-064",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'sem' mean?",
+    "options": [
+      "with",
+      "without",
+      "less",
+      "more"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Sem' = without."
+  },
+  {
+    "id": "pt-064-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-064",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'trocar' mean?",
+    "options": [
+      "to pay",
+      "to wait",
+      "to exchange / swap",
+      "to forget"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Trocar' = to exchange / swap."
+  },
+  {
+    "id": "pt-064-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-064",
+    "order": 4,
+    "points": 10,
+    "prompt": "You want to order a vegetarian dish. Which phrase do you use?",
+    "options": [
+      "Eu quero carne, por favor.",
+      "Tem opção vegetariana?",
+      "Sem frango, obrigado.",
+      "O peixe está gostoso?"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Tem opção vegetariana?' = Do you have a vegetarian option?"
+  },
+  {
+    "id": "pt-064-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-064",
+    "order": 5,
+    "points": 10,
+    "prompt": "The waiter brings the wrong order. What do you say?",
+    "options": [
+      "Estava delicioso!",
+      "Este não é o meu prato.",
+      "A conta, por favor.",
+      "Muito bom!"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Este não é o meu prato' = this is not my dish."
+  },
+  {
+    "id": "pt-064-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-064",
+    "order": 6,
+    "points": 10,
+    "prompt": "'Adorei!' means?",
+    "options": [
+      "I hated it!",
+      "I liked it!",
+      "I loved it!",
+      "I tasted it!"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Adorei!' = I loved it!"
+  },
+  {
+    "id": "pt-064-ex-007",
+    "type": "typing",
+    "levelId": "pt-064",
+    "order": 7,
+    "points": 15,
+    "prompt": "Order for yourself and a friend. 'Pizza for me and pasta for my friend, please.'",
+    "acceptedAnswers": [
+      "Uma pizza para mim e uma massa para meu amigo, por favor.",
+      "uma pizza para mim e uma massa para meu amigo, por favor.",
+      "Pizza para mim e massa para meu amigo, por favor.",
+      "pizza para mim e massa para meu amigo, por favor."
+    ],
+    "hint": "Para mim = for me. Para meu amigo = for my friend."
+  },
+  {
+    "id": "pt-064-ex-008",
+    "type": "typing",
+    "levelId": "pt-064",
+    "order": 8,
+    "points": 15,
+    "prompt": "Ask for the bill and say thank you.",
+    "acceptedAnswers": [
+      "A conta, por favor. Obrigado!",
+      "a conta, por favor. obrigado!",
+      "A conta, por favor. Obrigada!",
+      "A conta, obrigado!",
+      "a conta, obrigado!"
+    ],
+    "hint": "A conta = the bill. Obrigado/a = thank you."
+  },
+  {
+    "id": "pt-064-ex-009",
+    "type": "typing",
+    "levelId": "pt-064",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Não ___ de peixe.' — I don't like fish.",
+    "acceptedAnswers": [
+      "gosto",
+      "Gosto"
+    ],
+    "hint": "Não gosto de = I don't like."
+  },
+  {
+    "id": "pt-064-ex-010",
+    "type": "typing",
+    "levelId": "pt-064",
+    "order": 10,
+    "points": 15,
+    "prompt": "Translate: 'The food was delicious. I loved it!'",
+    "acceptedAnswers": [
+      "A comida estava deliciosa. Adorei!",
+      "a comida estava deliciosa. adorei!",
+      "A comida foi deliciosa. Adorei!",
+      "A comida estava deliciosa, adorei!"
+    ],
+    "hint": "Estava deliciosa = was delicious. Adorei = I loved it."
+  },
+  {
+    "id": "pt-064-ex-011",
+    "type": "typing",
+    "levelId": "pt-064",
+    "order": 11,
+    "points": 15,
+    "prompt": "Summarize your Rome dinner: you ordered fish, it was delicious, and you paid by card.",
+    "acceptedAnswers": [
+      "Pedi peixe, estava delicioso e paguei com cartão.",
+      "pedi peixe, estava delicioso e paguei com cartão.",
+      "Pedi o peixe. Foi delicioso! Paguei com cartão.",
+      "pedi o peixe. foi delicioso! paguei com cartão."
+    ],
+    "hint": "Pedi = I ordered. Estava delicioso = it was delicious. Paguei = I paid."
+  }
+]

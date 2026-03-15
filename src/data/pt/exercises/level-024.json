@@ -142,5 +142,22 @@
       "Loja"
     ],
     "hint": "Loja = shop."
+  },
+  {
+    "id": "pt-024-ex-011",
+    "type": "typing",
+    "levelId": "pt-024",
+    "order": 11,
+    "points": 15,
+    "prompt": "Ask where the nearest shop is in the city.",
+    "acceptedAnswers": [
+      "Onde fica a loja mais perto?",
+      "onde fica a loja mais perto?",
+      "Onde é a loja mais próxima?",
+      "onde é a loja mais próxima?",
+      "Tem uma loja perto daqui?",
+      "tem uma loja perto daqui?"
+    ],
+    "hint": "Onde fica = where is. Loja = shop. Mais perto = nearest."
   }
 ]

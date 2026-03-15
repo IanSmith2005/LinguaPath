@@ -141,5 +141,20 @@
       "eu tenho uma reserva"
     ],
     "hint": "Eu tenho = I have. Reserva = reservation."
+  },
+  {
+    "id": "pt-018-ex-011",
+    "type": "typing",
+    "levelId": "pt-018",
+    "order": 11,
+    "points": 15,
+    "prompt": "Check in: say you'll stay two nights and show your passport.",
+    "acceptedAnswers": [
+      "Eu fico duas noites. Aqui está meu passaporte.",
+      "eu fico duas noites. aqui está meu passaporte.",
+      "Fico duas noites. Aqui está meu passaporte.",
+      "fico duas noites. aqui está meu passaporte."
+    ],
+    "hint": "Fico = I stay. Duas noites = two nights. Aqui está = here is."
   }
 ]

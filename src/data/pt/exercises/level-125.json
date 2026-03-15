@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pt-125-ex-001",
+    "type": "typing",
+    "levelId": "pt-125",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Louder, please.\"",
+    "acceptedAnswers": [
+      "Mais alto, por favor.",
+      "mais alto, por favor.",
+      "Mais alto, por favor",
+      "mais alto, por favor"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-125-ex-002",
+    "type": "typing",
+    "levelId": "pt-125",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Speak up!\"",
+    "acceptedAnswers": [
+      "Fala mais alto!",
+      "fala mais alto!",
+      "Fala mais alto",
+      "fala mais alto"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-125-ex-003",
+    "type": "typing",
+    "levelId": "pt-125",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"You are tall, but he is still taller.\"",
+    "acceptedAnswers": [
+      "Você é alto, mas ele ainda é mais alto.",
+      "você é alto, mas ele ainda é mais alto.",
+      "Você é alto, mas ele ainda é mais alto",
+      "você é alto, mas ele ainda é mais alto"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-125-ex-004",
+    "type": "typing",
+    "levelId": "pt-125",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Count from one to ten.\"",
+    "acceptedAnswers": [
+      "Conta de um a dez.",
+      "conta de um a dez.",
+      "Conta de um a dez",
+      "conta de um a dez"
+    ],
+    "hint": ""
+  }
+]

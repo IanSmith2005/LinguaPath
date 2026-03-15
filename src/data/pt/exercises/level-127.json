@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt-127-ex-001",
+    "type": "typing",
+    "levelId": "pt-127",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I'll give you a present.\"",
+    "acceptedAnswers": [
+      "Eu vou te dar um presente.",
+      "eu vou te dar um presente.",
+      "Eu vou te dar um presente",
+      "eu vou te dar um presente"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-127-ex-002",
+    "type": "typing",
+    "levelId": "pt-127",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Thank you for the present.\"",
+    "acceptedAnswers": [
+      "Obrigado pelo presente.",
+      "obrigado pelo presente.",
+      "Obrigado pelo presente",
+      "obrigado pelo presente"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-127-ex-003",
+    "type": "typing",
+    "levelId": "pt-127",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"You're the only one who can do this.\"",
+    "acceptedAnswers": [
+      "Você é o único que pode fazer isso.",
+      "você é o único que pode fazer isso.",
+      "Você é o único que pode fazer isso",
+      "você é o único que pode fazer isso"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-127-ex-004",
+    "type": "typing",
+    "levelId": "pt-127",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"That was not the only problem.\"",
+    "acceptedAnswers": [
+      "Esse não era o único problema.",
+      "esse não era o único problema.",
+      "Esse não era o único problema",
+      "esse não era o único problema"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-127-ex-005",
+    "type": "typing",
+    "levelId": "pt-127",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I have a gift for you.\"",
+    "acceptedAnswers": [
+      "Eu tenho um presente para você.",
+      "eu tenho um presente para você.",
+      "Eu tenho um presente para você",
+      "eu tenho um presente para você"
+    ],
+    "hint": ""
+  }
+]

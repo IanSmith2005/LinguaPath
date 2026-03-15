@@ -1,0 +1,171 @@
+[
+  {
+    "id": "pt-045-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-045",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'acordar' mean?",
+    "options": [
+      "to sleep",
+      "to wake up",
+      "to eat",
+      "to shower"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Acordar' = to wake up."
+  },
+  {
+    "id": "pt-045-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-045",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'banho' mean?",
+    "options": [
+      "breakfast",
+      "shower / bath",
+      "room",
+      "morning"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Banho' = shower / bath."
+  },
+  {
+    "id": "pt-045-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-045",
+    "order": 3,
+    "points": 10,
+    "prompt": "'Pronto' means?",
+    "options": [
+      "tired",
+      "ready",
+      "late",
+      "clean"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Pronto' = ready."
+  },
+  {
+    "id": "pt-045-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-045",
+    "order": 4,
+    "points": 10,
+    "prompt": "'Café da manhã' means? (ch2 review)",
+    "options": [
+      "lunch",
+      "dinner",
+      "breakfast",
+      "coffee"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Café da manhã' = breakfast — from chapter 2."
+  },
+  {
+    "id": "pt-045-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-045",
+    "order": 5,
+    "points": 10,
+    "prompt": "Your alarm goes off at 7am. Which word describes what happens to you?",
+    "options": [
+      "dormir",
+      "banho",
+      "acordar",
+      "manhã"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Acordar' = to wake up."
+  },
+  {
+    "id": "pt-045-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-045",
+    "order": 6,
+    "points": 10,
+    "prompt": "Your friend says 'Eu já tomei banho.' What have they done?",
+    "options": [
+      "They already had breakfast.",
+      "They already showered.",
+      "They are ready to leave.",
+      "They woke up late."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Tomei banho' = took a shower."
+  },
+  {
+    "id": "pt-045-ex-007",
+    "type": "typing",
+    "levelId": "pt-045",
+    "order": 7,
+    "points": 15,
+    "prompt": "Say 'I'm going to shower.'",
+    "acceptedAnswers": [
+      "Eu vou tomar banho.",
+      "eu vou tomar banho.",
+      "Vou tomar banho.",
+      "vou tomar banho."
+    ],
+    "hint": "Vou tomar = I'm going to take. Banho = shower."
+  },
+  {
+    "id": "pt-045-ex-008",
+    "type": "typing",
+    "levelId": "pt-045",
+    "order": 8,
+    "points": 15,
+    "prompt": "Say 'I wake up early.'",
+    "acceptedAnswers": [
+      "Eu acordo cedo.",
+      "eu acordo cedo.",
+      "Acordo cedo.",
+      "acordo cedo."
+    ],
+    "hint": "Acordo = I wake up. Cedo = early."
+  },
+  {
+    "id": "pt-045-ex-009",
+    "type": "typing",
+    "levelId": "pt-045",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Bom ___!' — greeting your roommates in the morning.",
+    "acceptedAnswers": [
+      "dia",
+      "Dia"
+    ],
+    "hint": "Bom dia = good morning — from chapter 1."
+  },
+  {
+    "id": "pt-045-ex-010",
+    "type": "typing",
+    "levelId": "pt-045",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Eu estou ___.' — you're ready to go.",
+    "acceptedAnswers": [
+      "pronto",
+      "Pronto",
+      "pronta",
+      "Pronta"
+    ],
+    "hint": "Pronto/a = ready."
+  },
+  {
+    "id": "pt-045-ex-011",
+    "type": "typing",
+    "levelId": "pt-045",
+    "order": 11,
+    "points": 15,
+    "prompt": "Say you woke up early and you're going to shower before breakfast.",
+    "acceptedAnswers": [
+      "Acordei cedo. Vou tomar banho antes do café da manhã.",
+      "acordei cedo. vou tomar banho antes do café da manhã.",
+      "Acordei cedo e vou tomar banho.",
+      "acordei cedo e vou tomar banho."
+    ],
+    "hint": "Acordei cedo = I woke up early. Vou tomar banho = I'm going to shower."
+  }
+]

@@ -54,6 +54,7 @@ export function MultipleChoiceExercise({ exercise, onComplete }: MultipleChoiceE
             className={cn(
               'w-full px-5 py-3.5 rounded-xl border-2 text-left font-medium transition-all duration-200',
               'focus:outline-none focus-visible:ring-4 focus-visible:ring-blue-300',
+              state !== 'idle' && index === selected && index !== exercise.correctIndex && 'animate-shake',
               getOptionStyle(index)
             )}
           >

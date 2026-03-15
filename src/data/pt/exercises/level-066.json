@@ -1,0 +1,171 @@
+[
+  {
+    "id": "pt-066-ex-001",
+    "type": "multiple-choice",
+    "levelId": "pt-066",
+    "order": 1,
+    "points": 10,
+    "prompt": "What does 'dez' mean?",
+    "options": [
+      "five",
+      "eight",
+      "ten",
+      "twelve"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Dez' = ten."
+  },
+  {
+    "id": "pt-066-ex-002",
+    "type": "multiple-choice",
+    "levelId": "pt-066",
+    "order": 2,
+    "points": 10,
+    "prompt": "What does 'cem' mean?",
+    "options": [
+      "ten",
+      "fifty",
+      "hundred",
+      "thousand"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Cem' = hundred."
+  },
+  {
+    "id": "pt-066-ex-003",
+    "type": "multiple-choice",
+    "levelId": "pt-066",
+    "order": 3,
+    "points": 10,
+    "prompt": "What does 'mil' mean?",
+    "options": [
+      "hundred",
+      "thousand",
+      "million",
+      "ten"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Mil' = thousand."
+  },
+  {
+    "id": "pt-066-ex-004",
+    "type": "multiple-choice",
+    "levelId": "pt-066",
+    "order": 4,
+    "points": 10,
+    "prompt": "The price tag says 'Dois euros.' How much does it cost?",
+    "options": [
+      "one euro",
+      "two euros",
+      "ten euros",
+      "twenty euros"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Dois' = two."
+  },
+  {
+    "id": "pt-066-ex-005",
+    "type": "multiple-choice",
+    "levelId": "pt-066",
+    "order": 5,
+    "points": 10,
+    "prompt": "You want three of the same item. Which number do you say?",
+    "options": [
+      "dois",
+      "três",
+      "quatro",
+      "cinco"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Três' = three."
+  },
+  {
+    "id": "pt-066-ex-006",
+    "type": "multiple-choice",
+    "levelId": "pt-066",
+    "order": 6,
+    "points": 10,
+    "prompt": "'Cem euros por kilo.' This seems expensive. Which word describes it?",
+    "options": [
+      "barato",
+      "mil",
+      "caro",
+      "preço"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Caro' = expensive — from chapter 3."
+  },
+  {
+    "id": "pt-066-ex-007",
+    "type": "typing",
+    "levelId": "pt-066",
+    "order": 7,
+    "points": 15,
+    "prompt": "Tell the vendor you want two. 'Two, please.'",
+    "acceptedAnswers": [
+      "Dois, por favor.",
+      "dois, por favor.",
+      "Duas, por favor.",
+      "duas, por favor."
+    ],
+    "hint": "Dois/duas = two (masculine/feminine)."
+  },
+  {
+    "id": "pt-066-ex-008",
+    "type": "typing",
+    "levelId": "pt-066",
+    "order": 8,
+    "points": 15,
+    "prompt": "Say 'It costs ten euros.'",
+    "acceptedAnswers": [
+      "Custa dez euros.",
+      "custa dez euros.",
+      "É dez euros.",
+      "é dez euros."
+    ],
+    "hint": "Custa = it costs. Dez = ten."
+  },
+  {
+    "id": "pt-066-ex-009",
+    "type": "typing",
+    "levelId": "pt-066",
+    "order": 9,
+    "points": 15,
+    "prompt": "Fill in the gap: 'São ___ euros.' — it's one hundred euros.",
+    "acceptedAnswers": [
+      "cem",
+      "Cem"
+    ],
+    "hint": "Cem = hundred."
+  },
+  {
+    "id": "pt-066-ex-010",
+    "type": "typing",
+    "levelId": "pt-066",
+    "order": 10,
+    "points": 15,
+    "prompt": "Fill in the gap: 'Quero ___ camisas.' — I want three shirts.",
+    "acceptedAnswers": [
+      "três",
+      "Três",
+      "tres",
+      "Tres"
+    ],
+    "hint": "Três = three."
+  },
+  {
+    "id": "pt-066-ex-011",
+    "type": "typing",
+    "levelId": "pt-066",
+    "order": 11,
+    "points": 15,
+    "prompt": "Ask for three items and say the price is too high.",
+    "acceptedAnswers": [
+      "Quero três. O preço está muito alto!",
+      "quero três. o preço está muito alto!",
+      "Três, por favor. O preço é muito caro.",
+      "três, por favor. o preço é muito caro."
+    ],
+    "hint": "Três = three. Preço = price. Alto / caro = high / expensive."
+  }
+]

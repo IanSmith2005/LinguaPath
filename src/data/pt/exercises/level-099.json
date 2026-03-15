@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt-099-ex-001",
+    "type": "typing",
+    "levelId": "pt-099",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Is that a common name?\"",
+    "acceptedAnswers": [
+      "Aquele é um nome comum?",
+      "aquele é um nome comum?",
+      "Aquele é um nome comum",
+      "aquele é um nome comum"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-099-ex-002",
+    "type": "typing",
+    "levelId": "pt-099",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"It's eight o'clock in the morning.\"",
+    "acceptedAnswers": [
+      "São oito da manhã.",
+      "são oito da manhã.",
+      "São oito da manhã",
+      "são oito da manhã"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-099-ex-003",
+    "type": "typing",
+    "levelId": "pt-099",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"They have a lot in common.\"",
+    "acceptedAnswers": [
+      "Eles têm muito em comum.",
+      "eles têm muito em comum.",
+      "Eles têm muito em comum",
+      "eles têm muito em comum"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-099-ex-004",
+    "type": "typing",
+    "levelId": "pt-099",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"It is two o'clock in the morning.\"",
+    "acceptedAnswers": [
+      "São duas da manhã.",
+      "são duas da manhã.",
+      "São duas da manhã",
+      "são duas da manhã"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-099-ex-005",
+    "type": "typing",
+    "levelId": "pt-099",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I have a lot in common with him.\"",
+    "acceptedAnswers": [
+      "Tenho muito em comum com ele.",
+      "tenho muito em comum com ele.",
+      "Tenho muito em comum com ele",
+      "tenho muito em comum com ele"
+    ],
+    "hint": ""
+  }
+]

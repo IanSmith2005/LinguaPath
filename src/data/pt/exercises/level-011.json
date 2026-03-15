@@ -150,5 +150,20 @@
       "o voo chegou tarde."
     ],
     "hint": "Chegou = arrived. Tarde = late."
+  },
+  {
+    "id": "pt-011-ex-011",
+    "type": "typing",
+    "levelId": "pt-011",
+    "order": 11,
+    "points": 15,
+    "prompt": "Say it's early and you need to be at the airport now.",
+    "acceptedAnswers": [
+      "É cedo mas preciso estar no aeroporto agora.",
+      "é cedo mas preciso estar no aeroporto agora.",
+      "Ainda é cedo. Preciso ir ao aeroporto agora.",
+      "ainda é cedo. preciso ir ao aeroporto agora."
+    ],
+    "hint": "Cedo = early. Aeroporto = airport. Agora = now."
   }
 ]

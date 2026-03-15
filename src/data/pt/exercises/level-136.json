@@ -1,0 +1,47 @@
+[
+  {
+    "id": "pt-136-ex-001",
+    "type": "typing",
+    "levelId": "pt-136",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Any time.\"",
+    "acceptedAnswers": [
+      "A qualquer hora.",
+      "a qualquer hora.",
+      "A qualquer hora",
+      "a qualquer hora"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-136-ex-002",
+    "type": "typing",
+    "levelId": "pt-136",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Anybody can do that.\"",
+    "acceptedAnswers": [
+      "Qualquer um pode fazer isso.",
+      "qualquer um pode fazer isso.",
+      "Qualquer um pode fazer isso",
+      "qualquer um pode fazer isso"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-136-ex-003",
+    "type": "typing",
+    "levelId": "pt-136",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"You have to pick one.\"",
+    "acceptedAnswers": [
+      "Você tem que escolher um.",
+      "você tem que escolher um.",
+      "Você tem que escolher um",
+      "você tem que escolher um"
+    ],
+    "hint": ""
+  }
+]

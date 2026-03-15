@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt-114-ex-001",
+    "type": "typing",
+    "levelId": "pt-114",
+    "order": 1,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Is the wine red?\"",
+    "acceptedAnswers": [
+      "É vinho tinto?",
+      "é vinho tinto?",
+      "É vinho tinto",
+      "é vinho tinto"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-114-ex-002",
+    "type": "typing",
+    "levelId": "pt-114",
+    "order": 2,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Yes, the wine is red.\"",
+    "acceptedAnswers": [
+      "Sim, o vinho é tinto.",
+      "sim, o vinho é tinto.",
+      "Sim, o vinho é tinto",
+      "sim, o vinho é tinto"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-114-ex-003",
+    "type": "typing",
+    "levelId": "pt-114",
+    "order": 3,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"The wine was red.\"",
+    "acceptedAnswers": [
+      "O vinho era tinto.",
+      "o vinho era tinto.",
+      "O vinho era tinto",
+      "o vinho era tinto"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-114-ex-004",
+    "type": "typing",
+    "levelId": "pt-114",
+    "order": 4,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"Red wine, please.\"",
+    "acceptedAnswers": [
+      "Vinho tinto, por favor.",
+      "vinho tinto, por favor.",
+      "Vinho tinto, por favor",
+      "vinho tinto, por favor"
+    ],
+    "hint": ""
+  },
+  {
+    "id": "pt-114-ex-005",
+    "type": "typing",
+    "levelId": "pt-114",
+    "order": 5,
+    "points": 15,
+    "prompt": "Translate to Portuguese: \"I like red wine.\"",
+    "acceptedAnswers": [
+      "Eu gosto de vinho tinto.",
+      "eu gosto de vinho tinto.",
+      "Eu gosto de vinho tinto",
+      "eu gosto de vinho tinto"
+    ],
+    "hint": ""
+  }
+]
