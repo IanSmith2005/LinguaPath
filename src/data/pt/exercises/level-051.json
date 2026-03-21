@@ -131,7 +131,7 @@
     "levelId": "pt-051",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Para ___, por favor.' — for me, please.",
+    "prompt": "Fill in the gap: 'Para ___, por favor.'. For me, please.",
     "acceptedAnswers": [
       "mim",
       "Mim"

@@ -85,7 +85,7 @@
     "levelId": "pt-052",
     "order": 6,
     "points": 10,
-    "prompt": "You take a bite of the tiramisu and close your eyes. 'Que ___!' — which word fits?",
+    "prompt": "You take a bite of the tiramisu and close your eyes. 'Que ___!'. Which word fits?",
     "options": [
       "salgado",
       "frio",
@@ -93,7 +93,7 @@
       "quente"
     ],
     "correctIndex": 2,
-    "explanation": "'Gostoso' = tasty — perfect for dessert."
+    "explanation": "'Gostoso' = tasty, perfect for dessert."
   },
   {
     "id": "pt-052-ex-007",
@@ -131,7 +131,7 @@
     "levelId": "pt-052",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'O pão está muito ___.' — the bread is very salty.",
+    "prompt": "Fill in the gap: 'O pão está muito ___.'. The bread is very salty.",
     "acceptedAnswers": [
       "salgado",
       "Salgado"
@@ -144,7 +144,7 @@
     "levelId": "pt-052",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'A comida está muito ___.' — the food is very tasty.",
+    "prompt": "Fill in the gap: 'A comida está muito ___.'. The food is very tasty.",
     "acceptedAnswers": [
       "gostosa",
       "Gostosa",

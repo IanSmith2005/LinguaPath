@@ -131,7 +131,7 @@
     "levelId": "pt-063",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Vamos ___ juntos.' — let's eat together.",
+    "prompt": "Fill in the gap: 'Vamos ___ juntos.'. Let's eat together.",
     "acceptedAnswers": [
       "comer",
       "Comer"
@@ -144,7 +144,7 @@
     "levelId": "pt-063",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Preciso ___ um momento.' — I need to wait a moment.",
+    "prompt": "Fill in the gap: 'Preciso ___ um momento.'. I need to wait a moment.",
     "acceptedAnswers": [
       "esperar",
       "Esperar"

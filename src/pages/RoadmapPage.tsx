@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate, useLocation } from 'react-router-dom'
 import { TopNav } from '../components/layout/TopNav'
 import { ChapterSidebar } from '../components/sidebar/ChapterSidebar'
 import { GlobeRenderer } from '../globe/GlobeRenderer'
@@ -12,9 +12,11 @@ import { useChapters } from '../hooks/useChapters'
 
 export function RoadmapPage() {
   const navigate = useNavigate()
+  const location = useLocation()
+  const justCompletedLevelId = (location.state as { justCompletedLevelId?: string } | null)?.justCompletedLevelId ?? null
   const { langCode, isValid, languageConfig } = useLanguage()
   const { levels, isLoading: levelsLoading } = useLevels(langCode)
-  const { progress, isLoading: progressLoading, languageProgress, currentLevel } = useProgress()
+  const { progress, isLoading: progressLoading, languageProgress, currentLevel, refresh } = useProgress()
   const { currentStreak, streakActive } = useStreak(progress)
 
   // Only one chapter accordion open at a time
@@ -27,9 +29,12 @@ export function RoadmapPage() {
   const [passportOpen, setPassportOpen] = useState(false)
   // Dev mode: unlock all levels
   const [devMode, setDevMode] = useState(() => localStorage.getItem('lpa:devmode') === 'true')
+  // Unlock animation
+  const [newlyUnlockedChapterId, setNewlyUnlockedChapterId] = useState<string | null>(null)
 
   const langProgress = languageProgress(langCode)
   const { chapterNodes } = useChapters(langCode, levels, langProgress, devMode)
+  const isLoading = levelsLoading || progressLoading
 
   function toggleDevMode() {
     setDevMode((prev) => {
@@ -39,15 +44,43 @@ export function RoadmapPage() {
     })
   }
 
-  // Auto-open and highlight the first available chapter on load
+  // Auto-open and highlight the correct chapter on load.
+  // When returning from a completed level, open that level's chapter.
+  // Otherwise fall back to the first non-locked chapter.
   useEffect(() => {
     if (chapterNodes.length === 0 || activeChapterId) return
-    const first = chapterNodes.find((n) => n.state !== 'locked')
-    if (first) {
-      setActiveChapterId(first.chapter.id)
-      setOpenChapterId(first.chapter.id)
+    let target = justCompletedLevelId
+      ? chapterNodes.find(n => n.chapter.levelIds.includes(justCompletedLevelId))
+      : null
+    if (!target) target = chapterNodes.find(n => n.state !== 'locked') ?? null
+    if (target) {
+      setActiveChapterId(target.chapter.id)
+      setOpenChapterId(target.chapter.id)
     }
-  }, [chapterNodes, activeChapterId])
+  }, [chapterNodes, activeChapterId, justCompletedLevelId])
+
+  // Detect newly unlocked chapters by comparing to last-seen states in localStorage
+  useEffect(() => {
+    if (isLoading || chapterNodes.length === 0) return
+    const key = `lpa:seen-chapters:${langCode}`
+    const lastSeen = JSON.parse(localStorage.getItem(key) ?? '{}') as Record<string, string>
+
+    let newlyUnlocked: string | null = null
+    for (const node of chapterNodes) {
+      // Only animate when a chapter transitions locked → available (not on first-ever load)
+      if (node.state === 'available' && lastSeen[node.chapter.id] === 'locked') {
+        newlyUnlocked = node.chapter.id
+        break
+      }
+    }
+
+    // Persist current states for next comparison
+    const snapshot: Record<string, string> = {}
+    for (const node of chapterNodes) snapshot[node.chapter.id] = node.state
+    localStorage.setItem(key, JSON.stringify(snapshot))
+
+    if (newlyUnlocked) setNewlyUnlockedChapterId(newlyUnlocked)
+  }, [chapterNodes, isLoading, langCode])
 
   /* ── Invalid language ── */
   if (!isValid) {
@@ -72,14 +105,12 @@ export function RoadmapPage() {
     )
   }
 
-  const isLoading = levelsLoading || progressLoading
-
   return (
     <div className="h-screen flex flex-col overflow-hidden" style={{ background: '#faf0d7' }}>
       {/* Top nav with passport button */}
       <TopNav
         langCode={langCode}
-        currentLevel={currentLevel(langCode)}
+        xp={progress?.xp ?? 0}
         streak={currentStreak}
         streakActive={streakActive}
         onOpenPassport={() => setPassportOpen(true)}
@@ -186,8 +217,25 @@ export function RoadmapPage() {
                 setActiveChapterId(id)
                 setOpenChapterId(id)
               }}
+              onLessonClick={async (levelId) => {
+                if (!languageConfig) return
+                const exercises = await languageConfig.getExercisesForLevel(levelId)
+                if (exercises.length === 0) return
+                const completedIds = new Set(
+                  langProgress?.levels[levelId]?.exerciseResults.map((r) => r.exerciseId) ?? []
+                )
+                const first = exercises.find((ex) => !completedIds.has(ex.id)) ?? exercises[0]
+                navigate(`/learn/${langCode}/level/${levelId}/exercise/${first.id}`)
+              }}
+              newlyUnlockedChapterId={newlyUnlockedChapterId}
+              onUnlockAnimationDone={() => setNewlyUnlockedChapterId(null)}
               zoomLevel={globeZoom}
               onZoomChange={setGlobeZoom}
+              devMode={devMode}
+              onToggleDevMode={toggleDevMode}
+              justCompletedLevelId={justCompletedLevelId}
+              getExercisesForLevel={languageConfig?.getExercisesForLevel.bind(languageConfig)}
+              onXpEarned={refresh}
             />
             {/* Dev mode toggle */}
             <button

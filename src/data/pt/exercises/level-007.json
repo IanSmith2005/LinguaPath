@@ -154,7 +154,7 @@
     "levelId": "pt-007",
     "order": 11,
     "points": 15,
-    "prompt": "Fill in the gap: 'Desculpe, ___ entendo.' — you bumped into someone and can't follow what they say. What word goes in the blank?",
+    "prompt": "Fill in the gap: 'Desculpe, ___ entendo.'. You bumped into someone and can't follow what they say. What word goes in the blank?",
     "acceptedAnswers": [
       "não",
       "Não"
@@ -167,7 +167,7 @@
     "levelId": "pt-007",
     "order": 12,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu ___ turista.' — you're explaining why you're here. What verb 'to be' goes here?",
+    "prompt": "Fill in the gap: 'Eu ___ turista.'. You're explaining why you're here. What verb 'to be' goes here?",
     "acceptedAnswers": [
       "sou",
       "Sou"
@@ -195,7 +195,7 @@
     "levelId": "pt-007",
     "order": 14,
     "points": 15,
-    "prompt": "Meet someone at the airport: greet them, introduce yourself, and ask their name.",
+    "prompt": "Meet someone at the airport as Ana or João: greet them, introduce yourself, and ask their name.",
     "acceptedAnswers": [
       "Olá! Meu nome é Ana. Qual é o seu nome?",
       "olá! meu nome é ana. qual é o seu nome?",

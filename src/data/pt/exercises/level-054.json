@@ -77,7 +77,7 @@
       "Está muito gostoso."
     ],
     "correctIndex": 1,
-    "explanation": "Ice cream should be cold — 'quente' (warm) is the problem."
+    "explanation": "Ice cream should be cold, 'quente' (warm) is the problem."
   },
   {
     "id": "pt-054-ex-006",
@@ -116,7 +116,7 @@
     "levelId": "pt-054",
     "order": 8,
     "points": 15,
-    "prompt": "Fill in the gap: 'A ___ está muito gostosa.' — the food is very tasty.",
+    "prompt": "Fill in the gap: 'A ___ está muito gostosa.'. The food is very tasty.",
     "acceptedAnswers": [
       "comida",
       "Comida"
@@ -144,7 +144,7 @@
     "levelId": "pt-054",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu ___ a pizza.' — I want the pizza.",
+    "prompt": "Fill in the gap: 'Eu ___ a pizza.'. I want the pizza.",
     "acceptedAnswers": [
       "quero",
       "Quero"

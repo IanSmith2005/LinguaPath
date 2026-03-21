@@ -57,7 +57,7 @@
       "room"
     ],
     "correctIndex": 2,
-    "explanation": "'Recepção' = reception — the front desk."
+    "explanation": "'Recepção' = reception, the front desk."
   },
   {
     "id": "pt-017-ex-005",
@@ -72,7 +72,7 @@
       "hotel"
     ],
     "correctIndex": 3,
-    "explanation": "'Hotel' = hotel — identical to English."
+    "explanation": "'Hotel' = hotel, identical to English."
   },
   {
     "id": "pt-017-ex-006",
@@ -125,7 +125,7 @@
     "type": "typing",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Meu ___ é pequeno.' — your room is tiny. What word fills the gap?",
+    "prompt": "Fill in the gap: 'Meu ___ é pequeno.'. Your room is tiny. What word fills the gap?",
     "acceptedAnswers": [
       "quarto",
       "Quarto"
@@ -137,7 +137,7 @@
     "type": "typing",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu tenho uma ___.' — confirming you have a booking. What word completes it?",
+    "prompt": "Fill in the gap: 'Eu tenho uma ___.'. Confirming you have a booking. What word completes it?",
     "acceptedAnswers": [
       "reserva",
       "Reserva"

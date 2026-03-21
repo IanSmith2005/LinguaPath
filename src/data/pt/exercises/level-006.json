@@ -127,7 +127,7 @@
     "levelId": "pt-006",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Boa ___, obrigado!' — you're leaving a restaurant at 9pm. What time greeting goes in the blank?",
+    "prompt": "Fill in the gap: 'Boa ___, obrigado!'. You're leaving a restaurant at 9pm. What time greeting goes in the blank?",
     "acceptedAnswers": [
       "noite",
       "Noite"
@@ -140,7 +140,7 @@
     "levelId": "pt-006",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: '___ favor, pode repetir?' — politely asking someone to repeat. What word starts the sentence?",
+    "prompt": "Fill in the gap: '___ favor, pode repetir?'. Politely asking someone to repeat. What word starts the sentence?",
     "acceptedAnswers": [
       "Por",
       "por"
@@ -169,7 +169,7 @@
     "levelId": "pt-006",
     "order": 12,
     "points": 15,
-    "prompt": "Put it all together: greet someone, give your name, and say where you're from.",
+    "prompt": "Put it all together as Ana (from Brazil) or João (from Portugal): greet someone, give your name, and say where you're from.",
     "acceptedAnswers": [
       "Olá! Meu nome é Ana. Sou do Brasil.",
       "olá! meu nome é ana. sou do brasil.",

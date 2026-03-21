@@ -148,7 +148,7 @@
     "levelId": "pt-043",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu tenho um ___.' — you have a problem.",
+    "prompt": "Fill in the gap: 'Eu tenho um ___.'. You have a problem.",
     "acceptedAnswers": [
       "problema",
       "Problema"

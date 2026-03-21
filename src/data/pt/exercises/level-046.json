@@ -133,7 +133,7 @@
     "levelId": "pt-046",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'A minha ___ é amanhã.' — your departure is tomorrow.",
+    "prompt": "Fill in the gap: 'A minha ___ é amanhã.'. Your departure is tomorrow.",
     "acceptedAnswers": [
       "partida",
       "Partida"
@@ -146,7 +146,7 @@
     "levelId": "pt-046",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'A ___ viagem vai ser em Roma.' — the next trip will be in Rome.",
+    "prompt": "Fill in the gap: 'A ___ viagem vai ser em Roma.'. The next trip will be in Rome.",
     "acceptedAnswers": [
       "próxima",
       "Próxima",

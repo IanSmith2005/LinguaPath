@@ -122,7 +122,7 @@
     "type": "typing",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu ___ no hotel.' — you walk through the hotel entrance.",
+    "prompt": "Fill in the gap: 'Eu ___ no hotel.'. You walk through the hotel entrance.",
     "acceptedAnswers": [
       "entro",
       "Entro"
@@ -134,7 +134,7 @@
     "type": "typing",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu ___ às oito.' — you're telling the receptionist when you'll be leaving.",
+    "prompt": "Fill in the gap: 'Eu ___ às oito.'. You're telling the receptionist when you'll be leaving.",
     "acceptedAnswers": [
       "saio",
       "Saio"

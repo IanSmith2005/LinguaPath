@@ -135,7 +135,7 @@
     "levelId": "pt-049",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Uma ___ para dois, por favor.' — a table for two.",
+    "prompt": "Fill in the gap: 'Uma ___ para dois, por favor.'. A table for two.",
     "acceptedAnswers": [
       "mesa",
       "Mesa"
@@ -148,7 +148,7 @@
     "levelId": "pt-049",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'A ___ está deliciosa.' — the food is delicious.",
+    "prompt": "Fill in the gap: 'A ___ está deliciosa.'. The food is delicious.",
     "acceptedAnswers": [
       "comida",
       "Comida"

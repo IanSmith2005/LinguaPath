@@ -77,7 +77,7 @@
       "hora"
     ],
     "correctIndex": 1,
-    "explanation": "'Silêncio' = silence — keep it quiet at midnight."
+    "explanation": "'Silêncio' = silence, keep it quiet at midnight."
   },
   {
     "id": "pt-038-ex-006",
@@ -114,7 +114,7 @@
     "levelId": "pt-038",
     "order": 8,
     "points": 15,
-    "prompt": "Fill in the gap: 'Tem muito ___.' — it's very noisy.",
+    "prompt": "Fill in the gap: 'Tem muito ___.'. It's very noisy.",
     "acceptedAnswers": [
       "barulho",
       "Barulho"
@@ -127,7 +127,7 @@
     "levelId": "pt-038",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'O café da manhã é ___.' — breakfast is free.",
+    "prompt": "Fill in the gap: 'O café da manhã é ___.'. Breakfast is free.",
     "acceptedAnswers": [
       "grátis",
       "Grátis",

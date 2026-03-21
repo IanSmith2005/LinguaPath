@@ -118,7 +118,7 @@
     "levelId": "pt-015",
     "order": 8,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu ___ português.' — you're telling someone you speak the language. What verb form goes here?",
+    "prompt": "Fill in the gap: 'Eu ___ português.'. You're telling someone you speak the language. What verb form goes here?",
     "acceptedAnswers": [
       "falo",
       "Falo"
@@ -131,7 +131,7 @@
     "levelId": "pt-015",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'O avião ___ agora.' — the plane is departing this moment. What verb form means 'leaves'?",
+    "prompt": "Fill in the gap: 'O avião ___ agora.'. The plane is departing this moment. What verb form means 'leaves'?",
     "acceptedAnswers": [
       "sai",
       "Sai"

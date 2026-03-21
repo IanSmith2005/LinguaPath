@@ -77,7 +77,7 @@
       "France"
     ],
     "correctIndex": 2,
-    "explanation": "Portugal — the country you just landed in!"
+    "explanation": "Portugal, the country you just landed in!"
   },
   {
     "id": "pt-005-ex-006",
@@ -118,7 +118,7 @@
     "levelId": "pt-005",
     "order": 8,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu sou da ___.' — you're from the Netherlands. What country name fills the gap?",
+    "prompt": "Fill in the gap: 'Eu sou da ___.'. You're from the Netherlands. What country name fills the gap?",
     "acceptedAnswers": [
       "Holanda",
       "holanda"
@@ -131,7 +131,7 @@
     "levelId": "pt-005",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu sou ___.' — you're here on holiday. What word describes your status?",
+    "prompt": "Fill in the gap: 'Eu sou ___.'. You're here on holiday. What word describes your status?",
     "acceptedAnswers": [
       "turista",
       "Turista",

@@ -93,7 +93,7 @@
       "sobremesa"
     ],
     "correctIndex": 2,
-    "explanation": "'Suco' = juice — refreshing and fruity."
+    "explanation": "'Suco' = juice, refreshing and fruity."
   },
   {
     "id": "pt-050-ex-007",
@@ -131,7 +131,7 @@
     "levelId": "pt-050",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Um ___ tinto, por favor.' — a red wine.",
+    "prompt": "Fill in the gap: 'Um ___ tinto, por favor.'. A red wine.",
     "acceptedAnswers": [
       "vinho",
       "Vinho"
@@ -144,7 +144,7 @@
     "levelId": "pt-050",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu quero ___ de laranja.' — I want orange juice.",
+    "prompt": "Fill in the gap: 'Eu quero ___ de laranja.'. I want orange juice.",
     "acceptedAnswers": [
       "suco",
       "Suco"

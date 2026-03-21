@@ -19,6 +19,7 @@ function defaultProgress(): UserProgress {
     activeLanguage: 'pt',
     languages: {},
     streak: { ...DEFAULT_STREAK },
+    xp: 0,
   }
 }
 
@@ -45,7 +46,8 @@ export async function setActiveLanguage(languageCode: string): Promise<UserProgr
 export async function recordExerciseResult(
   languageCode: string,
   level: Level,
-  result: ExerciseResult
+  result: ExerciseResult,
+  chapterLevelIds?: string[]
 ): Promise<{ progress: UserProgress; levelJustCompleted: boolean }> {
   const progress = await loadUserProgress()
 
@@ -85,6 +87,15 @@ export async function recordExerciseResult(
   if (levelJustCompleted) {
     existing.completedAt = new Date().toISOString()
     progress.streak = recordLevelCompletion(progress.streak, existing.completedAt)
+    // XP: +50 for level, +200 bonus if entire island is now complete
+    if (!('xp' in progress)) (progress as UserProgress).xp = 0
+    progress.xp = (progress.xp ?? 0) + 50
+    if (chapterLevelIds && chapterLevelIds.length > 0) {
+      const allDone = chapterLevelIds.every(
+        id => id === level.id || langProgress.levels[id]?.isComplete === true
+      )
+      if (allDone) progress.xp += 200
+    }
   }
 
   // Maintain review queue: add on failure, remove on success
@@ -110,6 +121,14 @@ export async function recordExerciseResult(
   return { progress, levelJustCompleted }
 }
 
+export async function recordFlashcardReview(cardCount: number): Promise<UserProgress> {
+  const progress = await loadUserProgress()
+  if (!('xp' in progress)) (progress as UserProgress).xp = 0
+  progress.xp = (progress.xp ?? 0) + cardCount * 2
+  await saveUserProgress(progress)
+  return progress
+}
+
 export async function removeFromReviewQueue(
   languageCode: string,
   exerciseId: string
@@ -122,6 +141,37 @@ export async function removeFromReviewQueue(
     )
     await saveUserProgress(progress)
   }
+}
+
+export async function forceCompleteLevel(
+  languageCode: string,
+  level: Level,
+  allExerciseIds: string[]
+): Promise<void> {
+  const progress = await loadUserProgress()
+  if (!progress.languages[languageCode]) {
+    progress.languages[languageCode] = defaultLanguageProgress(languageCode)
+  }
+  const now = new Date().toISOString()
+  const fakeResults: ExerciseResult[] = allExerciseIds.map((id) => ({
+    exerciseId: id,
+    passed: true,
+    score: 100,
+    attemptedAt: now,
+  }))
+  const levelProgress: LevelProgress = {
+    levelId: level.id,
+    startedAt: now,
+    completedAt: now,
+    isComplete: true,
+    score: 100,
+    exerciseResults: fakeResults,
+  }
+  progress.languages[languageCode].levels[level.id] = levelProgress
+  progress.streak = recordLevelCompletion(progress.streak, now)
+  if (!('xp' in progress)) (progress as UserProgress).xp = 0
+  progress.xp = (progress.xp ?? 0) + 50
+  await saveUserProgress(progress)
 }
 
 export async function resetProgress(): Promise<void> {

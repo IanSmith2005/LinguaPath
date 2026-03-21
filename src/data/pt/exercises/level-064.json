@@ -132,7 +132,7 @@
     "levelId": "pt-064",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Não ___ de peixe.' — I don't like fish.",
+    "prompt": "Fill in the gap: 'Não ___ de peixe.'. I don't like fish.",
     "acceptedAnswers": [
       "gosto",
       "Gosto"

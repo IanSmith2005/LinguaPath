@@ -45,7 +45,7 @@
       "to give"
     ],
     "correctIndex": 2,
-    "explanation": "'Pagar' = to pay — from chapter 2."
+    "explanation": "'Pagar' = to pay, from chapter 2."
   },
   {
     "id": "pt-079-ex-004",
@@ -61,7 +61,7 @@
       "to choose"
     ],
     "correctIndex": 1,
-    "explanation": "'Trocar' = to exchange — from chapter 3."
+    "explanation": "'Trocar' = to exchange, from chapter 3."
   },
   {
     "id": "pt-079-ex-005",
@@ -133,7 +133,7 @@
     "levelId": "pt-079",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Vou ___ com cartão.' — I'm going to pay by card.",
+    "prompt": "Fill in the gap: 'Vou ___ com cartão.'. I'm going to pay by card.",
     "acceptedAnswers": [
       "pagar",
       "Pagar"
@@ -146,7 +146,7 @@
     "levelId": "pt-079",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Posso ___?' — can I exchange?",
+    "prompt": "Fill in the gap: 'Posso ___?'. Can I exchange?",
     "acceptedAnswers": [
       "trocar",
       "Trocar"

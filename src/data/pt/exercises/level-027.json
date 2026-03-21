@@ -122,7 +122,7 @@
     "type": "typing",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'A ___ está ali.' — the waiter points to where you'll be seated.",
+    "prompt": "Fill in the gap: 'A ___ está ali.'. The waiter points to where you'll be seated.",
     "acceptedAnswers": [
       "mesa",
       "Mesa"
@@ -134,7 +134,7 @@
     "type": "typing",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: '___ açúcar.' — you prefer your coffee black, no sugar.",
+    "prompt": "Fill in the gap: '___ açúcar.'. You prefer your coffee black, no sugar.",
     "acceptedAnswers": [
       "Sem",
       "sem"

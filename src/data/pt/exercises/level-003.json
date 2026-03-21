@@ -13,7 +13,7 @@
       "Repeat"
     ],
     "correctIndex": 2,
-    "explanation": "'Não' is simply 'no' — also used as a negation prefix, as in 'não entendo'."
+    "explanation": "'Não' is simply 'no', also used as a negation prefix, as in 'não entendo'."
   },
   {
     "id": "pt-003-ex-002",
@@ -45,7 +45,7 @@
       "I hear"
     ],
     "correctIndex": 1,
-    "explanation": "'Entendo' comes from 'entender' — to understand. 'Eu entendo' = I understand."
+    "explanation": "'Entendo' comes from 'entender', to understand. 'Eu entendo' = I understand."
   },
   {
     "id": "pt-003-ex-004",
@@ -61,7 +61,7 @@
       "I can't hear you"
     ],
     "correctIndex": 2,
-    "explanation": "'Não' negates the verb — 'não entendo' = I don't understand."
+    "explanation": "'Não' negates the verb, 'não entendo' = I don't understand."
   },
   {
     "id": "pt-003-ex-005",
@@ -118,7 +118,7 @@
     "levelId": "pt-003",
     "order": 8,
     "points": 15,
-    "prompt": "Fill in the gap: '___ entendo.' — the announcement is too fast. What word creates 'I don't understand'?",
+    "prompt": "Fill in the gap: '___ entendo.'. The announcement is too fast. What word creates 'I don't understand'?",
     "acceptedAnswers": [
       "Não",
       "não"
@@ -131,7 +131,7 @@
     "levelId": "pt-003",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Pode ___?' — you want the officer to say it again. What verb means 'to repeat'?",
+    "prompt": "Fill in the gap: 'Pode ___?'. You want the officer to say it again. What verb means 'to repeat'?",
     "acceptedAnswers": [
       "repetir",
       "Repetir"

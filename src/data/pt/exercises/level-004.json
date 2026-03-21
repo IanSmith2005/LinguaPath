@@ -61,7 +61,7 @@
       "How are you?"
     ],
     "correctIndex": 1,
-    "explanation": "'Prazer' literally means 'pleasure' — used as 'nice to meet you'."
+    "explanation": "'Prazer' literally means 'pleasure', used as 'nice to meet you'."
   },
   {
     "id": "pt-004-ex-005",
@@ -77,7 +77,7 @@
       "to understand"
     ],
     "correctIndex": 1,
-    "explanation": "'Chamar-se' is a reflexive verb — 'eu me chamo' = I am called / my name is."
+    "explanation": "'Chamar-se' is a reflexive verb, 'eu me chamo' = I am called / my name is."
   },
   {
     "id": "pt-004-ex-006",
@@ -118,7 +118,7 @@
     "levelId": "pt-004",
     "order": 8,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu me ___ João.' — he is introducing himself. What form of chamar-se goes here?",
+    "prompt": "Fill in the gap: 'Eu me ___ João.'. He is introducing himself. What form of chamar-se goes here?",
     "acceptedAnswers": [
       "chamo",
       "Chamo"
@@ -131,7 +131,7 @@
     "levelId": "pt-004",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Meu ___ é Ana.' — she's stating her name. What word means 'name'?",
+    "prompt": "Fill in the gap: 'Meu ___ é Ana.'. She's stating her name. What word means 'name'?",
     "acceptedAnswers": [
       "nome",
       "Nome"
@@ -161,7 +161,7 @@
     "levelId": "pt-004",
     "order": 11,
     "points": 15,
-    "prompt": "Introduce yourself and say it's a pleasure to meet someone.",
+    "prompt": "Introduce yourself as Ana or João and say it's a pleasure to meet someone.",
     "acceptedAnswers": [
       "Meu nome é Ana. Prazer em conhecer você!",
       "meu nome é ana. prazer em conhecer você!",

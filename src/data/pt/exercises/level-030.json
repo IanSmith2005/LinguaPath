@@ -124,7 +124,7 @@
     "type": "typing",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Este lugar é ___.' — referring to a well-known Lisbon landmark.",
+    "prompt": "Fill in the gap: 'Este lugar é ___.'. Referring to a well-known Lisbon landmark.",
     "acceptedAnswers": [
       "famoso",
       "Famoso"
@@ -136,7 +136,7 @@
     "type": "typing",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu ___ muito.' — you're explaining that you travel frequently.",
+    "prompt": "Fill in the gap: 'Eu ___ muito.'. You're explaining that you travel frequently.",
     "acceptedAnswers": [
       "viajo",
       "Viajo"

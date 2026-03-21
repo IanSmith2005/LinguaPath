@@ -4,7 +4,7 @@
     "languageCode": "pt",
     "order": 1,
     "title": "Greetings",
-    "description": "First words at arrivals — hello, good morning, goodbye",
+    "description": "First words at arrivals. Hello, good morning, goodbye",
     "icon": "👋",
     "colorClass": "bg-green-500",
     "completion": {
@@ -30,7 +30,7 @@
     "languageCode": "pt",
     "order": 2,
     "title": "Polite Words",
-    "description": "Please, thank you, sorry — the basics of being polite",
+    "description": "Please, thank you, sorry. The basics of being polite",
     "icon": "🙏",
     "colorClass": "bg-green-500",
     "completion": {
@@ -56,7 +56,7 @@
     "languageCode": "pt",
     "order": 3,
     "title": "Understanding",
-    "description": "Yes, no, maybe — and asking someone to repeat",
+    "description": "Yes, no, maybe. And asking someone to repeat",
     "icon": "💬",
     "colorClass": "bg-green-500",
     "completion": {
@@ -134,7 +134,7 @@
     "languageCode": "pt",
     "order": 6,
     "title": "Chapter Review",
-    "description": "Everything from the arrivals hall — tested in the taxi",
+    "description": "The arrivals hall, the information desk, the taxi rank. Everything from your first hour, tested together",
     "icon": "🔄",
     "colorClass": "bg-teal-500",
     "completion": {
@@ -161,7 +161,7 @@
     "languageCode": "pt",
     "order": 7,
     "title": "Halfway Exam",
-    "description": "Your first morning in Lisbon — no hints, real situations",
+    "description": "Halfway across the island. No hints, real situations. The airport is behind you; the harbour is ahead",
     "icon": "📝",
     "colorClass": "bg-orange-500",
     "completion": {
@@ -190,7 +190,7 @@
     "languageCode": "pt",
     "order": 8,
     "title": "Airport Words",
-    "description": "Flights, passports, luggage — words you need at the terminal",
+    "description": "Flights, passports, luggage. Words you need at the terminal",
     "icon": "✈️",
     "colorClass": "bg-green-500",
     "completion": {
@@ -216,7 +216,7 @@
     "languageCode": "pt",
     "order": 9,
     "title": "Directions",
-    "description": "Left, right, straight ahead — navigate the terminal confidently",
+    "description": "Left, right, straight ahead. Navigate the terminal confidently",
     "icon": "🧭",
     "colorClass": "bg-green-500",
     "completion": {
@@ -242,7 +242,7 @@
     "languageCode": "pt",
     "order": 10,
     "title": "Gates & Departures",
-    "description": "Gates, boarding, arrivals, delays — read the airport like a local",
+    "description": "Gates, boarding, arrivals, delays. Read the airport like a local",
     "icon": "🚪",
     "colorClass": "bg-green-500",
     "completion": {
@@ -268,7 +268,7 @@
     "languageCode": "pt",
     "order": 11,
     "title": "Time Words",
-    "description": "Hours, now, early, late — talk about when things happen",
+    "description": "Hours, now, early, late. Talk about when things happen",
     "icon": "⏰",
     "colorClass": "bg-green-500",
     "completion": {
@@ -294,7 +294,7 @@
     "languageCode": "pt",
     "order": 12,
     "title": "Getting Help",
-    "description": "Lost, problem, information — survive when things go wrong",
+    "description": "Lost, problem, information. Survive when things go wrong",
     "icon": "🆘",
     "colorClass": "bg-green-500",
     "completion": {
@@ -320,7 +320,7 @@
     "languageCode": "pt",
     "order": 13,
     "title": "Getting Around",
-    "description": "Taxi, hotel, address, far — get where you need to go",
+    "description": "Taxi, hotel, address, far. Get where you need to go",
     "icon": "🚕",
     "colorClass": "bg-green-500",
     "completion": {
@@ -346,7 +346,7 @@
     "languageCode": "pt",
     "order": 14,
     "title": "Paying",
-    "description": "Money, card, expensive, cheap — handle transactions with ease",
+    "description": "Money, card, expensive, cheap. Handle transactions with ease",
     "icon": "💳",
     "colorClass": "bg-green-500",
     "completion": {
@@ -372,7 +372,7 @@
     "languageCode": "pt",
     "order": 15,
     "title": "Key Verbs",
-    "description": "Go, arrive, leave, wait, speak — the five verbs you'll use every day",
+    "description": "Go, arrive, leave, wait, speak. The five verbs you'll use every day",
     "icon": "🏃",
     "colorClass": "bg-green-500",
     "completion": {
@@ -398,7 +398,7 @@
     "languageCode": "pt",
     "order": 16,
     "title": "Final Chapter Exam",
-    "description": "Second day in Lisbon, heading home — the full chapter, no hints",
+    "description": "Dawn at the Gateway Isle. The boat to Corsair Cove leaves at noon. Prove you've learned everything this island had to teach",
     "icon": "🏆",
     "colorClass": "bg-red-500",
     "completion": {
@@ -429,7 +429,7 @@
     "languageCode": "pt",
     "order": 17,
     "title": "Hotel Basics",
-    "description": "Room, key, reception — first words at the hotel",
+    "description": "Room, key, reception. First words at the hotel",
     "icon": "🏨",
     "colorClass": "bg-blue-500",
     "completion": {
@@ -455,7 +455,7 @@
     "languageCode": "pt",
     "order": 18,
     "title": "Check-In",
-    "description": "Passport, nights, reserved — check in at reception",
+    "description": "Passport, nights, reserved. Check in at reception",
     "icon": "🔑",
     "colorClass": "bg-teal-500",
     "completion": {
@@ -481,7 +481,7 @@
     "languageCode": "pt",
     "order": 19,
     "title": "Room Questions",
-    "description": "Bathroom, bed, towel — ask about your room",
+    "description": "Bathroom, bed, towel. Ask about your room",
     "icon": "🛁",
     "colorClass": "bg-purple-500",
     "completion": {
@@ -507,7 +507,7 @@
     "languageCode": "pt",
     "order": 20,
     "title": "Hotel Services",
-    "description": "Wifi, breakfast, open and close — hotel life",
+    "description": "Wifi, breakfast, open and close. Hotel life",
     "icon": "☕",
     "colorClass": "bg-orange-500",
     "completion": {
@@ -533,7 +533,7 @@
     "languageCode": "pt",
     "order": 21,
     "title": "Problems",
-    "description": "Cold, noise, help — handle things when they go wrong",
+    "description": "Cold, noise, help. Handle things when they go wrong",
     "icon": "⚠️",
     "colorClass": "bg-red-500",
     "completion": {
@@ -559,7 +559,7 @@
     "languageCode": "pt",
     "order": 22,
     "title": "Chapter Review",
-    "description": "Hotel half reviewed — reception to room, no hints",
+    "description": "From the tavern door to your room. Everything you've learned in Corsair Cove, tested together",
     "icon": "📋",
     "colorClass": "bg-green-500",
     "completion": {
@@ -587,7 +587,7 @@
     "languageCode": "pt",
     "order": 23,
     "title": "Halfway Exam",
-    "description": "Full hotel scenarios — harder questions, no hints",
+    "description": "The cove is alive with merchants, sailors and noise. No hints from here. Real situations, real consequences",
     "icon": "🎓",
     "colorClass": "bg-yellow-500",
     "completion": {
@@ -614,7 +614,7 @@
     "languageCode": "pt",
     "order": 24,
     "title": "City Places",
-    "description": "City, street, square, shop — explore Lisbon",
+    "description": "City, street, square, shop. Explore the winding alleys and market squares of Corsair Cove",
     "icon": "🏙️",
     "colorClass": "bg-blue-500",
     "completion": {
@@ -640,7 +640,7 @@
     "languageCode": "pt",
     "order": 25,
     "title": "Asking Directions",
-    "description": "Map, turn, follow — navigate the city streets",
+    "description": "Map, turn, follow. Navigate the city streets",
     "icon": "🗺️",
     "colorClass": "bg-teal-500",
     "completion": {
@@ -666,7 +666,7 @@
     "languageCode": "pt",
     "order": 26,
     "title": "Transport",
-    "description": "Bus, metro, stop, ticket — get around the city",
+    "description": "Bus, metro, stop, ticket. Get around the city",
     "icon": "🚌",
     "colorClass": "bg-purple-500",
     "completion": {
@@ -692,7 +692,7 @@
     "languageCode": "pt",
     "order": 27,
     "title": "Ordering Coffee",
-    "description": "Coffee, milk, sugar, waiter — order at a Lisbon café",
+    "description": "Coffee, milk, sugar, waiter. Order at the dockside café where sailors start their morning",
     "icon": "☕",
     "colorClass": "bg-orange-500",
     "completion": {
@@ -718,7 +718,7 @@
     "languageCode": "pt",
     "order": 28,
     "title": "Restaurant Basics",
-    "description": "Menu, fish, meat, water — order a proper meal",
+    "description": "Menu, fish, meat, water. Order a proper meal",
     "icon": "🍽️",
     "colorClass": "bg-green-500",
     "completion": {
@@ -744,7 +744,7 @@
     "languageCode": "pt",
     "order": 29,
     "title": "Paying the Bill",
-    "description": "Bill, card, cash, split — settle up at the restaurant",
+    "description": "Bill, card, cash, split. Settle up at the restaurant",
     "icon": "💳",
     "colorClass": "bg-red-500",
     "completion": {
@@ -770,7 +770,7 @@
     "languageCode": "pt",
     "order": 30,
     "title": "Small Talk",
-    "description": "Travel, beautiful, famous — chat with the locals",
+    "description": "Travel, beautiful, famous. Chat with the locals",
     "icon": "💬",
     "colorClass": "bg-blue-500",
     "completion": {
@@ -796,7 +796,7 @@
     "languageCode": "pt",
     "order": 31,
     "title": "Key Verbs 2",
-    "description": "Walk, enter, buy, see — five verbs for city life",
+    "description": "Walk, enter, buy, see. Five verbs for city life",
     "icon": "🏃",
     "colorClass": "bg-teal-500",
     "completion": {
@@ -822,7 +822,7 @@
     "languageCode": "pt",
     "order": 32,
     "title": "Final Chapter Exam",
-    "description": "Full chapter exam — hotel and city, no hints",
+    "description": "Dawn over the lighthouse. Your ship to the Temple of Tongues leaves at midday. One last walk through the cove, no hints",
     "icon": "🏆",
     "colorClass": "bg-yellow-500",
     "completion": {
@@ -852,8 +852,8 @@
     "id": "pt-033",
     "languageCode": "pt",
     "order": 33,
-    "title": "Hostel Basics",
-    "description": "Check into the Madrid hostel — beds, bathrooms and backpacks",
+    "title": "The Dormitories",
+    "description": "The temple dormitories stretch along the base of the pyramid. Pilgrims, scholars, and wanderers sharing bunk beds and bathrooms",
     "icon": "🛏️",
     "colorClass": "bg-green-500",
     "completion": {
@@ -879,7 +879,7 @@
     "languageCode": "pt",
     "order": 34,
     "title": "Checking In",
-    "description": "Confirm your reservation, show your passport and sort out nights",
+    "description": "Register with the temple keeper. Your scroll of passage, the number of nights, your place in the dormitory",
     "icon": "🗂️",
     "colorClass": "bg-green-500",
     "completion": {
@@ -905,7 +905,7 @@
     "languageCode": "pt",
     "order": 35,
     "title": "Dorm Life",
-    "description": "Navigate noise, silence and early mornings in the dorm",
+    "description": "Early risers, late readers, a dozen languages in one room. Learn to navigate the unspoken rules of communal living",
     "icon": "🌙",
     "colorClass": "bg-green-500",
     "completion": {
@@ -930,8 +930,8 @@
     "id": "pt-036",
     "languageCode": "pt",
     "order": 36,
-    "title": "Hostel Facilities",
-    "description": "Find the kitchen, wifi and common room",
+    "title": "Temple Facilities",
+    "description": "The temple complex has a shared kitchen, a courtyard well, a study hall and a fire pit. Find your way around",
     "icon": "🍳",
     "colorClass": "bg-green-500",
     "completion": {
@@ -957,7 +957,7 @@
     "languageCode": "pt",
     "order": 37,
     "title": "Asking for Things",
-    "description": "Request towels, soap and pillows from hostel staff",
+    "description": "The temple stewards keep the dormitories stocked. Learn to ask for what you need, politely and clearly",
     "icon": "🧴",
     "colorClass": "bg-green-500",
     "completion": {
@@ -1087,7 +1087,7 @@
     "languageCode": "pt",
     "order": 42,
     "title": "Getting Back",
-    "description": "Find your way back to the hostel — doors, paths and late arrivals",
+    "description": "Find your way back to the hostel. Doors, paths and late arrivals",
     "icon": "🚪",
     "colorClass": "bg-green-500",
     "completion": {
@@ -1113,7 +1113,7 @@
     "languageCode": "pt",
     "order": 43,
     "title": "Familiar Problems",
-    "description": "Handle being lost and asking for help — repeats ch1 phrases",
+    "description": "Handle being lost and asking for help. Repeats ch1 phrases",
     "icon": "❓",
     "colorClass": "bg-green-500",
     "completion": {
@@ -1139,7 +1139,7 @@
     "languageCode": "pt",
     "order": 44,
     "title": "Paying at the Hostel",
-    "description": "Handle cards, cash, bills and prices — repeats ch2 words",
+    "description": "Handle cards, cash, bills and prices. Repeats ch2 words",
     "icon": "💳",
     "colorClass": "bg-green-500",
     "completion": {
@@ -1243,7 +1243,7 @@
     "languageCode": "pt",
     "order": 48,
     "title": "Final Chapter Exam",
-    "description": "Comprehensive test — all of chapter 3 plus ch1 and ch2 review",
+    "description": "Comprehensive test. All of chapter 3 plus ch1 and ch2 review",
     "icon": "🏆",
     "colorClass": "bg-green-500",
     "completion": {
@@ -1321,7 +1321,7 @@
     "languageCode": "pt",
     "order": 51,
     "title": "Ordering Process",
-    "description": "Tell the waiter what you want — quero, para mim, também",
+    "description": "Tell the waiter what you want. Quero, para mim, também",
     "icon": "📋",
     "colorClass": "bg-orange-500",
     "completion": {
@@ -1373,7 +1373,7 @@
     "languageCode": "pt",
     "order": 53,
     "title": "Menu Questions",
-    "description": "Ask what's on the menu — qual, tem, recomendo, vegetariano",
+    "description": "Ask what's on the menu. Qual, tem, recomendo, vegetariano",
     "icon": "🥗",
     "colorClass": "bg-orange-500",
     "completion": {
@@ -1477,7 +1477,7 @@
     "languageCode": "pt",
     "order": 57,
     "title": "Breakfast",
-    "description": "Eggs, fruit, toast and milk — start the Roman day right",
+    "description": "Eggs, fruit, toast and milk. Start the Roman day right",
     "icon": "🍳",
     "colorClass": "bg-orange-500",
     "completion": {
@@ -1555,7 +1555,7 @@
     "languageCode": "pt",
     "order": 60,
     "title": "Paying",
-    "description": "Bill, splitting, change and what's included — repeats ch2",
+    "description": "Bill, splitting, change and what's included. Repeats ch2",
     "icon": "💳",
     "colorClass": "bg-orange-500",
     "completion": {
@@ -1581,7 +1581,7 @@
     "languageCode": "pt",
     "order": 61,
     "title": "Complimenting Food",
-    "description": "Delicious, I loved it, incredible — praise the chef",
+    "description": "Delicious, I loved it, incredible. Praise the chef",
     "icon": "⭐",
     "colorClass": "bg-orange-500",
     "completion": {
@@ -1659,7 +1659,7 @@
     "languageCode": "pt",
     "order": 64,
     "title": "Final Chapter Exam",
-    "description": "Comprehensive test — all of chapter 4 plus ch1–3 review",
+    "description": "Comprehensive test. All of chapter 4 plus ch1–3 review",
     "icon": "🏆",
     "colorClass": "bg-orange-500",
     "completion": {
@@ -1685,7 +1685,7 @@
     "languageCode": "pt",
     "order": 65,
     "title": "Shopping Vocab",
-    "description": "Shop, buy, price and money — first words in the market",
+    "description": "Shop, buy, price and money. First words in the market",
     "icon": "🛍️",
     "colorClass": "bg-blue-500",
     "completion": {
@@ -1711,7 +1711,7 @@
     "languageCode": "pt",
     "order": 66,
     "title": "Numbers & Prices",
-    "description": "One, two, ten, hundred, thousand — count your euros",
+    "description": "One, two, ten, hundred, thousand. Count your euros",
     "icon": "🔢",
     "colorClass": "bg-blue-500",
     "completion": {
@@ -1893,7 +1893,7 @@
     "languageCode": "pt",
     "order": 73,
     "title": "Comparing Items",
-    "description": "Better, worse, the same, different — find the best deal",
+    "description": "Better, worse, the same, different. Find the best deal",
     "icon": "⚖️",
     "colorClass": "bg-blue-500",
     "completion": {
@@ -1945,7 +1945,7 @@
     "languageCode": "pt",
     "order": 75,
     "title": "Paying",
-    "description": "Discount, receipt and change — repeats ch2 card and cash words",
+    "description": "Discount, receipt and change. Repeats ch2 card and cash words",
     "icon": "💳",
     "colorClass": "bg-blue-500",
     "completion": {
@@ -1971,7 +1971,7 @@
     "languageCode": "pt",
     "order": 76,
     "title": "Problems with Purchases",
-    "description": "Return, damaged, wrong size — handle shop problems confidently",
+    "description": "Return, damaged, wrong size. Handle shop problems confidently",
     "icon": "🔄",
     "colorClass": "bg-blue-500",
     "completion": {
@@ -2023,7 +2023,7 @@
     "languageCode": "pt",
     "order": 78,
     "title": "Finding Your Way",
-    "description": "Near, far, left, right — navigate Amsterdam — repeats ch1 / ch3",
+    "description": "Near, far, left, right. Navigate Amsterdam. Repeats ch1 / ch3",
     "icon": "🗺️",
     "colorClass": "bg-blue-500",
     "completion": {
@@ -2075,7 +2075,7 @@
     "languageCode": "pt",
     "order": 80,
     "title": "Final Chapter Exam",
-    "description": "Comprehensive test — all of chapter 5 plus ch1–4 review",
+    "description": "Comprehensive test. All of chapter 5 plus ch1–4 review",
     "icon": "🏆",
     "colorClass": "bg-blue-500",
     "completion": {

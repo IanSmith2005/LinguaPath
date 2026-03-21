@@ -116,7 +116,7 @@
     "levelId": "pt-035",
     "order": 8,
     "points": 15,
-    "prompt": "Fill in the gap: '___ favor, silêncio!' — politely asking for quiet.",
+    "prompt": "Fill in the gap: '___ favor, silêncio!'. Politely asking for quiet.",
     "acceptedAnswers": [
       "Por",
       "por"
@@ -129,7 +129,7 @@
     "levelId": "pt-035",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'É muito ___!' — it's very early!",
+    "prompt": "Fill in the gap: 'É muito ___!'. It's very early!",
     "acceptedAnswers": [
       "cedo",
       "Cedo"

@@ -122,7 +122,7 @@
     "type": "typing",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'A ___ é grande.' — you're impressed by the size of the bed.",
+    "prompt": "Fill in the gap: 'A ___ é grande.'. You're impressed by the size of the bed.",
     "acceptedAnswers": [
       "cama",
       "Cama"
@@ -134,7 +134,7 @@
     "type": "typing",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Onde é o ___?' — you can't find where to shower.",
+    "prompt": "Fill in the gap: 'Onde é o ___?'. You can't find where to shower.",
     "acceptedAnswers": [
       "chuveiro",
       "Chuveiro"

@@ -133,7 +133,7 @@
     "levelId": "pt-072",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'A ___ começa às 8h.' — the market starts at 8am.",
+    "prompt": "Fill in the gap: 'A ___ começa às 8h.'. The market starts at 8am.",
     "acceptedAnswers": [
       "feira",
       "Feira"
@@ -146,7 +146,7 @@
     "levelId": "pt-072",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'O ___ vende flores.' — the vendor sells flowers.",
+    "prompt": "Fill in the gap: 'O ___ vende flores.'. The vendor sells flowers.",
     "acceptedAnswers": [
       "vendedor",
       "Vendedor"

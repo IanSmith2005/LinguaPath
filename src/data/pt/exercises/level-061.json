@@ -93,7 +93,7 @@
       "Estava muito frio."
     ],
     "correctIndex": 3,
-    "explanation": "'Muito frio' = very cold — not a compliment."
+    "explanation": "'Muito frio' = very cold, not a compliment."
   },
   {
     "id": "pt-061-ex-007",
@@ -131,7 +131,7 @@
     "levelId": "pt-061",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Foi o ___ restaurante!' — it was the best restaurant!",
+    "prompt": "Fill in the gap: 'Foi o ___ restaurante!'. It was the best restaurant!",
     "acceptedAnswers": [
       "melhor",
       "Melhor"
@@ -144,7 +144,7 @@
     "levelId": "pt-061",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'A sobremesa foi ___!' — the dessert was incredible!",
+    "prompt": "Fill in the gap: 'A sobremesa foi ___!'. The dessert was incredible!",
     "acceptedAnswers": [
       "incrível",
       "incrivel",

@@ -27,7 +27,7 @@
       "dinner"
     ],
     "correctIndex": 2,
-    "explanation": "'Café da manhã' = breakfast — literally 'morning coffee'."
+    "explanation": "'Café da manhã' = breakfast, literally 'morning coffee'."
   },
   {
     "id": "pt-020-ex-003",
@@ -125,7 +125,7 @@
     "type": "typing",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'O restaurante ___ às oito.' — breakfast starts at 8. What verb fills the gap?",
+    "prompt": "Fill in the gap: 'O restaurante ___ às oito.'. Breakfast starts at 8. What verb fills the gap?",
     "acceptedAnswers": [
       "abre",
       "Abre"
@@ -137,7 +137,7 @@
     "type": "typing",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'O café da manhã é ___.' — breakfast is served right here in the hotel.",
+    "prompt": "Fill in the gap: 'O café da manhã é ___.'. Breakfast is served right here in the hotel.",
     "acceptedAnswers": [
       "aqui",
       "Aqui"

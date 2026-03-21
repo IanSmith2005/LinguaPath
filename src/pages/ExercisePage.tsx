@@ -11,7 +11,7 @@ import { ProgressBar } from '../components/ui/ProgressBar'
 import { useLanguage } from '../hooks/useLanguage'
 import { useLevels } from '../hooks/useLevels'
 import { useProgress } from '../hooks/useProgress'
-import { recordExerciseResult, removeFromReviewQueue } from '../services/progressService'
+import { recordExerciseResult, removeFromReviewQueue, forceCompleteLevel } from '../services/progressService'
 import { buildGapFill } from '../services/exerciseService'
 import type { Exercise } from '../types/exercise'
 import { cn } from '../utils/cn'
@@ -84,7 +84,7 @@ export function ExercisePage() {
   const { levels } = useLevels(langCode)
   const { progress, languageProgress, refresh } = useProgress()
 
-  // ── Session state ──
+// ── Session state ──
   const [phase, setPhase] = useState<Phase>('lesson')
   const [localIndex, setLocalIndex] = useState(0)
   const [retryList, setRetryList] = useState<Exercise[]>([])
@@ -93,7 +93,7 @@ export function ExercisePage() {
 
   const [sessionFailedIds, setSessionFailedIds] = useState<string[]>([])
   const [sessionFailedResults, setSessionFailedResults] = useState<Map<string, ExerciseResult>>(new Map())
-  const [levelCompleted, setLevelCompleted] = useState(false)
+const [levelCompleted, setLevelCompleted] = useState(false)
   const [levelCompletedModal, setLevelCompletedModal] = useState(false)
   const [answeredResult, setAnsweredResult] = useState<ExerciseResult | null>(null)
 
@@ -168,7 +168,9 @@ export function ExercisePage() {
       if (exercise.type !== 'gap-fill') {
         const { levelJustCompleted } = await recordExerciseResult(langCode, level, result)
         await refresh()
-        if (levelJustCompleted) setLevelCompleted(true)
+        if (levelJustCompleted) {
+          setLevelCompleted(true)
+        }
       }
     } else {
       // review phase: just clear from queue, no level scoring
@@ -248,7 +250,26 @@ export function ExercisePage() {
 
   function handleModalClose() {
     setLevelCompletedModal(false)
-    navigate(`/learn/${langCode}`)
+    navigate(`/learn/${langCode}`, { state: { justCompletedLevelId: level?.id } })
+  }
+
+  async function handleSkipLevel() {
+    if (!level) return
+    await forceCompleteLevel(langCode, level, level.exerciseIds)
+    await refresh()
+    setLevelCompleted(true)
+    setLevelCompletedModal(true)
+  }
+
+  async function handleSkipExercise() {
+    if (!exercise || !level) return
+    const fakeResult: ExerciseResult = {
+      exerciseId: exercise.id,
+      passed: true,
+      score: 100,
+      attemptedAt: new Date().toISOString(),
+    }
+    await handleComplete(fakeResult)
   }
 
   // ── Loading / not found ──
@@ -284,15 +305,33 @@ export function ExercisePage() {
       {/* Header */}
       <div className="mb-6">
         <div className="flex items-center justify-between mb-3">
-          <button
-            onClick={() => navigate(`/learn/${langCode}`)}
-            className="text-gray-400 hover:text-gray-600 transition-colors"
-            aria-label="Exit exercise"
-          >
-            <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
-            </svg>
-          </button>
+          <div className="flex items-center gap-2">
+            <button
+              onClick={() => navigate(`/learn/${langCode}`)}
+              className="text-gray-400 hover:text-gray-600 transition-colors"
+              aria-label="Exit exercise"
+            >
+              <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+            <button
+              onClick={handleSkipExercise}
+              title="Pass this exercise"
+              className="px-2.5 py-1 rounded-lg text-xs font-bold transition-colors"
+              style={{ background: '#6366f1', color: '#fff' }}
+            >
+              Pass
+            </button>
+            <button
+              onClick={handleSkipLevel}
+              title="Skip entire level"
+              className="px-2.5 py-1 rounded-lg text-xs font-bold transition-colors"
+              style={{ background: '#e8823a', color: '#fff' }}
+            >
+              Skip level
+            </button>
+          </div>
 
           <div className="flex items-center gap-2">
             {phaseLabel && (

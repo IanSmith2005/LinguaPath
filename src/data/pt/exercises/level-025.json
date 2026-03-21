@@ -12,7 +12,7 @@
       "place"
     ],
     "correctIndex": 0,
-    "explanation": "'Mapa' = map — very close to English."
+    "explanation": "'Mapa' = map, very close to English."
   },
   {
     "id": "pt-025-ex-002",
@@ -124,7 +124,7 @@
     "type": "typing",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Vire à ___.' — the hotel is on the right. What word completes this?",
+    "prompt": "Fill in the gap: 'Vire à ___.'. The hotel is on the right. What word completes this?",
     "acceptedAnswers": [
       "direita",
       "Direita"
@@ -136,7 +136,7 @@
     "type": "typing",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: '___ em frente.' — the instruction to walk straight ahead.",
+    "prompt": "Fill in the gap: '___ em frente.'. The instruction to walk straight ahead.",
     "acceptedAnswers": [
       "Siga",
       "siga"

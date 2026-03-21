@@ -124,7 +124,7 @@
     "type": "typing",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu tenho um ___.' — something is wrong and you need to report it.",
+    "prompt": "Fill in the gap: 'Eu tenho um ___.'. Something is wrong and you need to report it.",
     "acceptedAnswers": [
       "problema",
       "Problema"
@@ -136,7 +136,7 @@
     "type": "typing",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Pode ___?' — you need help from reception. What verb completes the question?",
+    "prompt": "Fill in the gap: 'Pode ___?'. You need help from reception. What verb completes the question?",
     "acceptedAnswers": [
       "ajudar",
       "Ajudar"

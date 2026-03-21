@@ -69,7 +69,7 @@
     "levelId": "pt-056",
     "order": 5,
     "points": 10,
-    "prompt": "The menu shows 'Arroz com feijão.' You know 'arroz' — what classic combination is this?",
+    "prompt": "The menu shows 'Arroz com feijão.' You know 'arroz'. What classic combination is this?",
     "options": [
       "Rice and noodles",
       "Rice and beans",
@@ -93,7 +93,7 @@
       "The waiter is too fast."
     ],
     "correctIndex": 1,
-    "explanation": "Carne = meat, frango = chicken, peixe = fish — none are vegetarian."
+    "explanation": "Carne = meat, frango = chicken, peixe = fish, none are vegetarian."
   },
   {
     "id": "pt-056-ex-007",
@@ -131,7 +131,7 @@
     "levelId": "pt-056",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'O ___ está grelhado.' — the fish is grilled.",
+    "prompt": "Fill in the gap: 'O ___ está grelhado.'. The fish is grilled.",
     "acceptedAnswers": [
       "peixe",
       "Peixe"
@@ -144,7 +144,7 @@
     "levelId": "pt-056",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu prefiro ___ à carne.' — I prefer fish to meat.",
+    "prompt": "Fill in the gap: 'Eu prefiro ___ à carne.'. I prefer fish to meat.",
     "acceptedAnswers": [
       "peixe",
       "Peixe"

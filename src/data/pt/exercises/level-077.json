@@ -93,7 +93,7 @@
       "Fifteen euros is the discount."
     ],
     "correctIndex": 1,
-    "explanation": "'Último preço' = final price — they won't go lower."
+    "explanation": "'Último preço' = final price, they won't go lower."
   },
   {
     "id": "pt-077-ex-007",
@@ -135,7 +135,7 @@
     "levelId": "pt-077",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Vamos ___.' — let's negotiate.",
+    "prompt": "Fill in the gap: 'Vamos ___.'. Let's negotiate.",
     "acceptedAnswers": [
       "negociar",
       "Negociar"
@@ -148,7 +148,7 @@
     "levelId": "pt-077",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Qual é o ___ preço?' — what is the final price?",
+    "prompt": "Fill in the gap: 'Qual é o ___ preço?'. What is the final price?",
     "acceptedAnswers": [
       "último",
       "Último",

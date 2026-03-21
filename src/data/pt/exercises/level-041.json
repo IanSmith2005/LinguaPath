@@ -69,7 +69,7 @@
     "levelId": "pt-041",
     "order": 5,
     "points": 10,
-    "prompt": "Which word tells you where the action is — the middle of the city?",
+    "prompt": "Which word tells you where the action is. The middle of the city?",
     "options": [
       "museu",
       "mercado",
@@ -131,7 +131,7 @@
     "levelId": "pt-041",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'O ___ está no centro.' — the museum is in the centre.",
+    "prompt": "Fill in the gap: 'O ___ está no centro.'. The museum is in the centre.",
     "acceptedAnswers": [
       "museu",
       "Museu"
@@ -144,7 +144,7 @@
     "levelId": "pt-041",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu quero ir ao ___.' — you want to go to the market.",
+    "prompt": "Fill in the gap: 'Eu quero ir ao ___.'. You want to go to the market.",
     "acceptedAnswers": [
       "mercado",
       "Mercado"

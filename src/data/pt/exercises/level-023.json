@@ -113,7 +113,7 @@
     "type": "typing",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'O quarto está ___.' — it's freezing in your room. What adjective goes here?",
+    "prompt": "Fill in the gap: 'O quarto está ___.'. It's freezing in your room. What adjective goes here?",
     "acceptedAnswers": [
       "frio",
       "Frio"
@@ -124,7 +124,7 @@
     "type": "typing",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Aqui está a ___.' — you hand something to the guest. What object are you giving?",
+    "prompt": "Fill in the gap: 'Aqui está a ___.'. You hand something to the guest. What object are you giving?",
     "acceptedAnswers": [
       "chave",
       "Chave"
@@ -148,7 +148,7 @@
     "levelId": "pt-023",
     "order": 12,
     "points": 15,
-    "prompt": "Greet the receptionist, say your name, and hand over your passport.",
+    "prompt": "Greet the receptionist as Ana or João, say your name, and hand over your passport.",
     "acceptedAnswers": [
       "Boa tarde! Meu nome é João. Aqui está meu passaporte.",
       "boa tarde! meu nome é joão. aqui está meu passaporte.",

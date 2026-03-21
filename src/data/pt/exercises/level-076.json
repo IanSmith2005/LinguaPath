@@ -135,7 +135,7 @@
     "levelId": "pt-076",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Posso ___ este item?' — can I return this item?",
+    "prompt": "Fill in the gap: 'Posso ___ este item?'. Can I return this item?",
     "acceptedAnswers": [
       "devolver",
       "Devolver"
@@ -148,7 +148,7 @@
     "levelId": "pt-076",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'O tamanho está ___.' — the size is wrong.",
+    "prompt": "Fill in the gap: 'O tamanho está ___.'. The size is wrong.",
     "acceptedAnswers": [
       "errado",
       "Errado"

@@ -161,7 +161,7 @@
     "type": "typing",
     "order": 13,
     "points": 15,
-    "prompt": "Fill in the gap: 'Vire à ___.' — the restaurant is on the right.",
+    "prompt": "Fill in the gap: 'Vire à ___.'. The restaurant is on the right.",
     "acceptedAnswers": [
       "direita",
       "Direita"
@@ -172,7 +172,7 @@
     "type": "typing",
     "order": 14,
     "points": 15,
-    "prompt": "Fill in the gap: 'A viagem é ___.' — the metro ride is very short.",
+    "prompt": "Fill in the gap: 'A viagem é ___.'. The metro ride is very short.",
     "acceptedAnswers": [
       "curta",
       "Curta"

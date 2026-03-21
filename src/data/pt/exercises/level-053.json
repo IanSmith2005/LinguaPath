@@ -133,7 +133,7 @@
     "levelId": "pt-053",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: '___ é o prato do dia?' — what is the dish of the day?",
+    "prompt": "Fill in the gap: '___ é o prato do dia?'. What is the dish of the day?",
     "acceptedAnswers": [
       "Qual",
       "qual"
@@ -146,7 +146,7 @@
     "levelId": "pt-053",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: '___ sobremesa?' — asking if there's dessert.",
+    "prompt": "Fill in the gap: '___ sobremesa?'. Asking if there's dessert.",
     "acceptedAnswers": [
       "Tem",
       "tem"

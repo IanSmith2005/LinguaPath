@@ -12,7 +12,7 @@
       "parking"
     ],
     "correctIndex": 2,
-    "explanation": "'Parada' = stop — as in a bus stop."
+    "explanation": "'Parada' = stop, as in a bus stop."
   },
   {
     "id": "pt-026-ex-002",
@@ -124,7 +124,7 @@
     "type": "typing",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Preciso de um ___.' — you need to buy one before you board.",
+    "prompt": "Fill in the gap: 'Preciso de um ___.'. You need to buy one before you board.",
     "acceptedAnswers": [
       "bilhete",
       "Bilhete"
@@ -136,7 +136,7 @@
     "type": "typing",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'O metro ___ agora.' — the metro is pulling in right now.",
+    "prompt": "Fill in the gap: 'O metro ___ agora.'. The metro is pulling in right now.",
     "acceptedAnswers": [
       "chega",
       "Chega"

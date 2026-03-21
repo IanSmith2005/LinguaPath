@@ -45,7 +45,7 @@
       "bill"
     ],
     "correctIndex": 2,
-    "explanation": "'Bilhete' = ticket — for a flight, bus, or any transport."
+    "explanation": "'Bilhete' = ticket, for a flight, bus, or any transport."
   },
   {
     "id": "pt-008-ex-004",
@@ -101,7 +101,7 @@
     "levelId": "pt-008",
     "order": 7,
     "points": 15,
-    "prompt": "Your bag arrives at the baggage carousel — a big black one. How do you say 'My suitcase is black' in Portuguese?",
+    "prompt": "Your bag arrives at the baggage carousel. A big black one. How do you say 'My suitcase is black' in Portuguese?",
     "acceptedAnswers": [
       "Minha mala é preta",
       "minha mala é preta",
@@ -118,7 +118,7 @@
     "levelId": "pt-008",
     "order": 8,
     "points": 15,
-    "prompt": "Fill in the gap: 'O meu ___ está na mala.' — your passport is packed. What document fills the gap?",
+    "prompt": "Fill in the gap: 'O meu ___ está na mala.'. Your passport is packed. What document fills the gap?",
     "acceptedAnswers": [
       "passaporte",
       "Passaporte"
@@ -131,7 +131,7 @@
     "levelId": "pt-008",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'O ___ está atrasado.' — the flight is delayed. What word fills the blank?",
+    "prompt": "Fill in the gap: 'O ___ está atrasado.'. The flight is delayed. What word fills the blank?",
     "acceptedAnswers": [
       "voo",
       "Voo"

@@ -5,13 +5,16 @@ import { cn } from '../../utils/cn'
 
 interface TopNavProps {
   langCode: string
-  currentLevel: number
+  xp: number
   streak: number
   streakActive: boolean
   onOpenPassport?: () => void
 }
 
-export function TopNav({ langCode, currentLevel, streak, streakActive, onOpenPassport }: TopNavProps) {
+export function TopNav({ langCode, xp, streak, streakActive, onOpenPassport }: TopNavProps) {
+  const userLevel  = Math.floor(xp / 500) + 1
+  const xpInLevel  = xp % 500
+  const xpPercent  = (xpInLevel / 500) * 100
   const navigate = useNavigate()
   const [menuOpen, setMenuOpen] = useState(false)
   const allLanguages = getAllLanguages()
@@ -123,15 +126,23 @@ export function TopNav({ langCode, currentLevel, streak, streakActive, onOpenPas
 
           {/* ── Right: Stats + passport ── */}
           <div className="flex items-center gap-2">
-            {/* Level badge */}
+            {/* XP / Level badge */}
             <div
-              className="flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-xs font-extrabold"
-              style={{ background: '#dbeafe', color: '#1e5799' }}
+              className="flex items-center gap-2 px-3 py-1.5 rounded-xl"
+              style={{ background: '#fffbeb', border: '1px solid #fde68a' }}
+              title={`${xpInLevel} / 500 XP to next level`}
             >
-              <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+              <svg className="w-3.5 h-3.5 shrink-0" fill="#f59e0b" viewBox="0 0 24 24">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
               </svg>
-              <span>{currentLevel}</span>
+              <span className="text-xs font-extrabold" style={{ color: '#92400e' }}>Lvl {userLevel}</span>
+              <div className="w-16 h-1.5 rounded-full overflow-hidden" style={{ background: '#fde68a' }}>
+                <div
+                  className="h-full rounded-full transition-all duration-500"
+                  style={{ width: `${xpPercent}%`, background: '#f59e0b' }}
+                />
+              </div>
+              <span className="text-[10px] font-bold" style={{ color: '#b45309' }}>{xpInLevel}</span>
             </div>
 
             {/* Streak badge */}

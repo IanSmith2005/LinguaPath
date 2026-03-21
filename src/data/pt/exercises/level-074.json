@@ -77,7 +77,7 @@
       "amarelo"
     ],
     "correctIndex": 0,
-    "explanation": "'Azul' = blue — the bottom stripe of the Dutch flag."
+    "explanation": "'Azul' = blue, the bottom stripe of the Dutch flag."
   },
   {
     "id": "pt-074-ex-006",
@@ -93,7 +93,7 @@
       "amarelo"
     ],
     "correctIndex": 2,
-    "explanation": "'Azul' = blue — the colour of a clear sky."
+    "explanation": "'Azul' = blue, the colour of a clear sky."
   },
   {
     "id": "pt-074-ex-007",
@@ -135,7 +135,7 @@
     "levelId": "pt-074",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu prefiro a camisa ___.' — I prefer the yellow shirt.",
+    "prompt": "Fill in the gap: 'Eu prefiro a camisa ___.'. I prefer the yellow shirt.",
     "acceptedAnswers": [
       "amarela",
       "Amarela",
@@ -150,7 +150,7 @@
     "levelId": "pt-074",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Tem em ___?' — do you have it in black?",
+    "prompt": "Fill in the gap: 'Tem em ___?'. Do you have it in black?",
     "acceptedAnswers": [
       "preto",
       "Preto"

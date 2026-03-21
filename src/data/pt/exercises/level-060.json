@@ -61,7 +61,7 @@
       "card"
     ],
     "correctIndex": 2,
-    "explanation": "'Conta' = bill — from chapters 2 and 3."
+    "explanation": "'Conta' = bill, from chapters 2 and 3."
   },
   {
     "id": "pt-060-ex-005",
@@ -93,7 +93,7 @@
       "gorjeta"
     ],
     "correctIndex": 2,
-    "explanation": "'Troco' = change — money back after paying."
+    "explanation": "'Troco' = change, money back after paying."
   },
   {
     "id": "pt-060-ex-007",
@@ -131,7 +131,7 @@
     "levelId": "pt-060",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Podemos ___?' — can we split?",
+    "prompt": "Fill in the gap: 'Podemos ___?'. Can we split?",
     "acceptedAnswers": [
       "dividir",
       "Dividir"
@@ -144,7 +144,7 @@
     "levelId": "pt-060",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Aqui está o ___.' — here is the change.",
+    "prompt": "Fill in the gap: 'Aqui está o ___.'. Here is the change.",
     "acceptedAnswers": [
       "troco",
       "Troco"

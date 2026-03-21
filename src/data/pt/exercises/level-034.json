@@ -45,7 +45,7 @@
       "How many nights?"
     ],
     "correctIndex": 1,
-    "explanation": "'Nome' = name — from chapter 1."
+    "explanation": "'Nome' = name, from chapter 1."
   },
   {
     "id": "pt-034-ex-004",
@@ -133,7 +133,7 @@
     "levelId": "pt-034",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu tenho uma ___.' — you have a booking.",
+    "prompt": "Fill in the gap: 'Eu tenho uma ___.'. You have a booking.",
     "acceptedAnswers": [
       "reserva",
       "Reserva"
@@ -146,7 +146,7 @@
     "levelId": "pt-034",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Qual é o seu ___?' — they want your name.",
+    "prompt": "Fill in the gap: 'Qual é o seu ___?'. They want your name.",
     "acceptedAnswers": [
       "nome",
       "Nome"

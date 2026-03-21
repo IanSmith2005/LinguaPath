@@ -61,7 +61,7 @@
       "Olá, bom dia!"
     ],
     "correctIndex": 2,
-    "explanation": "7pm is evening — 'boa noite' from chapter 1."
+    "explanation": "7pm is evening, 'boa noite' from chapter 1."
   },
   {
     "id": "pt-055-ex-005",
@@ -93,7 +93,7 @@
       "Boa noite!"
     ],
     "correctIndex": 2,
-    "explanation": "'Desculpe' = sorry — from chapter 2."
+    "explanation": "'Desculpe' = sorry, from chapter 2."
   },
   {
     "id": "pt-055-ex-007",
@@ -132,7 +132,7 @@
     "levelId": "pt-055",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'A ___ está muito gostosa.' — the food is very tasty.",
+    "prompt": "Fill in the gap: 'A ___ está muito gostosa.'. The food is very tasty.",
     "acceptedAnswers": [
       "comida",
       "Comida"

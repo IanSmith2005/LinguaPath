@@ -133,7 +133,7 @@
     "levelId": "pt-069",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: '___ ajudar?' — can I help? (the assistant asks)",
+    "prompt": "Fill in the gap: '___ ajudar?'. Can I help? (the assistant asks)",
     "acceptedAnswers": [
       "Posso",
       "posso"
@@ -146,7 +146,7 @@
     "levelId": "pt-069",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Onde ___ a loja de lembranças?' — where is the souvenir shop?",
+    "prompt": "Fill in the gap: 'Onde ___ a loja de lembranças?'. Where is the souvenir shop?",
     "acceptedAnswers": [
       "fica",
       "Fica"

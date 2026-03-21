@@ -85,7 +85,7 @@
     "levelId": "pt-073",
     "order": 6,
     "points": 10,
-    "prompt": "You pick up two identical cups — same colour, same price. Which word describes them?",
+    "prompt": "You pick up two identical cups. Same colour, same price. Which word describes them?",
     "options": [
       "diferente",
       "melhor",
@@ -133,7 +133,7 @@
     "levelId": "pt-073",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Esta camisa é ___ que aquela.' — this shirt is better than that one.",
+    "prompt": "Fill in the gap: 'Esta camisa é ___ que aquela.'. This shirt is better than that one.",
     "acceptedAnswers": [
       "melhor",
       "Melhor"
@@ -146,7 +146,7 @@
     "levelId": "pt-073",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Os preços são ___.' — the prices are the same.",
+    "prompt": "Fill in the gap: 'Os preços são ___.'. The prices are the same.",
     "acceptedAnswers": [
       "iguais",
       "Iguais",

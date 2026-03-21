@@ -123,7 +123,7 @@
     "type": "typing",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'A comida é ___.' — the meal was delicious. What word fits?",
+    "prompt": "Fill in the gap: 'A comida é ___.'. The meal was delicious. What word fits?",
     "acceptedAnswers": [
       "boa",
       "Boa"
@@ -135,7 +135,7 @@
     "type": "typing",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: '___ ou peixe?' — the waiter is asking your protein preference.",
+    "prompt": "Fill in the gap: '___ ou peixe?'. The waiter is asking your protein preference.",
     "acceptedAnswers": [
       "Carne",
       "carne"

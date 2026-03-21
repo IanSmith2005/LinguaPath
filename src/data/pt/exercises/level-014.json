@@ -45,7 +45,7 @@
       "card"
     ],
     "correctIndex": 3,
-    "explanation": "'Cartão' = card — as in debit or credit card."
+    "explanation": "'Cartão' = card, as in debit or credit card."
   },
   {
     "id": "pt-014-ex-004",
@@ -85,7 +85,7 @@
     "levelId": "pt-014",
     "order": 6,
     "points": 10,
-    "prompt": "The taxi arrives at your hotel. The driver quotes the fare — it seems high. Your friend whispers a word. Which one means 'expensive'?",
+    "prompt": "The taxi arrives at your hotel. The driver quotes the fare. It seems high. Your friend whispers a word. Which one means 'expensive'?",
     "options": [
       "barato",
       "caro",
@@ -120,7 +120,7 @@
     "levelId": "pt-014",
     "order": 8,
     "points": 15,
-    "prompt": "Fill in the gap: 'Posso ___ com cartão?' — you want to use your bank card. What verb fills the gap?",
+    "prompt": "Fill in the gap: 'Posso ___ com cartão?'. You want to use your bank card. What verb fills the gap?",
     "acceptedAnswers": [
       "pagar",
       "Pagar"
@@ -133,7 +133,7 @@
     "levelId": "pt-014",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'É muito ___!' — you're shocked by the taxi fare. What word means 'expensive'?",
+    "prompt": "Fill in the gap: 'É muito ___!'. You're shocked by the taxi fare. What word means 'expensive'?",
     "acceptedAnswers": [
       "caro",
       "Caro"

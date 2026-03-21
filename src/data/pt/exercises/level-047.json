@@ -45,7 +45,7 @@
       "to travel"
     ],
     "correctIndex": 2,
-    "explanation": "'Ficar' = to stay — from chapter 2."
+    "explanation": "'Ficar' = to stay, from chapter 2."
   },
   {
     "id": "pt-047-ex-004",
@@ -61,7 +61,7 @@
       "to find"
     ],
     "correctIndex": 2,
-    "explanation": "'Voltar' = to return — from level 042."
+    "explanation": "'Voltar' = to return, from level 042."
   },
   {
     "id": "pt-047-ex-005",
@@ -131,7 +131,7 @@
     "levelId": "pt-047",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu vou ___ ao hostel.' — I'm going to return to the hostel.",
+    "prompt": "Fill in the gap: 'Eu vou ___ ao hostel.'. I'm going to return to the hostel.",
     "acceptedAnswers": [
       "voltar",
       "Voltar"
@@ -144,7 +144,7 @@
     "levelId": "pt-047",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu não consigo ___ meu quarto.' — I can't find my room.",
+    "prompt": "Fill in the gap: 'Eu não consigo ___ meu quarto.'. I can't find my room.",
     "acceptedAnswers": [
       "encontrar",
       "Encontrar"

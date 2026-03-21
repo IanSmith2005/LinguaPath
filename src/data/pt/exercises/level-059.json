@@ -77,7 +77,7 @@
       "faca"
     ],
     "correctIndex": 3,
-    "explanation": "'Faca' = knife — the cutting utensil."
+    "explanation": "'Faca' = knife, the cutting utensil."
   },
   {
     "id": "pt-059-ex-006",
@@ -93,7 +93,7 @@
       "garfo"
     ],
     "correctIndex": 3,
-    "explanation": "'Garfo' = fork — you use it to eat pasta."
+    "explanation": "'Garfo' = fork, you use it to eat pasta."
   },
   {
     "id": "pt-059-ex-007",
@@ -131,7 +131,7 @@
     "levelId": "pt-059",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'O meu ___ está sujo.' — my plate is dirty.",
+    "prompt": "Fill in the gap: 'O meu ___ está sujo.'. My plate is dirty.",
     "acceptedAnswers": [
       "prato",
       "Prato"
@@ -144,7 +144,7 @@
     "levelId": "pt-059",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Preciso de uma ___.' — I need a spoon.",
+    "prompt": "Fill in the gap: 'Preciso de uma ___.'. I need a spoon.",
     "acceptedAnswers": [
       "colher",
       "Colher"

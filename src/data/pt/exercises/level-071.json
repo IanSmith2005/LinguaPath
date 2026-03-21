@@ -61,7 +61,7 @@
       "Olá, boa noite!"
     ],
     "correctIndex": 2,
-    "explanation": "'Bom dia' = good morning — 10am is morning."
+    "explanation": "'Bom dia' = good morning, 10am is morning."
   },
   {
     "id": "pt-071-ex-005",
@@ -77,7 +77,7 @@
       "Tchau!"
     ],
     "correctIndex": 1,
-    "explanation": "'Boa tarde' = good afternoon — it's 2pm."
+    "explanation": "'Boa tarde' = good afternoon, it's 2pm."
   },
   {
     "id": "pt-071-ex-006",
@@ -93,7 +93,7 @@
       "bonito"
     ],
     "correctIndex": 2,
-    "explanation": "'Caro' = expensive — from chapter 3."
+    "explanation": "'Caro' = expensive, from chapter 3."
   },
   {
     "id": "pt-071-ex-007",

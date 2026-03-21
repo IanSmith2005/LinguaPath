@@ -131,7 +131,7 @@
     "levelId": "pt-058",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu prefiro ___ carne.' — I prefer without meat.",
+    "prompt": "Fill in the gap: 'Eu prefiro ___ carne.'. I prefer without meat.",
     "acceptedAnswers": [
       "sem",
       "Sem"
@@ -144,7 +144,7 @@
     "levelId": "pt-058",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Tenho ___ ao glúten.' — I have a gluten allergy.",
+    "prompt": "Fill in the gap: 'Tenho ___ ao glúten.'. I have a gluten allergy.",
     "acceptedAnswers": [
       "alergia",
       "Alergia"

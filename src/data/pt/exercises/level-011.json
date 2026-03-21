@@ -61,7 +61,7 @@
       "soon"
     ],
     "correctIndex": 2,
-    "explanation": "As an adjective 'tarde' = late. As a noun it means afternoon — context tells you which!"
+    "explanation": "As an adjective 'tarde' = late. As a noun it means afternoon, context tells you which!"
   },
   {
     "id": "pt-011-ex-005",
@@ -93,7 +93,7 @@
       "How many minutes?"
     ],
     "correctIndex": 2,
-    "explanation": "'Que horas são?' literally means 'What hours are they?' — the standard way to ask the time."
+    "explanation": "'Que horas são?' literally means 'What hours are they?', the standard way to ask the time."
   },
   {
     "id": "pt-011-ex-007",
@@ -116,7 +116,7 @@
     "levelId": "pt-011",
     "order": 8,
     "points": 15,
-    "prompt": "Fill in the gap: 'Preciso sair ___!' — you have to leave immediately. What word means 'now'?",
+    "prompt": "Fill in the gap: 'Preciso sair ___!'. You have to leave immediately. What word means 'now'?",
     "acceptedAnswers": [
       "agora",
       "Agora"
@@ -129,7 +129,7 @@
     "levelId": "pt-011",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Cheguei muito ___.' — you arrived well before the flight. What word means 'early'?",
+    "prompt": "Fill in the gap: 'Cheguei muito ___.'. You arrived well before the flight. What word means 'early'?",
     "acceptedAnswers": [
       "cedo",
       "Cedo"

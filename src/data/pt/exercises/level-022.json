@@ -127,7 +127,7 @@
     "type": "typing",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Qual é a ___ do wifi?' — you need the internet. What word fills the gap?",
+    "prompt": "Fill in the gap: 'Qual é a ___ do wifi?'. You need the internet. What word fills the gap?",
     "acceptedAnswers": [
       "senha",
       "Senha"
@@ -138,7 +138,7 @@
     "type": "typing",
     "order": 11,
     "points": 15,
-    "prompt": "Fill in the gap: 'Há muito ___.' — it's very loud outside your window.",
+    "prompt": "Fill in the gap: 'Há muito ___.'. It's very loud outside your window.",
     "acceptedAnswers": [
       "barulho",
       "Barulho"

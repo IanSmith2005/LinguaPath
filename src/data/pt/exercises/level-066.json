@@ -93,7 +93,7 @@
       "preço"
     ],
     "correctIndex": 2,
-    "explanation": "'Caro' = expensive — from chapter 3."
+    "explanation": "'Caro' = expensive, from chapter 3."
   },
   {
     "id": "pt-066-ex-007",
@@ -131,7 +131,7 @@
     "levelId": "pt-066",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'São ___ euros.' — it's one hundred euros.",
+    "prompt": "Fill in the gap: 'São ___ euros.'. It's one hundred euros.",
     "acceptedAnswers": [
       "cem",
       "Cem"
@@ -144,7 +144,7 @@
     "levelId": "pt-066",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Quero ___ camisas.' — I want three shirts.",
+    "prompt": "Fill in the gap: 'Quero ___ camisas.'. I want three shirts.",
     "acceptedAnswers": [
       "três",
       "Três",

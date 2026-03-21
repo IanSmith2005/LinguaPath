@@ -13,7 +13,7 @@
       "Good morning"
     ],
     "correctIndex": 0,
-    "explanation": "'Olá' is the standard Portuguese greeting — like 'Hi' or 'Hello'."
+    "explanation": "'Olá' is the standard Portuguese greeting, like 'Hi' or 'Hello'."
   },
   {
     "id": "pt-001-ex-002",
@@ -29,7 +29,7 @@
       "Good night"
     ],
     "correctIndex": 1,
-    "explanation": "'Bom dia' literally means 'good day' — used in the morning until around noon."
+    "explanation": "'Bom dia' literally means 'good day', used in the morning until around noon."
   },
   {
     "id": "pt-001-ex-003",
@@ -61,7 +61,7 @@
       "Hello"
     ],
     "correctIndex": 2,
-    "explanation": "'Boa noite' means both 'good evening' and 'good night' — used after sunset."
+    "explanation": "'Boa noite' means both 'good evening' and 'good night', used after sunset."
   },
   {
     "id": "pt-001-ex-005",
@@ -93,7 +93,7 @@
       "Goodbye, see you soon!"
     ],
     "correctIndex": 2,
-    "explanation": "At 3pm you use 'boa tarde' — good afternoon."
+    "explanation": "At 3pm you use 'boa tarde', good afternoon."
   },
   {
     "id": "pt-001-ex-007",
@@ -116,7 +116,7 @@
     "levelId": "pt-001",
     "order": 8,
     "points": 15,
-    "prompt": "Fill in the gap: 'Bom ___!' — it's 9 in the morning. What word completes the greeting?",
+    "prompt": "Fill in the gap: 'Bom ___!'. It's 9 in the morning. What word completes the greeting?",
     "acceptedAnswers": [
       "dia",
       "Dia"
@@ -129,7 +129,7 @@
     "levelId": "pt-001",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Boa ___!' — the sun has just set, it's 8pm. Which word fits?",
+    "prompt": "Fill in the gap: 'Boa ___!'. The sun has just set, it's 8pm. Which word fits?",
     "acceptedAnswers": [
       "noite",
       "Noite"

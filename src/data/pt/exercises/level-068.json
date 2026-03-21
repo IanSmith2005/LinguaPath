@@ -135,7 +135,7 @@
     "levelId": "pt-068",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu quero comprar um ___.' — I want to buy a gift.",
+    "prompt": "Fill in the gap: 'Eu quero comprar um ___.'. I want to buy a gift.",
     "acceptedAnswers": [
       "presente",
       "Presente"
@@ -148,7 +148,7 @@
     "levelId": "pt-068",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Este objeto é ___.' — this object is unique.",
+    "prompt": "Fill in the gap: 'Este objeto é ___.'. This object is unique.",
     "acceptedAnswers": [
       "único",
       "Único",

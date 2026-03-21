@@ -45,7 +45,7 @@
       "discount"
     ],
     "correctIndex": 2,
-    "explanation": "'Troco' = change — from chapter 4."
+    "explanation": "'Troco' = change, from chapter 4."
   },
   {
     "id": "pt-075-ex-004",
@@ -93,7 +93,7 @@
       "cartão"
     ],
     "correctIndex": 2,
-    "explanation": "'Recibo' = receipt — proof of purchase."
+    "explanation": "'Recibo' = receipt, proof of purchase."
   },
   {
     "id": "pt-075-ex-007",
@@ -131,7 +131,7 @@
     "levelId": "pt-075",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Posso pagar com ___?' — can I pay by card?",
+    "prompt": "Fill in the gap: 'Posso pagar com ___?'. Can I pay by card?",
     "acceptedAnswers": [
       "cartão",
       "Cartão"
@@ -144,7 +144,7 @@
     "levelId": "pt-075",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'O ___ é de cinco euros.' — the change is five euros.",
+    "prompt": "Fill in the gap: 'O ___ é de cinco euros.'. The change is five euros.",
     "acceptedAnswers": [
       "troco",
       "Troco"

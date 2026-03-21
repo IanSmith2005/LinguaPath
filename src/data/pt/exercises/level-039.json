@@ -45,7 +45,7 @@
       "hora"
     ],
     "correctIndex": 2,
-    "explanation": "'Cedo' = early — 5am is very early."
+    "explanation": "'Cedo' = early, 5am is very early."
   },
   {
     "id": "pt-039-ex-004",
@@ -77,7 +77,7 @@
       "Olá, bom dia!"
     ],
     "correctIndex": 2,
-    "explanation": "'Boa noite' = good evening — from chapter 1."
+    "explanation": "'Boa noite' = good evening, from chapter 1."
   },
   {
     "id": "pt-039-ex-006",
@@ -129,7 +129,7 @@
     "levelId": "pt-039",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu tenho uma ___.' — you have a reservation.",
+    "prompt": "Fill in the gap: 'Eu tenho uma ___.'. You have a reservation.",
     "acceptedAnswers": [
       "reserva",
       "Reserva"

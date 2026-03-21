@@ -133,7 +133,7 @@
     "levelId": "pt-048",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu ___ meu passaporte.' — I forgot my passport.",
+    "prompt": "Fill in the gap: 'Eu ___ meu passaporte.'. I forgot my passport.",
     "acceptedAnswers": [
       "esqueci",
       "Esqueci"

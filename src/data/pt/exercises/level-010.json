@@ -13,7 +13,7 @@
       "platform"
     ],
     "correctIndex": 1,
-    "explanation": "'Portão' = gate — as in boarding gate at an airport."
+    "explanation": "'Portão' = gate, as in boarding gate at an airport."
   },
   {
     "id": "pt-010-ex-002",
@@ -45,7 +45,7 @@
       "seat"
     ],
     "correctIndex": 2,
-    "explanation": "'Saída' = exit — also used for departure in some contexts."
+    "explanation": "'Saída' = exit, also used for departure in some contexts."
   },
   {
     "id": "pt-010-ex-004",
@@ -61,7 +61,7 @@
       "arrival"
     ],
     "correctIndex": 3,
-    "explanation": "'Chegada' = arrival. From 'chegar' — to arrive."
+    "explanation": "'Chegada' = arrival. From 'chegar', to arrive."
   },
   {
     "id": "pt-010-ex-005",
@@ -118,7 +118,7 @@
     "levelId": "pt-010",
     "order": 8,
     "points": 15,
-    "prompt": "Fill in the gap: 'O ___ B12 está à esquerda.' — the departure gate. What word fills the gap?",
+    "prompt": "Fill in the gap: 'O ___ B12 está à esquerda.'. The departure gate. What word fills the gap?",
     "acceptedAnswers": [
       "portão",
       "Portão"
@@ -131,7 +131,7 @@
     "levelId": "pt-010",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'O voo está ___.' — you read the bad news on the board. What word means 'delayed'?",
+    "prompt": "Fill in the gap: 'O voo está ___.'. You read the bad news on the board. What word means 'delayed'?",
     "acceptedAnswers": [
       "atrasado",
       "Atrasado"

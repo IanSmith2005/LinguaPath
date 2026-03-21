@@ -42,4 +42,5 @@ export interface UserProgress {
   activeLanguage: string
   languages: Record<string, LanguageProgress>
   streak: StreakRecord
+  xp: number
 }

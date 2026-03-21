@@ -42,7 +42,7 @@
       "port"
     ],
     "correctIndex": 1,
-    "explanation": "'Praça' = square — an open public space in a city."
+    "explanation": "'Praça' = square, an open public space in a city."
   },
   {
     "id": "pt-024-ex-004",
@@ -124,7 +124,7 @@
     "type": "typing",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'A ___ é bonita.' — you're admiring an open square in the city.",
+    "prompt": "Fill in the gap: 'A ___ é bonita.'. You're admiring an open square in the city.",
     "acceptedAnswers": [
       "praça",
       "Praça"
@@ -136,7 +136,7 @@
     "type": "typing",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'A ___ abre agora.' — good news, the shop is opening just as you arrive.",
+    "prompt": "Fill in the gap: 'A ___ abre agora.'. Good news, the shop is opening just as you arrive.",
     "acceptedAnswers": [
       "loja",
       "Loja"

@@ -45,7 +45,7 @@
       "far"
     ],
     "correctIndex": 2,
-    "explanation": "'Tarde' can mean afternoon OR late — here it means late."
+    "explanation": "'Tarde' can mean afternoon OR late, here it means late."
   },
   {
     "id": "pt-042-ex-004",
@@ -131,7 +131,7 @@
     "levelId": "pt-042",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu ___ ao hostel.' — I return to the hostel.",
+    "prompt": "Fill in the gap: 'Eu ___ ao hostel.'. I return to the hostel.",
     "acceptedAnswers": [
       "volto",
       "Volto"
@@ -144,7 +144,7 @@
     "levelId": "pt-042",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'A ___ do hostel está aberta.' — the hostel door is open.",
+    "prompt": "Fill in the gap: 'A ___ do hostel está aberta.'. The hostel door is open.",
     "acceptedAnswers": [
       "porta",
       "Porta"

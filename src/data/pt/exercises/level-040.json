@@ -135,7 +135,7 @@
     "levelId": "pt-040",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Você fala que ___?' — asking what language they speak.",
+    "prompt": "Fill in the gap: 'Você fala que ___?'. Asking what language they speak.",
     "acceptedAnswers": [
       "língua",
       "lingua",

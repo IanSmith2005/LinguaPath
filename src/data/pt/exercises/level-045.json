@@ -61,7 +61,7 @@
       "coffee"
     ],
     "correctIndex": 2,
-    "explanation": "'Café da manhã' = breakfast — from chapter 2."
+    "explanation": "'Café da manhã' = breakfast, from chapter 2."
   },
   {
     "id": "pt-045-ex-005",
@@ -131,7 +131,7 @@
     "levelId": "pt-045",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Bom ___!' — greeting your roommates in the morning.",
+    "prompt": "Fill in the gap: 'Bom ___!'. Greeting your roommates in the morning.",
     "acceptedAnswers": [
       "dia",
       "Dia"
@@ -144,7 +144,7 @@
     "levelId": "pt-045",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu estou ___.' — you're ready to go.",
+    "prompt": "Fill in the gap: 'Eu estou ___.'. You're ready to go.",
     "acceptedAnswers": [
       "pronto",
       "Pronto",

@@ -109,7 +109,7 @@
     "type": "typing",
     "order": 8,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu quero fazer ___.' — you're ready to check in.",
+    "prompt": "Fill in the gap: 'Eu quero fazer ___.'. You're ready to check in.",
     "acceptedAnswers": [
       "check-in",
       "Check-in"
@@ -121,7 +121,7 @@
     "type": "typing",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu ___ duas noites.' — you're staying two nights. What verb goes here?",
+    "prompt": "Fill in the gap: 'Eu ___ duas noites.'. You're staying two nights. What verb goes here?",
     "acceptedAnswers": [
       "fico",
       "Fico"

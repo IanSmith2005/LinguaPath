@@ -61,7 +61,7 @@
       "floor"
     ],
     "correctIndex": 1,
-    "explanation": "'Conta' = bill — from chapter 2."
+    "explanation": "'Conta' = bill, from chapter 2."
   },
   {
     "id": "pt-044-ex-005",
@@ -131,7 +131,7 @@
     "levelId": "pt-044",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'O hostel é muito ___.' — the hostel is very cheap.",
+    "prompt": "Fill in the gap: 'O hostel é muito ___.'. The hostel is very cheap.",
     "acceptedAnswers": [
       "barato",
       "Barato"
@@ -144,7 +144,7 @@
     "levelId": "pt-044",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Só aceito ___.' — I only accept cash.",
+    "prompt": "Fill in the gap: 'Só aceito ___.'. I only accept cash.",
     "acceptedAnswers": [
       "dinheiro",
       "Dinheiro"

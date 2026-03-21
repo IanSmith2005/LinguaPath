@@ -93,7 +93,7 @@
       "Towels are not available."
     ],
     "correctIndex": 1,
-    "explanation": "'Grátis' = free — from level 036."
+    "explanation": "'Grátis' = free, from level 036."
   },
   {
     "id": "pt-037-ex-007",
@@ -127,7 +127,7 @@
     "levelId": "pt-037",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Preciso ___ uma toalha.' — I need a towel.",
+    "prompt": "Fill in the gap: 'Preciso ___ uma toalha.'. I need a towel.",
     "acceptedAnswers": [
       "de",
       "De"

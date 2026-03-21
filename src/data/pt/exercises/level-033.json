@@ -61,7 +61,7 @@
       "to wait"
     ],
     "correctIndex": 1,
-    "explanation": "'Andar' = floor or to walk — context decides."
+    "explanation": "'Andar' = floor or to walk, context decides."
   },
   {
     "id": "pt-033-ex-005",
@@ -114,7 +114,7 @@
     "levelId": "pt-033",
     "order": 8,
     "points": 15,
-    "prompt": "Fill in the gap: 'Minha ___ está no quarto.' — your bag is in the room.",
+    "prompt": "Fill in the gap: 'Minha ___ está no quarto.'. Your bag is in the room.",
     "acceptedAnswers": [
       "mochila",
       "Mochila"
@@ -127,7 +127,7 @@
     "levelId": "pt-033",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu preciso de uma ___.' — you need a bed.",
+    "prompt": "Fill in the gap: 'Eu preciso de uma ___.'. You need a bed.",
     "acceptedAnswers": [
       "cama",
       "Cama"

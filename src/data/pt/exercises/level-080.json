@@ -135,7 +135,7 @@
     "levelId": "pt-080",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Não tenho ___, só ___.' — I don't have cash, only card.",
+    "prompt": "Fill in the gap: 'Não tenho ___, só ___.'. I don't have cash, only card.",
     "acceptedAnswers": [
       "dinheiro, só cartão",
       "dinheiro, so cartao",

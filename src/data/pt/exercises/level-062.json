@@ -133,7 +133,7 @@
     "levelId": "pt-062",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'O serviço está ___.' — the service is taking a long time.",
+    "prompt": "Fill in the gap: 'O serviço está ___.'. The service is taking a long time.",
     "acceptedAnswers": [
       "demorando",
       "Demorando",
@@ -148,7 +148,7 @@
     "levelId": "pt-062",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Isto não é o que ___.' — this is not what I ordered.",
+    "prompt": "Fill in the gap: 'Isto não é o que ___.'. This is not what I ordered.",
     "acceptedAnswers": [
       "pedi",
       "Pedi"

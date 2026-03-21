@@ -61,7 +61,7 @@
       "bill"
     ],
     "correctIndex": 1,
-    "explanation": "'Dinheiro' = cash / money — from chapter 2."
+    "explanation": "'Dinheiro' = cash / money, from chapter 2."
   },
   {
     "id": "pt-065-ex-005",
@@ -77,7 +77,7 @@
       "tamanho"
     ],
     "correctIndex": 2,
-    "explanation": "'Preço' = price — what's on a price tag."
+    "explanation": "'Preço' = price, what's on a price tag."
   },
   {
     "id": "pt-065-ex-006",
@@ -135,7 +135,7 @@
     "levelId": "pt-065",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'O ___ é muito alto.' — the price is very high.",
+    "prompt": "Fill in the gap: 'O ___ é muito alto.'. The price is very high.",
     "acceptedAnswers": [
       "preço",
       "Preço"
@@ -148,7 +148,7 @@
     "levelId": "pt-065",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Não tenho ___.' — I don't have cash.",
+    "prompt": "Fill in the gap: 'Não tenho ___.'. I don't have cash.",
     "acceptedAnswers": [
       "dinheiro",
       "Dinheiro"

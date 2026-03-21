@@ -69,7 +69,7 @@
     "levelId": "pt-078",
     "order": 5,
     "points": 10,
-    "prompt": "A passerby says 'Está perto — só dois minutos a pé.' Is the destination close or far?",
+    "prompt": "A passerby says 'Está perto. Só dois minutos a pé.' Is the destination close or far?",
     "options": [
       "Far — take a taxi",
       "Close — just two minutes on foot",
@@ -133,7 +133,7 @@
     "levelId": "pt-078",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'A loja fica ___.' — the shop is nearby.",
+    "prompt": "Fill in the gap: 'A loja fica ___.'. The shop is nearby.",
     "acceptedAnswers": [
       "perto",
       "Perto"
@@ -146,7 +146,7 @@
     "levelId": "pt-078",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Vire à ___.' — turn right.",
+    "prompt": "Fill in the gap: 'Vire à ___.'. Turn right.",
     "acceptedAnswers": [
       "direita",
       "Direita"

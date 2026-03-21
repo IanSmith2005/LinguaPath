@@ -61,7 +61,7 @@
       "cama"
     ],
     "correctIndex": 1,
-    "explanation": "'Wifi' — same as English."
+    "explanation": "'Wifi', same as English."
   },
   {
     "id": "pt-036-ex-005",
@@ -93,7 +93,7 @@
       "quarto"
     ],
     "correctIndex": 2,
-    "explanation": "'Cozinha' = kitchen — the place to cook."
+    "explanation": "'Cozinha' = kitchen, the place to cook."
   },
   {
     "id": "pt-036-ex-007",
@@ -133,7 +133,7 @@
     "levelId": "pt-036",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'A ___ está no segundo andar.' — the kitchen is on the second floor.",
+    "prompt": "Fill in the gap: 'A ___ está no segundo andar.'. The kitchen is on the second floor.",
     "acceptedAnswers": [
       "cozinha",
       "Cozinha"

@@ -122,7 +122,7 @@
     "type": "typing",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'Tenho ___.' — you have cash to pay.",
+    "prompt": "Fill in the gap: 'Tenho ___.'. You have cash to pay.",
     "acceptedAnswers": [
       "dinheiro",
       "Dinheiro"
@@ -134,7 +134,7 @@
     "type": "typing",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Vamos ___.' — you suggest splitting the bill with your friend.",
+    "prompt": "Fill in the gap: 'Vamos ___.'. You suggest splitting the bill with your friend.",
     "acceptedAnswers": [
       "dividir",
       "Dividir"

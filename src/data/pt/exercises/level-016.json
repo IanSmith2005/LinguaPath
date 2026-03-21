@@ -189,7 +189,7 @@
     "levelId": "pt-016",
     "order": 13,
     "points": 15,
-    "prompt": "Fill in the gap: '___ pagar com cartão?' — you're at the departure café. How do you ask to pay by card?",
+    "prompt": "Fill in the gap: '___ pagar com cartão?'. You're at the departure café. How do you ask to pay by card?",
     "acceptedAnswers": [
       "Posso",
       "posso"
@@ -202,7 +202,7 @@
     "levelId": "pt-016",
     "order": 14,
     "points": 15,
-    "prompt": "Fill in the gap: 'Eu ___ da Holanda.' — confirming your nationality at passport control. What verb goes here?",
+    "prompt": "Fill in the gap: 'Eu ___ da Holanda.'. Confirming your nationality at passport control. What verb goes here?",
     "acceptedAnswers": [
       "sou",
       "Sou"

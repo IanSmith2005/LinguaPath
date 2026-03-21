@@ -45,7 +45,7 @@
       "near"
     ],
     "correctIndex": 1,
-    "explanation": "'Direita' = right. Think of 'direct' — the right way."
+    "explanation": "'Direita' = right. Think of 'direct', the right way."
   },
   {
     "id": "pt-009-ex-004",
@@ -120,7 +120,7 @@
     "levelId": "pt-009",
     "order": 8,
     "points": 15,
-    "prompt": "Fill in the gap: 'Vá à ___.' — the agent points you right. What direction word fills the gap?",
+    "prompt": "Fill in the gap: 'Vá à ___.'. The agent points you right. What direction word fills the gap?",
     "acceptedAnswers": [
       "direita",
       "Direita"
@@ -133,7 +133,7 @@
     "levelId": "pt-009",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: '___ é a saída?' — you're looking for the exit. What question word starts this sentence?",
+    "prompt": "Fill in the gap: '___ é a saída?'. You're looking for the exit. What question word starts this sentence?",
     "acceptedAnswers": [
       "Onde",
       "onde"

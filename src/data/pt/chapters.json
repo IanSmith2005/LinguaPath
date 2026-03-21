@@ -8,12 +8,12 @@
     "flag": "🇵🇹",
     "icon": "🛬",
     "colorClass": "bg-green-500",
-    "title": "Arrival in Europe",
-    "description": "Touch down in Lisbon. Navigate the airport, exchange your first greetings, and introduce yourself to the world.",
+    "title": "The Gateway Isle",
+    "description": "The engine sputters. The runway disappears into jungle. You've landed somewhere that isn't on any map you own. And everyone here speaks only Portuguese. The customs officer, the taxi driver, the woman at the information desk. Your journey through the archipelago starts with a single word: Olá.",
     "location": {
       "lat": 38.72,
       "lng": -9.14,
-      "label": "Lisbon, Portugal"
+      "label": "Gateway Isle"
     },
     "levelIds": [
       "pt-001",
@@ -43,12 +43,12 @@
     "flag": "🇵🇹",
     "icon": "🗺️",
     "colorClass": "bg-green-500",
-    "title": "Hotel & City",
-    "description": "Check into a Lisbon hotel, explore the streets, order coffee, take the metro, and pay the bill — all in Portuguese.",
+    "title": "Corsair Cove",
+    "description": "The harbour smells of salt and old wood. Corsair Cove was once the most feared port in the archipelago. Now it's the most alive. A lighthouse watches over the rooftops, merchants shout from every doorway, and the tavern has one room left with your name on it. You have a purse of coins and a whole town to figure out.",
     "location": {
       "lat": 38.8,
       "lng": -9.39,
-      "label": "Sintra, Portugal"
+      "label": "Corsair Cove"
     },
     "levelIds": [
       "pt-017",
@@ -75,15 +75,15 @@
     "act": 1,
     "actTitle": "First Contact",
     "actLevel": "A1 Beginner",
-    "flag": "🇪🇸",
-    "icon": "🏨",
+    "flag": "🇵🇹",
+    "icon": "🏛️",
     "colorClass": "bg-green-500",
-    "title": "Hostel Life",
-    "description": "Check into a Madrid hostel buzzing with travellers. Talk about where you're from and what languages you speak.",
+    "title": "The Temple of Tongues",
+    "description": "The jungle path breaks open and there it is. A stepped pyramid rising above the canopy, its golden summit catching the morning sun. Pilgrims arrive from every corner of the world to study the ancient inscriptions carved into its walls. They sleep in open dormitories, share meals in the courtyard, and talk long into the night. The temple welcomes everyone willing to listen and learn.",
     "location": {
       "lat": 40.42,
       "lng": -3.7,
-      "label": "Madrid, Spain"
+      "label": "The Temple of Tongues"
     },
     "levelIds": [
       "pt-033",
@@ -110,15 +110,15 @@
     "act": 1,
     "actTitle": "First Contact",
     "actLevel": "A1 Beginner",
-    "flag": "🇮🇹",
-    "icon": "🍝",
+    "flag": "🇵🇹",
+    "icon": "🍹",
     "colorClass": "bg-green-500",
-    "title": "Ordering Food",
-    "description": "Sit down at a Roman trattoria. Order your meal, ask about the menu, and handle simple transactions.",
+    "title": "The Taste Isle",
+    "description": "They say it was once a volcano. The islanders say the sea poured in and mixed with something ancient beneath the rock. And now it overflows. The terraced market wraps the giant cup from base to rim, open from first light until the last lantern goes out. You'll need to read the chalkboard, ask what's in it, place your order, and handle your coins carefully.",
     "location": {
       "lat": 41.9,
       "lng": 12.5,
-      "label": "Rome, Italy"
+      "label": "The Taste Isle"
     },
     "levelIds": [
       "pt-049",
@@ -145,15 +145,15 @@
     "act": 1,
     "actTitle": "First Contact",
     "actLevel": "A1 Beginner",
-    "flag": "🇳🇱",
-    "icon": "🛍️",
+    "flag": "🇵🇹",
+    "icon": "☕",
     "colorClass": "bg-green-500",
-    "title": "Shopping Basics",
-    "description": "Browse Amsterdam's famous markets. Master numbers, prices, and sizes while buying clothes and souvenirs.",
+    "title": "The Coffee Factory",
+    "description": "You smell it before you see it. A deep, dark roast pouring from smokestacks that stretch across the entire island. The Coffee Factory is the trading heart of the archipelago. Everything has a price, everything has a quantity, and the market never stops. Learn to count, weigh, compare and bargain. Or leave empty-handed.",
     "location": {
       "lat": 52.37,
       "lng": 4.9,
-      "label": "Amsterdam, Netherlands"
+      "label": "The Coffee Factory"
     },
     "levelIds": [
       "pt-065",
@@ -616,7 +616,7 @@
     "icon": "🌐",
     "colorClass": "bg-yellow-500",
     "title": "Global Unity",
-    "description": "The journey ends at the edge of the world. You communicate effortlessly — personal, professional, academic, diplomatic. You are fluent.",
+    "description": "The journey ends at the edge of the world. You communicate effortlessly. Personal, professional, academic, diplomatic. You are fluent.",
     "location": {
       "lat": -82,
       "lng": 0,

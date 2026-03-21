@@ -13,7 +13,7 @@
       "train"
     ],
     "correctIndex": 1,
-    "explanation": "'Táxi' = taxi — same word, just with an accent."
+    "explanation": "'Táxi' = taxi, same word, just with an accent."
   },
   {
     "id": "pt-013-ex-002",
@@ -29,7 +29,7 @@
       "home"
     ],
     "correctIndex": 1,
-    "explanation": "'Hotel' = hotel — identical to English."
+    "explanation": "'Hotel' = hotel, identical to English."
   },
   {
     "id": "pt-013-ex-003",
@@ -61,7 +61,7 @@
       "country"
     ],
     "correctIndex": 0,
-    "explanation": "'Centro' = centre — as in city centre."
+    "explanation": "'Centro' = centre, as in city centre."
   },
   {
     "id": "pt-013-ex-005",
@@ -118,7 +118,7 @@
     "levelId": "pt-013",
     "order": 8,
     "points": 15,
-    "prompt": "Fill in the gap: 'Para o ___, por favor.' — you're in a taxi. What word fills the gap?",
+    "prompt": "Fill in the gap: 'Para o ___, por favor.'. You're in a taxi. What word fills the gap?",
     "acceptedAnswers": [
       "hotel",
       "Hotel"
@@ -131,7 +131,7 @@
     "levelId": "pt-013",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: 'O ___ é longe daqui?' — you're wondering about downtown. What word means 'city centre'?",
+    "prompt": "Fill in the gap: 'O ___ é longe daqui?'. You're wondering about downtown. What word means 'city centre'?",
     "acceptedAnswers": [
       "centro",
       "Centro"

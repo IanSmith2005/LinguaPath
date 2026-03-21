@@ -13,7 +13,7 @@
       "Excuse me"
     ],
     "correctIndex": 1,
-    "explanation": "'Por favor' literally means 'for a favour' — used exactly like 'please'."
+    "explanation": "'Por favor' literally means 'for a favour', used exactly like 'please'."
   },
   {
     "id": "pt-002-ex-002",
@@ -29,7 +29,7 @@
       "Sorry"
     ],
     "correctIndex": 2,
-    "explanation": "'Obrigado' (male speaker) / 'obrigada' (female speaker) — say whichever matches you."
+    "explanation": "'Obrigado' (male speaker) / 'obrigada' (female speaker), say whichever matches you."
   },
   {
     "id": "pt-002-ex-003",
@@ -45,7 +45,7 @@
       "Goodbye"
     ],
     "correctIndex": 0,
-    "explanation": "'Desculpe' means sorry — use it when you've caused an inconvenience."
+    "explanation": "'Desculpe' means sorry, use it when you've caused an inconvenience."
   },
   {
     "id": "pt-002-ex-004",
@@ -61,7 +61,7 @@
       "Excuse me"
     ],
     "correctIndex": 3,
-    "explanation": "'Com licença' means 'with permission' — used to politely pass someone or get attention."
+    "explanation": "'Com licença' means 'with permission', used to politely pass someone or get attention."
   },
   {
     "id": "pt-002-ex-005",
@@ -118,7 +118,7 @@
     "levelId": "pt-002",
     "order": 8,
     "points": 15,
-    "prompt": "Fill in the gap: 'Um café, ___ favor.' — you're ordering politely. What word goes in the blank?",
+    "prompt": "Fill in the gap: 'Um café, ___ favor.'. You're ordering politely. What word goes in the blank?",
     "acceptedAnswers": [
       "por",
       "Por"
@@ -131,7 +131,7 @@
     "levelId": "pt-002",
     "order": 9,
     "points": 15,
-    "prompt": "Fill in the gap: '___ licença!' — you need to pass someone in a narrow aisle. What is the first word?",
+    "prompt": "Fill in the gap: '___ licença!'. You need to pass someone in a narrow aisle. What is the first word?",
     "acceptedAnswers": [
       "Com",
       "com"

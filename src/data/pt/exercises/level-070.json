@@ -118,7 +118,7 @@
     "levelId": "pt-070",
     "order": 8,
     "points": 15,
-    "prompt": "Fill in the gap: 'O ___ é dez euros.' — the price is ten euros.",
+    "prompt": "Fill in the gap: 'O ___ é dez euros.'. The price is ten euros.",
     "acceptedAnswers": [
       "preço",
       "Preço"
@@ -146,7 +146,7 @@
     "levelId": "pt-070",
     "order": 10,
     "points": 15,
-    "prompt": "Fill in the gap: 'Procuro uma ___.' — I'm looking for a shirt.",
+    "prompt": "Fill in the gap: 'Procuro uma ___.'. I'm looking for a shirt.",
     "acceptedAnswers": [
       "camisa",
       "Camisa"
